@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:12:20.704Z",
+  "generatedAt": "2026-11-28T19:55:41.857Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -12,6 +12,43 @@
         "Done": 3312
       },
       "issues": [
+        {
+          "key": "SCAN-6645",
+          "summary": "Scan to Services - BC01 - 90952 - Lark Group - CC5",
+          "status": "S2S Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-11-28T04:30:16.756-0700",
+          "dueDate": "2026-12-08",
+          "created": "2026-11-25T16:38:58.645-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "BC01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 750,
+          "squareFootage": 10000,
+          "projectName": "Lark Group - CC5",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/bc01/90952",
+          "mapLink": "https://maps.app.goo.gl/uoY1et7RDycwBuhN7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011TOp3YAG/view",
+          "quotedTurnaround": 7,
+          "projectId": "90952",
+          "originalDueDate": "2026-12-08",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-26",
+          "dataValidatedDate": "2026-11-27",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T09:10:20.662-0700",
+              "body": ""
+            }
+          ]
+        },
         {
           "key": "SCAN-6589",
           "summary": "Scan to Services - FL02 - 90947 - CDB Interior Design - 55 Ocean Front Dr",
@@ -853,43 +890,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6645",
-          "summary": "Scan to Services - BC01 - 90952 - Lark Group - CC5",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-11-27T10:40:51.583-0700",
-          "dueDate": "2026-12-08",
-          "created": "2026-11-25T16:38:58.645-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "BC01",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 750,
-          "squareFootage": 10000,
-          "projectName": "Lark Group - CC5",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/bc01/90952",
-          "mapLink": "https://maps.app.goo.gl/uoY1et7RDycwBuhN7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011TOp3YAG/view",
-          "quotedTurnaround": 7,
-          "projectId": "90952",
-          "originalDueDate": "2026-12-08",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-26",
-          "dataValidatedDate": "2026-11-27",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T09:10:20.662-0700",
-              "body": ""
-            }
-          ]
         },
         {
           "key": "SCAN-6556",
