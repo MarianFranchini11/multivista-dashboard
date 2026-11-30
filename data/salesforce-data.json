@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T10:15:08.683Z",
+  "generatedAt": "2026-11-30T10:15:20.288Z",
   "source": "Salesforce (automated daily pull via Claude scheduled task)",
   "fx": [
     {
@@ -63,21 +63,21 @@
       "owner": "Mike Auger",
       "franchise": "ON01",
       "stage": "Demo",
-      "close_date": "2026-11-30",
+      "close_date": "2026-12-14",
       "quote_id": "0Q0JQ000008JWKX0A4",
-      "synced": false,
-      "status": "Draft",
-      "status_rank": 1,
+      "synced": true,
+      "status": "Submitted for Approval",
+      "status_rank": 2,
       "currency": "CAD",
-      "local": 1762584.6,
-      "usd": 1246506.13,
+      "local": 1870881.94,
+      "usd": 1323094.4,
       "prob": 0.25,
-      "wusd": 311626.53,
+      "wusd": 330773.6,
       "quotes": [
         "0Q0JQ000008JWKX0A4"
       ],
       "statuses": [
-        "Draft"
+        "Submitted for Approval"
       ]
     },
     {
@@ -178,30 +178,6 @@
       ],
       "statuses": [
         "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000xt9ALYAY",
-      "opp": "GTAA- Scan to BIM- NT-09, NT-16, NT-17, NT-18, NT-21",
-      "account": "Matheson Constructors Limited",
-      "owner": "Mike Auger",
-      "franchise": "ON01",
-      "stage": "Prospect",
-      "close_date": "2026-11-30",
-      "quote_id": "0Q0JQ0000083R0f0AE",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "CAD",
-      "local": 261951.09,
-      "usd": 185252.75,
-      "prob": 0.1,
-      "wusd": 18525.28,
-      "quotes": [
-        "0Q0JQ0000083R0f0AE"
-      ],
-      "statuses": [
-        "Approved"
       ]
     },
     {
@@ -333,8 +309,8 @@
       "account": "HENSEL PHELPS CONSTRUCTION CO. (Seattle, WA)",
       "owner": "Aaron Weaver",
       "franchise": "WA01",
-      "stage": "Qualification",
-      "close_date": "2026-04-06",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
       "quote_id": "0Q0JQ000008SwVu0AK",
       "synced": true,
       "status": "Approved",
@@ -342,8 +318,8 @@
       "currency": "USD",
       "local": 110880,
       "usd": 110880,
-      "prob": 0.1,
-      "wusd": 11088,
+      "prob": 1,
+      "wusd": 110880,
       "quotes": [
         "0Q0JQ000008SwVu0AK"
       ],
@@ -436,8 +412,8 @@
       "close_date": "2027-01-31",
       "quote_id": "0Q0JQ000009SKxt0AG",
       "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 91064,
       "usd": 91064,
@@ -447,7 +423,7 @@
         "0Q0JQ000009SKxt0AG"
       ],
       "statuses": [
-        "Submitted for Approval"
+        "Approved"
       ]
     },
     {
@@ -456,43 +432,19 @@
       "account": "ARC BIM Services Group",
       "owner": "Mariano Gerez",
       "franchise": "HCR",
-      "stage": "Quoting",
+      "stage": "Negotiation",
       "close_date": "2026-12-04",
       "quote_id": "0Q0JQ000009U81N0AS",
       "synced": true,
-      "status": "Draft",
-      "status_rank": 1,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 89576,
       "usd": 89576,
-      "prob": 0.35,
-      "wusd": 31351.6,
+      "prob": 0.7,
+      "wusd": 62703.2,
       "quotes": [
         "0Q0JQ000009U81N0AS"
-      ],
-      "statuses": [
-        "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000wybkrYAA",
-      "opp": "Apollo and Lunar House",
-      "account": "Criterion Capital Ltd",
-      "owner": "Klaus Rieke",
-      "franchise": "GBR02",
-      "stage": "Closed Won",
-      "close_date": "2026-10-29",
-      "quote_id": "0Q0JQ000007nmp30AA",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "GBP",
-      "local": 61636,
-      "usd": 81917.89,
-      "prob": 1,
-      "wusd": 81917.89,
-      "quotes": [
-        "0Q0JQ000007nmp30AA"
       ],
       "statuses": [
         "Approved"
@@ -520,30 +472,6 @@
       ],
       "statuses": [
         "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ000010d4G9YAI",
-      "opp": "Global Portfolio IWG - Laser Scanning and Scan-to-BIM Services - PO#3",
-      "account": "IWG plc",
-      "owner": "Maria Mercedes Dalmaso",
-      "franchise": "HCR",
-      "stage": "Closed Won",
-      "close_date": "2026-10-26",
-      "quote_id": "0Q0JQ0000098aPJ0AY",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "EUR",
-      "local": 71705,
-      "usd": 80321.04,
-      "prob": 1,
-      "wusd": 80321.04,
-      "quotes": [
-        "0Q0JQ0000098aPJ0AY"
-      ],
-      "statuses": [
-        "Approved"
       ]
     },
     {
@@ -577,7 +505,7 @@
       "owner": "Aaron Weaver",
       "franchise": "WA01",
       "stage": "Quoting",
-      "close_date": "2026-09-03",
+      "close_date": "2027-01-20",
       "quote_id": "0Q0JQ000008JOMz0AO",
       "synced": true,
       "status": "Approved",
@@ -592,6 +520,30 @@
       ],
       "statuses": [
         "Approved"
+      ]
+    },
+    {
+      "opp_id": "006JQ000012VesLYAS",
+      "opp": "Adobe Parking Structure/Garage Models - Upsell - 1",
+      "account": "Adobe Systems Inc (San Jose, CA)",
+      "owner": "Joey Shuster",
+      "franchise": "CA01",
+      "stage": "Qualification",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009V7T30AK",
+      "synced": true,
+      "status": "Submitted for Approval",
+      "status_rank": 2,
+      "currency": "USD",
+      "local": 73500,
+      "usd": 73500,
+      "prob": 0.1,
+      "wusd": 7350,
+      "quotes": [
+        "0Q0JQ000009V7T30AK"
+      ],
+      "statuses": [
+        "Submitted for Approval"
       ]
     },
     {
@@ -619,30 +571,6 @@
       ],
       "statuses": [
         "Submitted for Approval",
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000yi4erYAA",
-      "opp": "Modelical - Modelado Centros ECI 2025 - CHO#01",
-      "account": "Modelical",
-      "owner": "Mariano Franchini",
-      "franchise": "HCR",
-      "stage": "Closed Won",
-      "close_date": "2026-10-29",
-      "quote_id": "0Q0JQ000008FHoj0AG",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "EUR",
-      "local": 64574,
-      "usd": 72333.18,
-      "prob": 1,
-      "wusd": 72333.18,
-      "quotes": [
-        "0Q0JQ000008FHoj0AG"
-      ],
-      "statuses": [
         "Approved"
       ]
     },
@@ -1244,42 +1172,18 @@
       "owner": "Matt Domanski",
       "franchise": "BC01",
       "stage": "Prospect",
-      "close_date": "2026-09-30",
+      "close_date": "2027-02-26",
       "quote_id": "0Q0JQ000006PSKE0A4",
       "synced": false,
       "status": "Draft",
       "status_rank": 1,
       "currency": "CAD",
-      "local": 51909.2,
-      "usd": 36710.37,
+      "local": 51248.52,
+      "usd": 36243.14,
       "prob": 0.1,
-      "wusd": 3671.04,
+      "wusd": 3624.31,
       "quotes": [
         "0Q0JQ000006PSKE0A4"
-      ],
-      "statuses": [
-        "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ000011w67BYAQ",
-      "opp": "Grupotec - Planta Tolsa Madrid - LSS S2B",
-      "account": "Grupotec",
-      "owner": "David Muñoz",
-      "franchise": "ESP01",
-      "stage": "Demo",
-      "close_date": "2026-12-14",
-      "quote_id": "0Q0JQ000009K9ht0AC",
-      "synced": false,
-      "status": "Draft",
-      "status_rank": 1,
-      "currency": "EUR",
-      "local": 32720,
-      "usd": 36651.62,
-      "prob": 0.25,
-      "wusd": 9162.91,
-      "quotes": [
-        "0Q0JQ000009K9ht0AC"
       ],
       "statuses": [
         "Draft"
@@ -1582,6 +1486,30 @@
       ]
     },
     {
+      "opp_id": "006JQ000011w67BYAQ",
+      "opp": "Grupotec - Planta Tolsa Madrid - LSS S2B",
+      "account": "Grupotec",
+      "owner": "David Muñoz",
+      "franchise": "ESP01",
+      "stage": "Demo",
+      "close_date": "2026-12-14",
+      "quote_id": "0Q0JQ000009K9ht0AC",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "EUR",
+      "local": 28040,
+      "usd": 31409.27,
+      "prob": 0.25,
+      "wusd": 7852.32,
+      "quotes": [
+        "0Q0JQ000009K9ht0AC"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ000010cMDWYA2",
       "opp": "The Bond Building",
       "account": "Bell Building Projects Limited",
@@ -1815,8 +1743,8 @@
       "close_date": "2026-12-31",
       "quote_id": "0Q0JQ000009SK6f0AG",
       "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
+      "status": "Draft",
+      "status_rank": 1,
       "currency": "USD",
       "local": 27566.81,
       "usd": 27566.81,
@@ -1826,7 +1754,7 @@
         "0Q0JQ000009SK6f0AG"
       ],
       "statuses": [
-        "Submitted for Approval"
+        "Draft"
       ]
     },
     {
@@ -1950,6 +1878,30 @@
       ]
     },
     {
+      "opp_id": "006JQ00000puZlhYAE",
+      "opp": "Alva HS Laser Scan",
+      "account": "Amey (Glasgow, UK)",
+      "owner": "Paul McLaughlin",
+      "franchise": "GBR01",
+      "stage": "Quoting",
+      "close_date": "2027-03-31",
+      "quote_id": "0Q0JQ0000067DoH0AU",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "GBP",
+      "local": 19000,
+      "usd": 25252.12,
+      "prob": 0.35,
+      "wusd": 8838.24,
+      "quotes": [
+        "0Q0JQ0000067DoH0AU"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ00000pti1SYAQ",
       "opp": "Alloa HS Laser scan",
       "account": "Amey (Glasgow, UK)",
@@ -1974,24 +1926,24 @@
       ]
     },
     {
-      "opp_id": "006JQ00000puZlhYAE",
-      "opp": "Alva HS Laser Scan",
-      "account": "Amey (Glasgow, UK)",
-      "owner": "Paul McLaughlin",
-      "franchise": "GBR01",
-      "stage": "Quoting",
-      "close_date": "2027-03-31",
-      "quote_id": "0Q0JQ0000067DoH0AU",
+      "opp_id": "006JQ000012UogrYAC",
+      "opp": "Arlington Event Venue - Scan to Plan",
+      "account": "Killian Studio of Architecture",
+      "owner": "Joel Williams",
+      "franchise": "TX02",
+      "stage": "Qualification",
+      "close_date": "2026-12-24",
+      "quote_id": "0Q0JQ000009UsaT0AS",
       "synced": true,
       "status": "Approved",
       "status_rank": 3,
-      "currency": "GBP",
-      "local": 19000,
-      "usd": 25252.12,
-      "prob": 0.35,
-      "wusd": 8838.24,
+      "currency": "USD",
+      "local": 24700,
+      "usd": 24700,
+      "prob": 0.1,
+      "wusd": 2470,
       "quotes": [
-        "0Q0JQ0000067DoH0AU"
+        "0Q0JQ000009UsaT0AS"
       ],
       "statuses": [
         "Approved"
@@ -2040,30 +1992,6 @@
       "wusd": 6029.11,
       "quotes": [
         "0Q0JQ000009OnaH0AS"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000xeAbQYAU",
-      "opp": "Zedwell City - Criterion Capital",
-      "account": "Criterion Capital Ltd",
-      "owner": "Klaus Rieke",
-      "franchise": "GBR02",
-      "stage": "Closed Won",
-      "close_date": "2026-10-27",
-      "quote_id": "0Q0JQ0000098mzy0AA",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "GBP",
-      "local": 18101,
-      "usd": 24057.3,
-      "prob": 1,
-      "wusd": 24057.3,
-      "quotes": [
-        "0Q0JQ0000098mzy0AA"
       ],
       "statuses": [
         "Approved"
@@ -2438,30 +2366,6 @@
       ]
     },
     {
-      "opp_id": "006JQ000011yppmYAA",
-      "opp": "Harte & Gartner Windsor",
-      "account": "Criterion Capital Ltd",
-      "owner": "Klaus Rieke",
-      "franchise": "GBR10",
-      "stage": "Quoting",
-      "close_date": "2026-11-30",
-      "quote_id": "0Q0JQ000009KzBp0AK",
-      "synced": false,
-      "status": "Draft",
-      "status_rank": 1,
-      "currency": "GBP",
-      "local": 13756,
-      "usd": 18282.54,
-      "prob": 0.35,
-      "wusd": 6398.89,
-      "quotes": [
-        "0Q0JQ000009KzBp0AK"
-      ],
-      "statuses": [
-        "Draft"
-      ]
-    },
-    {
       "opp_id": "006JQ000011jT9dYAE",
       "opp": "Custom Home",
       "account": "ASW Hobart Construction",
@@ -2564,7 +2468,7 @@
       "owner": "Klaus Rieke",
       "franchise": "GBR07",
       "stage": "Quoting",
-      "close_date": "2026-11-30",
+      "close_date": "2027-02-28",
       "quote_id": "0Q0JQ000007g4Pl0AI",
       "synced": false,
       "status": "Draft",
@@ -2652,6 +2556,32 @@
       ],
       "statuses": [
         "Draft"
+      ]
+    },
+    {
+      "opp_id": "006JQ000010xi1LYAQ",
+      "opp": "PANYNJ_NJMT_1160 & 1180 Modeling",
+      "account": "Port Authority of NY & NJ",
+      "owner": "Gabriela Kozameh",
+      "franchise": "HCR",
+      "stage": "Negotiation",
+      "close_date": "2026-11-30",
+      "quote_id": "0Q0JQ0000097HyD0AU",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 15650,
+      "usd": 15650,
+      "prob": 0.7,
+      "wusd": 10955,
+      "quotes": [
+        "0Q0JQ000009TywT0AS",
+        "0Q0JQ0000097HyD0AU"
+      ],
+      "statuses": [
+        "Draft",
+        "Approved"
       ]
     },
     {
@@ -2763,7 +2693,7 @@
       "owner": "Beck Dugas",
       "franchise": "HCR",
       "stage": "Negotiation",
-      "close_date": "2026-11-25",
+      "close_date": "2026-12-09",
       "quote_id": "0Q0JQ000008oEhV0AU",
       "synced": true,
       "status": "Submitted for Approval",
@@ -2774,38 +2704,12 @@
       "prob": 0.7,
       "wusd": 10234,
       "quotes": [
+        "0Q0JQ000008oEhV0AU",
         "0Q0JQ000008iTbB0AU",
-        "0Q0JQ000008nFis0AE",
-        "0Q0JQ000008oEhV0AU"
+        "0Q0JQ000008nFis0AE"
       ],
       "statuses": [
         "Submitted for Approval"
-      ]
-    },
-    {
-      "opp_id": "006JQ000010xi1LYAQ",
-      "opp": "PANYNJ_NJMT_1160 & 1180 Modeling",
-      "account": "Port Authority of NY & NJ",
-      "owner": "Gabriela Kozameh",
-      "franchise": "HCR",
-      "stage": "Negotiation",
-      "close_date": "2026-11-30",
-      "quote_id": "0Q0JQ000009TywT0AS",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 13838,
-      "usd": 13838,
-      "prob": 0.7,
-      "wusd": 9686.6,
-      "quotes": [
-        "0Q0JQ0000097HyD0AU",
-        "0Q0JQ000009TywT0AS"
-      ],
-      "statuses": [
-        "Draft",
-        "Approved"
       ]
     },
     {
@@ -2859,6 +2763,30 @@
       ]
     },
     {
+      "opp_id": "006JQ000012ZUHhYAO",
+      "opp": "Queen Elizabeth University Hospital - QEUH Adult Transplant Cell Therapy Unit",
+      "account": "NHS Greater Glasgow and Clyde",
+      "owner": "Paul McLaughlin",
+      "franchise": "GBR01",
+      "stage": "Qualification",
+      "close_date": "2026-12-26",
+      "quote_id": "0Q0JQ000009WLP70AO",
+      "synced": true,
+      "status": "Draft",
+      "status_rank": 1,
+      "currency": "GBP",
+      "local": 10000,
+      "usd": 13290.59,
+      "prob": 0.1,
+      "wusd": 1329.06,
+      "quotes": [
+        "0Q0JQ000009WLP70AO"
+      ],
+      "statuses": [
+        "Draft"
+      ]
+    },
+    {
       "opp_id": "006JQ000011LzDtYAK",
       "opp": "RFQ Scan 2 Plan for renovation (4 Buildings, 102 Units)",
       "account": "GWW Wiesbadener Wohnbaugesellschaft mbH",
@@ -2908,6 +2836,32 @@
       ],
       "statuses": [
         "Approved"
+      ]
+    },
+    {
+      "opp_id": "006JQ00000pboIWYAY",
+      "opp": "Diageo Shieldhall Scam2BIM - A1 Packaging hall",
+      "account": "Alpine Fire Engineers LTD",
+      "owner": "Paul McLaughlin",
+      "franchise": "GBR01",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009Tbob0AC",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "GBP",
+      "local": 9000,
+      "usd": 11961.53,
+      "prob": 1,
+      "wusd": 11961.53,
+      "quotes": [
+        "0Q0JQ000009Tbob0AC",
+        "0Q0JQ000009SBeT0AW"
+      ],
+      "statuses": [
+        "Approved",
+        "Draft"
       ]
     },
     {
@@ -2983,37 +2937,12 @@
       ]
     },
     {
-      "opp_id": "006JQ00000pboIWYAY",
-      "opp": "Diageo Shieldhall Scam2BIM - A1 Packaging hall",
-      "account": "Alpine Fire Engineers LTD",
-      "owner": "Paul McLaughlin",
-      "franchise": "GBR01",
-      "stage": "Quoting",
-      "close_date": "2024-08-02",
-      "quote_id": "0Q0JQ000009Tbob0AC",
-      "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
-      "currency": "GBP",
-      "local": 8610.36,
-      "usd": 11443.68,
-      "prob": 0.35,
-      "wusd": 4005.29,
-      "quotes": [
-        "0Q0JQ000009Tbob0AC",
-        "0Q0JQ000009SBeT0AW"
-      ],
-      "statuses": [
-        "Submitted for Approval"
-      ]
-    },
-    {
       "opp_id": "006JQ00000yKcWPYA0",
       "opp": "Franklin, Tennessee Scan to BIM Project",
       "account": "Hexagon Manufacturing Intelligence",
       "owner": "Jay Kwon",
       "franchise": "HCR",
-      "stage": "Quoting",
+      "stage": "Negotiation",
       "close_date": "2026-12-31",
       "quote_id": "0Q0JQ000008RVJF0A4",
       "synced": true,
@@ -3022,8 +2951,8 @@
       "currency": "USD",
       "local": 11405,
       "usd": 11405,
-      "prob": 0.35,
-      "wusd": 3991.75,
+      "prob": 0.7,
+      "wusd": 7983.5,
       "quotes": [
         "0Q0JQ000008RVJF0A4",
         "0Q0JQ000008HQSv0AO"
@@ -3243,12 +3172,12 @@
       "prob": 0.1,
       "wusd": 1057.74,
       "quotes": [
-        "0Q0JQ0000080S4X0AU",
-        "0Q0JQ0000082XJR0A2"
+        "0Q0JQ0000082XJR0A2",
+        "0Q0JQ0000080S4X0AU"
       ],
       "statuses": [
-        "Submitted for Approval",
-        "Approved"
+        "Approved",
+        "Submitted for Approval"
       ]
     },
     {
@@ -3357,8 +3286,8 @@
       "close_date": "2027-01-31",
       "quote_id": "0Q0JQ000009RfGP0A0",
       "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 10205,
       "usd": 10205,
@@ -3368,7 +3297,7 @@
         "0Q0JQ000009RfGP0A0"
       ],
       "statuses": [
-        "Submitted for Approval"
+        "Approved"
       ]
     },
     {
@@ -3495,30 +3424,6 @@
       ]
     },
     {
-      "opp_id": "006JQ000010WY9JYAW",
-      "opp": "Toronto Chocolate Factory - Brantford Toronto - Upsell - Rescanning & Modeling",
-      "account": "Blue Projects [NA20] National Corporate Account]",
-      "owner": "Russell Bollig",
-      "franchise": "ON01",
-      "stage": "Closed Won",
-      "close_date": "2026-10-29",
-      "quote_id": "0Q0JQ000008rZSs0AM",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "CAD",
-      "local": 13695,
-      "usd": 9685.15,
-      "prob": 1,
-      "wusd": 9685.15,
-      "quotes": [
-        "0Q0JQ000008rZSs0AM"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
       "opp_id": "006JQ00000pbx0sYAA",
       "opp": "Veranda at Graymont Apartments (Conversion from School)",
       "account": "Integral Development (Atlanta, GA)",
@@ -3564,6 +3469,30 @@
       ],
       "statuses": [
         "Submitted for Approval"
+      ]
+    },
+    {
+      "opp_id": "006JQ000010DR57YAG",
+      "opp": "STO - Google Chelsea Market - CHO#1",
+      "account": "Structure Tone",
+      "owner": "Maria Mercedes Dalmaso",
+      "franchise": "HCR",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009Urxl0AC",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 9575,
+      "usd": 9575,
+      "prob": 1,
+      "wusd": 9575,
+      "quotes": [
+        "0Q0JQ000009Urxl0AC"
+      ],
+      "statuses": [
+        "Approved"
       ]
     },
     {
@@ -3684,6 +3613,30 @@
       "wusd": 5994.44,
       "quotes": [
         "0Q0JQ000007E3jZ0AS"
+      ],
+      "statuses": [
+        "Draft"
+      ]
+    },
+    {
+      "opp_id": "006JQ000012CdFFYA0",
+      "opp": "Atlanta Southside Park Sports Complex",
+      "account": "SHAPE",
+      "owner": "Brent Pearce",
+      "franchise": "GA01",
+      "stage": "Quoting",
+      "close_date": "2026-12-31",
+      "quote_id": "0Q0JQ000009Utuj0AC",
+      "synced": false,
+      "status": "Draft",
+      "status_rank": 1,
+      "currency": "USD",
+      "local": 8531.25,
+      "usd": 8531.25,
+      "prob": 0.35,
+      "wusd": 2985.94,
+      "quotes": [
+        "0Q0JQ000009Utuj0AC"
       ],
       "statuses": [
         "Draft"
@@ -3890,7 +3843,7 @@
       "owner": "Greta Diebel",
       "franchise": "HCR",
       "stage": "Negotiation",
-      "close_date": "2026-11-27",
+      "close_date": "2026-12-28",
       "quote_id": "0Q0JQ000008t3K10AI",
       "synced": true,
       "status": "Approved",
@@ -3937,8 +3890,8 @@
       "account": "Alpine Fire Engineers LTD",
       "owner": "Paul McLaughlin",
       "franchise": "GBR01",
-      "stage": "Quoting",
-      "close_date": "2026-11-23",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
       "quote_id": "0Q0JQ000009Tc9Z0AS",
       "synced": true,
       "status": "Approved",
@@ -3946,8 +3899,8 @@
       "currency": "GBP",
       "local": 5900,
       "usd": 7841.45,
-      "prob": 0.35,
-      "wusd": 2744.51,
+      "prob": 1,
+      "wusd": 7841.45,
       "quotes": [
         "0Q0JQ000009Tc9Z0AS"
       ],
@@ -4006,33 +3959,6 @@
       ]
     },
     {
-      "opp_id": "006JQ000010L1TdYAK",
-      "opp": "Colorado Building",
-      "account": "Harvey Cleary Builders (Gaithersburg, MD)",
-      "owner": "Jared Cestoni",
-      "franchise": "VA01",
-      "stage": "Closed Won",
-      "close_date": "2026-10-30",
-      "quote_id": "0Q0JQ0000095lIs0AI",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 7645.25,
-      "usd": 7645.25,
-      "prob": 1,
-      "wusd": 7645.25,
-      "quotes": [
-        "0Q0JQ0000095lIs0AI",
-        "0Q0JQ000008mz6D0AQ",
-        "0Q0JQ0000091wO90AI"
-      ],
-      "statuses": [
-        "Approved",
-        "Draft"
-      ]
-    },
-    {
       "opp_id": "006JQ00000sK4egYAC",
       "opp": "DJR Architecture - Darul Uloom",
       "account": "DJR Architects",
@@ -4051,6 +3977,30 @@
       "wusd": 2668.97,
       "quotes": [
         "0Q0JQ000006nUUX0A2"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
+      "opp_id": "006JQ000012cD2cYAE",
+      "opp": "Tequila's",
+      "account": "Church of Scientology-Religious Trust (Clearwater, FL)",
+      "owner": "Rob Tanagho",
+      "franchise": "FL03",
+      "stage": "Prospect",
+      "close_date": "2026-12-11",
+      "quote_id": "0Q0JQ000009XG410AG",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 7502.46,
+      "usd": 7502.46,
+      "prob": 0.1,
+      "wusd": 750.25,
+      "quotes": [
+        "0Q0JQ000009XG410AG"
       ],
       "statuses": [
         "Approved"
@@ -4225,30 +4175,6 @@
       ]
     },
     {
-      "opp_id": "006JQ00000ycTrNYAU",
-      "opp": "IA Interior Architects - Salesforce Zurich",
-      "account": "Arkance USA LLC",
-      "owner": "Mariano Gerez",
-      "franchise": "HCR",
-      "stage": "Closed Won",
-      "close_date": "2026-10-29",
-      "quote_id": "0Q0JQ000009BTuL0AW",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 6960,
-      "usd": 6960,
-      "prob": 1,
-      "wusd": 6960,
-      "quotes": [
-        "0Q0JQ000009BTuL0AW"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
       "opp_id": "006JQ00000vLK1KYAW",
       "opp": "Peoples Bank Scan",
       "account": "Church of Scientology-Religious Trust (Clearwater, FL)",
@@ -4314,12 +4240,12 @@
       "prob": 0.1,
       "wusd": 668.71,
       "quotes": [
-        "0Q0JQ0000066hLN0AY",
-        "0Q0JQ000006NNoT0AW"
+        "0Q0JQ000006NNoT0AW",
+        "0Q0JQ0000066hLN0AY"
       ],
       "statuses": [
-        "Submitted for Approval",
-        "Draft"
+        "Draft",
+        "Submitted for Approval"
       ]
     },
     {
@@ -4329,7 +4255,7 @@
       "owner": "Wes McDaniel",
       "franchise": "NC01",
       "stage": "Quoting",
-      "close_date": "2026-11-28",
+      "close_date": "2027-01-31",
       "quote_id": "0Q0JQ000009AnVL0A0",
       "synced": true,
       "status": "Approved",
@@ -4424,8 +4350,8 @@
       "account": "Alpine Fire Engineers LTD",
       "owner": "Paul McLaughlin",
       "franchise": "GBR01",
-      "stage": "Quoting",
-      "close_date": "2026-11-23",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
       "quote_id": "0Q0JQ000009TbyH0AS",
       "synced": true,
       "status": "Approved",
@@ -4433,8 +4359,8 @@
       "currency": "GBP",
       "local": 4800,
       "usd": 6379.48,
-      "prob": 0.35,
-      "wusd": 2232.82,
+      "prob": 1,
+      "wusd": 6379.48,
       "quotes": [
         "0Q0JQ000009TbyH0AS"
       ],
@@ -4538,30 +4464,6 @@
       ],
       "statuses": [
         "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000pc6XmYAI",
-      "opp": "Learning Gateway Bldg. - UPSELL - 1",
-      "account": "Glyndwr University",
-      "owner": "Alex Bauer",
-      "franchise": "GBR04",
-      "stage": "Closed Won",
-      "close_date": "2026-10-26",
-      "quote_id": "0Q0JQ0000091owr0AA",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "GBP",
-      "local": 4639,
-      "usd": 6165.51,
-      "prob": 1,
-      "wusd": 6165.51,
-      "quotes": [
-        "0Q0JQ0000091owr0AA"
-      ],
-      "statuses": [
-        "Approved"
       ]
     },
     {
@@ -4746,8 +4648,8 @@
       "close_date": "2027-02-28",
       "quote_id": "0Q0JQ000009TmAX0A0",
       "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 5700,
       "usd": 5700,
@@ -4757,7 +4659,7 @@
         "0Q0JQ000009TmAX0A0"
       ],
       "statuses": [
-        "Submitted for Approval"
+        "Approved"
       ]
     },
     {
@@ -4959,30 +4861,6 @@
       ]
     },
     {
-      "opp_id": "006JQ000011MYl8YAG",
-      "opp": "AdventHealth Central Texas - Killeen",
-      "account": "Rogers O'Brien Construction Co. (Dallas, TX)",
-      "owner": "Cyle Crimmins",
-      "franchise": "TX02",
-      "stage": "Closed Won",
-      "close_date": "2026-10-27",
-      "quote_id": "0Q0JQ0000098pY10AI",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 5200,
-      "usd": 5200,
-      "prob": 1,
-      "wusd": 5200,
-      "quotes": [
-        "0Q0JQ0000098pY10AI"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
       "opp_id": "006JQ000010VExRYAW",
       "opp": "LS S2B COX ETAP El Carambolo",
       "account": "Cox",
@@ -5060,7 +4938,7 @@
       "account": "Claro Development",
       "owner": "Kyle Vick",
       "franchise": "FL02",
-      "stage": "Qualification",
+      "stage": "Quoting",
       "close_date": "2026-11-30",
       "quote_id": "0Q0JQ000009EZf30AG",
       "synced": true,
@@ -5069,39 +4947,13 @@
       "currency": "USD",
       "local": 4844.28,
       "usd": 4844.28,
-      "prob": 0.1,
-      "wusd": 484.43,
+      "prob": 0.35,
+      "wusd": 1695.5,
       "quotes": [
         "0Q0JQ000009EZf30AG"
       ],
       "statuses": [
         "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000wdE6XYAU",
-      "opp": "122 Menores Ave",
-      "account": "RJ Heisenbottle Architects",
-      "owner": "Kyle Vick",
-      "franchise": "FL02",
-      "stage": "Qualification",
-      "close_date": "2026-11-30",
-      "quote_id": "0Q0JQ000007iaJt0AI",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 4779.09,
-      "usd": 4779.09,
-      "prob": 0.1,
-      "wusd": 477.91,
-      "quotes": [
-        "0Q0JQ000007iaJt0AI",
-        "0Q0JQ000007icAP0AY"
-      ],
-      "statuses": [
-        "Approved",
-        "Submitted for Approval"
       ]
     },
     {
@@ -5209,7 +5061,7 @@
       "owner": "Kyle Vick",
       "franchise": "FL02",
       "stage": "Qualification",
-      "close_date": "2026-11-30",
+      "close_date": "2027-01-31",
       "quote_id": "0Q0JQ000007dwo60AA",
       "synced": true,
       "status": "Approved",
@@ -5308,8 +5160,8 @@
       "close_date": "2026-12-01",
       "quote_id": "0Q0JQ000009UG6z0AG",
       "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 4412.39,
       "usd": 4412.39,
@@ -5319,12 +5171,12 @@
         "0Q0JQ000009UG6z0AG"
       ],
       "statuses": [
-        "Submitted for Approval"
+        "Approved"
       ]
     },
     {
       "opp_id": "006JQ00000xMf0vYAC",
-      "opp": "McCarthy - St. Louis - SSM St. Mary’s East Garage – Level 1",
+      "opp": "McCarthy - St. Louis - SSM St. Mary's East Garage – Level 1",
       "account": "McCarthy Building Companies, Inc. (KH)",
       "owner": "Marta Carlino",
       "franchise": "HCR",
@@ -5467,30 +5319,6 @@
       ]
     },
     {
-      "opp_id": "006JQ000011SkhxYAC",
-      "opp": "VSU Harvest Hub",
-      "account": "KEi Architects",
-      "owner": "Derrick Osteen",
-      "franchise": "VA01",
-      "stage": "Closed Won",
-      "close_date": "2026-10-30",
-      "quote_id": "0Q0JQ000009Atvh0AC",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 4200,
-      "usd": 4200,
-      "prob": 1,
-      "wusd": 4200,
-      "quotes": [
-        "0Q0JQ000009Atvh0AC"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
       "opp_id": "006JQ000012EEXfYAO",
       "opp": "SE01 Addition (Electrical Trade)",
       "account": "BCIT - Campus Planning",
@@ -5611,12 +5439,36 @@
       ]
     },
     {
+      "opp_id": "006JQ000012MHi5YAG",
+      "opp": "HMY- Motortown Mijas LSS S2B",
+      "account": "HMY",
+      "owner": "David Muñoz",
+      "franchise": "ESP01",
+      "stage": "Quoting",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009SHdR0AW",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "EUR",
+      "local": 3540,
+      "usd": 3965.36,
+      "prob": 0.35,
+      "wusd": 1387.88,
+      "quotes": [
+        "0Q0JQ000009SHdR0AW"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ000012KEjWYAW",
       "opp": "Thurlow",
       "account": "Anthem Properties [BC01]",
       "owner": "Matt Domanski",
       "franchise": "BC01",
-      "stage": "Prospect",
+      "stage": "Quoting",
       "close_date": "2026-12-19",
       "quote_id": "0Q0JQ000009UH330AG",
       "synced": false,
@@ -5625,8 +5477,8 @@
       "currency": "CAD",
       "local": 5550,
       "usd": 3924.98,
-      "prob": 0.1,
-      "wusd": 392.5,
+      "prob": 0.35,
+      "wusd": 1373.74,
       "quotes": [
         "0Q0JQ000009UH330AG"
       ],
@@ -5882,8 +5734,8 @@
       "account": "Willmott Dixon Construction Limited",
       "owner": "Alex Bauer",
       "franchise": "GBR04",
-      "stage": "Negotiation",
-      "close_date": "2026-11-23",
+      "stage": "Closed Won",
+      "close_date": "2026-11-25",
       "quote_id": "0Q0JQ000009P9Cb0AK",
       "synced": true,
       "status": "Approved",
@@ -5891,8 +5743,8 @@
       "currency": "GBP",
       "local": 2501,
       "usd": 3323.98,
-      "prob": 0.7,
-      "wusd": 2326.79,
+      "prob": 1,
+      "wusd": 3323.98,
       "quotes": [
         "0Q0JQ000009P9Cb0AK"
       ],
@@ -5922,32 +5774,6 @@
       ],
       "statuses": [
         "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000z4PxZYAU",
-      "opp": "The Keg - West Edmonton",
-      "account": "LFG Growth Partners / Hawksworth RG",
-      "owner": "Erick Herrmann",
-      "franchise": "HCR",
-      "stage": "Closed Won",
-      "close_date": "2026-10-27",
-      "quote_id": "0Q0JQ00000913jR0AQ",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "CAD",
-      "local": 4656,
-      "usd": 3292.74,
-      "prob": 1,
-      "wusd": 3292.74,
-      "quotes": [
-        "0Q0JQ000008t9qr0AA",
-        "0Q0JQ00000913jR0AQ"
-      ],
-      "statuses": [
-        "Submitted for Approval",
-        "Approved"
       ]
     },
     {
@@ -6030,8 +5856,8 @@
       "owner": "Jordan Holmes",
       "franchise": "GBR02",
       "stage": "Quoting",
-      "close_date": "2026-11-30",
-      "quote_id": "0Q0JQ000009KAAv0AO",
+      "close_date": "2026-12-31",
+      "quote_id": "0Q0JQ000009KAVt0AO",
       "synced": false,
       "status": "Draft",
       "status_rank": 1,
@@ -6041,8 +5867,8 @@
       "prob": 0.35,
       "wusd": 1085.71,
       "quotes": [
-        "0Q0JQ000009KAVt0AO",
-        "0Q0JQ000009KAAv0AO"
+        "0Q0JQ000009KAAv0AO",
+        "0Q0JQ000009KAVt0AO"
       ],
       "statuses": [
         "Draft"
@@ -6090,14 +5916,14 @@
       "prob": 0.1,
       "wusd": 305.18,
       "quotes": [
+        "0Q0JQ000009Awgf0AC",
         "0Q0JQ0000092Ew90AE",
-        "0Q0JQ000009AwiH0AS",
-        "0Q0JQ000009Awgf0AC"
+        "0Q0JQ000009AwiH0AS"
       ],
       "statuses": [
+        "Approved",
         "Submitted for Approval",
-        "Draft",
-        "Approved"
+        "Draft"
       ]
     },
     {
@@ -6178,22 +6004,22 @@
       "account": "Arkance USA LLC",
       "owner": "Mariano Gerez",
       "franchise": "HCR",
-      "stage": "Qualification",
-      "close_date": "2026-11-20",
+      "stage": "Closed Won",
+      "close_date": "2026-11-25",
       "quote_id": "0Q0JQ000009S4mf0AC",
       "synced": true,
-      "status": "Draft",
-      "status_rank": 1,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 2880,
       "usd": 2880,
-      "prob": 0.1,
-      "wusd": 288,
+      "prob": 1,
+      "wusd": 2880,
       "quotes": [
         "0Q0JQ000009S4mf0AC"
       ],
       "statuses": [
-        "Draft"
+        "Approved"
       ]
     },
     {
@@ -6262,12 +6088,12 @@
       "prob": 0.35,
       "wusd": 992.06,
       "quotes": [
-        "0Q0JQ000008js1F0AQ",
-        "0Q0JQ000008hn450AA"
+        "0Q0JQ000008hn450AA",
+        "0Q0JQ000008js1F0AQ"
       ],
       "statuses": [
-        "Draft",
-        "Submitted for Approval"
+        "Submitted for Approval",
+        "Draft"
       ]
     },
     {
@@ -7007,32 +6833,6 @@
       ]
     },
     {
-      "opp_id": "006JQ000010KRA2YAO",
-      "opp": "Rutland House",
-      "account": "United Infrastructure Limited",
-      "owner": "Jordan Holmes",
-      "franchise": "GBR07",
-      "stage": "Closed Won",
-      "close_date": "2026-10-27",
-      "quote_id": "0Q0JQ0000098p8D0AQ",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "GBP",
-      "local": 1605,
-      "usd": 2133.14,
-      "prob": 1,
-      "wusd": 2133.14,
-      "quotes": [
-        "0Q0JQ0000098p8D0AQ",
-        "0Q0JQ000008mkQX0AY"
-      ],
-      "statuses": [
-        "Approved",
-        "Draft"
-      ]
-    },
-    {
       "opp_id": "006JQ00000rduTfYAI",
       "opp": "EL Llantero Tumba Muerto",
       "account": "SILOS CONSULTANTS",
@@ -7063,7 +6863,7 @@
       "owner": "Alex Bauer",
       "franchise": "GBR04",
       "stage": "Quoting",
-      "close_date": "2026-12-15",
+      "close_date": "2027-01-31",
       "quote_id": "0Q0JQ000007SYFd0AO",
       "synced": false,
       "status": "Draft",
@@ -7087,7 +6887,7 @@
       "owner": "Klaus Rieke",
       "franchise": "GBR11",
       "stage": "Quoting",
-      "close_date": "2026-11-30",
+      "close_date": "2027-02-28",
       "quote_id": "0Q0JQ000007eZ4f0AE",
       "synced": false,
       "status": "Draft",
@@ -7122,9 +6922,9 @@
       "prob": 0.1,
       "wusd": 197.43,
       "quotes": [
+        "0Q0JQ000008aJCP0A2",
         "0Q0JQ000008b5k50AA",
-        "0Q0JQ000008cHjB0AU",
-        "0Q0JQ000008aJCP0A2"
+        "0Q0JQ000008cHjB0AU"
       ],
       "statuses": [
         "Submitted for Approval",
@@ -7256,6 +7056,30 @@
       ]
     },
     {
+      "opp_id": "006JQ000012DPa1YAG",
+      "opp": "TITAN - Laser Scanning and Scan to BIM Support, Windsor Salt (Windsor, ON) - CHO#01",
+      "account": "Titan Salt",
+      "owner": "Maria Mercedes Dalmaso",
+      "franchise": "HCR",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009PZ5R0AW",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 1800,
+      "usd": 1800,
+      "prob": 1,
+      "wusd": 1800,
+      "quotes": [
+        "0Q0JQ000009PZ5R0AW"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ00000rp1htYAA",
       "opp": "LocLab - NouvLR As Built Modeling Adjustment",
       "account": "LocLab",
@@ -7277,30 +7101,6 @@
       ],
       "statuses": [
         "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000012DPa1YAG",
-      "opp": "TITAN - Laser Scanning and Scan to BIM Support, Windsor Salt (Windsor, ON) - CHO#01",
-      "account": "Titan Salt",
-      "owner": "Maria Mercedes Dalmaso",
-      "franchise": "HCR",
-      "stage": "Qualification",
-      "close_date": "2026-11-17",
-      "quote_id": "0Q0JQ000009PZ5R0AW",
-      "synced": true,
-      "status": "Draft",
-      "status_rank": 1,
-      "currency": "USD",
-      "local": 1800,
-      "usd": 1800,
-      "prob": 0.1,
-      "wusd": 180,
-      "quotes": [
-        "0Q0JQ000009PZ5R0AW"
-      ],
-      "statuses": [
-        "Draft"
       ]
     },
     {
@@ -7386,7 +7186,7 @@
       "owner": "Jonas Haftmann",
       "franchise": "DEU01",
       "stage": "Quoting",
-      "close_date": "2026-12-03",
+      "close_date": "2026-12-08",
       "quote_id": "0Q0JQ000008R1Zh0AK",
       "synced": false,
       "status": "Draft",
@@ -7452,6 +7252,54 @@
       ]
     },
     {
+      "opp_id": "006JQ000012gsqQYAQ",
+      "opp": "Building C24",
+      "account": "UNSW - Sydney",
+      "owner": "Luke Chivers",
+      "franchise": "AUS04",
+      "stage": "Qualification",
+      "close_date": "2026-11-30",
+      "quote_id": "0Q0JQ000009YVyi0AG",
+      "synced": true,
+      "status": "Submitted for Approval",
+      "status_rank": 2,
+      "currency": "AUD",
+      "local": 2300,
+      "usd": 1607,
+      "prob": 0.1,
+      "wusd": 160.7,
+      "quotes": [
+        "0Q0JQ000009YVyi0AG"
+      ],
+      "statuses": [
+        "Submitted for Approval"
+      ]
+    },
+    {
+      "opp_id": "006JQ000012XJVGYA4",
+      "opp": "Ward E. Barnes Building (WEB) As-Built",
+      "account": "University of Missouri/ St Louis",
+      "owner": "Haylee Horne",
+      "franchise": "AL01",
+      "stage": "Negotiation",
+      "close_date": "2026-12-11",
+      "quote_id": "0Q0JQ000009Viu10AC",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 1604.21,
+      "usd": 1604.21,
+      "prob": 0.7,
+      "wusd": 1122.95,
+      "quotes": [
+        "0Q0JQ000009Viu10AC"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ00000y4af4YAA",
       "opp": "Scan 2 BIM Pilot - QA/QC Process Upgrade",
       "account": "Resolute Elevator",
@@ -7496,32 +7344,6 @@
         "0Q0JQ000009LkaX0AS"
       ],
       "statuses": [
-        "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ000011BWEnYAO",
-      "opp": "Building 340 - Brooklyn Navy Yard",
-      "account": "Steeldeck NY",
-      "owner": "Paul Rose",
-      "franchise": "NY02",
-      "stage": "Closed Won",
-      "close_date": "2026-10-26",
-      "quote_id": "0Q0JQ0000095Oir0AE",
-      "synced": false,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
-      "currency": "USD",
-      "local": 1580,
-      "usd": 1580,
-      "prob": 1,
-      "wusd": 1580,
-      "quotes": [
-        "0Q0JQ0000095Oir0AE",
-        "0Q0JQ0000097Pqv0AE"
-      ],
-      "statuses": [
-        "Submitted for Approval",
         "Draft"
       ]
     },
@@ -7598,38 +7420,13 @@
       ]
     },
     {
-      "opp_id": "006JQ000011ICOEYA4",
-      "opp": "Church - 1035 Turner Ave Drexel Hill, PA - Upsell - 1",
-      "account": "THREADNEEDLE ARCHITECTURE & DESIGN",
-      "owner": "Justin Davis",
-      "franchise": "PA01",
-      "stage": "Closed Won",
-      "close_date": "2026-10-30",
-      "quote_id": "0Q0JQ0000097UYr0AM",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 1470,
-      "usd": 1470,
-      "prob": 1,
-      "wusd": 1470,
-      "quotes": [
-        "0Q0JQ000009BaKj0AK",
-        "0Q0JQ0000097UYr0AM"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
       "opp_id": "006JQ000012R4sHYAS",
       "opp": "UCL Stanmore Relocation - Upsell 2 - additional roof area",
       "account": "University College London",
       "owner": "Callum Parsley",
       "franchise": "GBR02",
-      "stage": "Quoting",
-      "close_date": "2026-11-30",
+      "stage": "Closed Won",
+      "close_date": "2026-11-25",
       "quote_id": "0Q0JQ000009Tj9R0AS",
       "synced": true,
       "status": "Approved",
@@ -7637,8 +7434,8 @@
       "currency": "GBP",
       "local": 1095,
       "usd": 1455.32,
-      "prob": 0.35,
-      "wusd": 509.36,
+      "prob": 1,
+      "wusd": 1455.32,
       "quotes": [
         "0Q0JQ000009Tj9R0AS"
       ],
@@ -7691,30 +7488,6 @@
       "wusd": 497,
       "quotes": [
         "0Q0JQ000008wxhR0AQ"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000011YN7ZYAW",
-      "opp": "Ottawa Public Library - Upsell - 4 - Upsell - 2",
-      "account": "Provincial Store Fixtures Ltd",
-      "owner": "Huw Roberts",
-      "franchise": "ON03",
-      "stage": "Closed Won",
-      "close_date": "2026-10-30",
-      "quote_id": "0Q0JQ000009CgzB0AS",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "CAD",
-      "local": 2000,
-      "usd": 1414.41,
-      "prob": 1,
-      "wusd": 1414.41,
-      "quotes": [
-        "0Q0JQ000009CgzB0AS"
       ],
       "statuses": [
         "Approved"
@@ -7822,22 +7595,22 @@
       "account": "Court Atkins Architects (Bluffton, SC)",
       "owner": "Cade Loyd",
       "franchise": "NC02",
-      "stage": "Qualification",
-      "close_date": "2026-12-07",
+      "stage": "Closed Won",
+      "close_date": "2026-11-25",
       "quote_id": "0Q0JQ000009Tyhx0AC",
       "synced": true,
-      "status": "Submitted for Approval",
-      "status_rank": 2,
+      "status": "Approved",
+      "status_rank": 3,
       "currency": "USD",
       "local": 1371.92,
       "usd": 1371.92,
-      "prob": 0.1,
-      "wusd": 137.19,
+      "prob": 1,
+      "wusd": 1371.92,
       "quotes": [
         "0Q0JQ000009Tyhx0AC"
       ],
       "statuses": [
-        "Submitted for Approval"
+        "Approved"
       ]
     },
     {
@@ -7911,30 +7684,6 @@
       ],
       "statuses": [
         "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000012MHi5YAG",
-      "opp": "HMY- Motorland Mijas LSS S2B",
-      "account": "HMY",
-      "owner": "David Muñoz",
-      "franchise": "ESP01",
-      "stage": "Quoting",
-      "close_date": "2026-11-24",
-      "quote_id": "0Q0JQ000009SHdR0AW",
-      "synced": false,
-      "status": "Draft",
-      "status_rank": 1,
-      "currency": "EUR",
-      "local": 1180,
-      "usd": 1321.79,
-      "prob": 0.35,
-      "wusd": 462.63,
-      "quotes": [
-        "0Q0JQ000009SHdR0AW"
-      ],
-      "statuses": [
-        "Draft"
       ]
     },
     {
@@ -8207,30 +7956,6 @@
       ]
     },
     {
-      "opp_id": "006JQ00000znMPGYA2",
-      "opp": "Mavridis Jr. Residence",
-      "account": "CASTALO Design",
-      "owner": "Kyle Vick",
-      "franchise": "FL02",
-      "stage": "Qualification",
-      "close_date": "2026-12-31",
-      "quote_id": "0Q0JQ000008cQ050AE",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 1039.96,
-      "usd": 1039.96,
-      "prob": 0.1,
-      "wusd": 104,
-      "quotes": [
-        "0Q0JQ000008cQ050AE"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
       "opp_id": "006JQ00000pc1PGYAY",
       "opp": "14-16 Whitworth Street",
       "account": "Stevenson Whyte",
@@ -8300,30 +8025,6 @@
       ],
       "statuses": [
         "Draft"
-      ]
-    },
-    {
-      "opp_id": "006JQ000011UrVdYAK",
-      "opp": "BSIX Building - New City College - Upsell - Site Plan",
-      "account": "New City College Group",
-      "owner": "Callum Parsley",
-      "franchise": "GBR02",
-      "stage": "Closed Won",
-      "close_date": "2026-10-30",
-      "quote_id": "0Q0JQ000009BZID0A4",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "GBP",
-      "local": 736,
-      "usd": 978.19,
-      "prob": 1,
-      "wusd": 978.19,
-      "quotes": [
-        "0Q0JQ000009BZID0A4"
-      ],
-      "statuses": [
-        "Approved"
       ]
     },
     {
@@ -8452,7 +8153,7 @@
       "account": "Red Door Construction",
       "owner": "Kyle Vick",
       "franchise": "FL02",
-      "stage": "Qualification",
+      "stage": "Quoting",
       "close_date": "2026-11-30",
       "quote_id": "0Q0JQ000009QJ0D0AW",
       "synced": true,
@@ -8461,8 +8162,8 @@
       "currency": "USD",
       "local": 818.91,
       "usd": 818.91,
-      "prob": 0.1,
-      "wusd": 81.89,
+      "prob": 0.35,
+      "wusd": 286.62,
       "quotes": [
         "0Q0JQ000009QJ0D0AW"
       ],
@@ -8491,32 +8192,6 @@
         "0Q0JQ000007EbgP0AS"
       ],
       "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000011Q6ezYAC",
-      "opp": "McIntyre - Cagewash Renovation",
-      "account": "McGill University (Montreal, QC)",
-      "owner": "Huw Roberts",
-      "franchise": "ON03",
-      "stage": "Closed Won",
-      "close_date": "2026-10-28",
-      "quote_id": "0Q0JQ0000099xJp0AI",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "CAD",
-      "local": 1099.99,
-      "usd": 777.92,
-      "prob": 1,
-      "wusd": 777.92,
-      "quotes": [
-        "0Q0JQ0000099vxx0AA",
-        "0Q0JQ0000099xJp0AI"
-      ],
-      "statuses": [
-        "Draft",
         "Approved"
       ]
     },
@@ -8670,14 +8345,14 @@
       ]
     },
     {
-      "opp_id": "006JQ000011PGy9YAG",
-      "opp": "NYC SCA - PS 461K -Brooklyn - drone survey - Upsell - 1",
-      "account": "NYC - School Construction Authority",
+      "opp_id": "006JQ000012FzxZYAS",
+      "opp": "Building 340 - Brooklyn Navy Yard - Upsell - 1",
+      "account": "Steeldeck NY",
       "owner": "Paul Rose",
       "franchise": "NY02",
       "stage": "Closed Won",
-      "close_date": "2026-10-28",
-      "quote_id": "0Q0JQ0000099gCX0AY",
+      "close_date": "2026-11-19",
+      "quote_id": "0Q0JQ000009QPbt0AG",
       "synced": true,
       "status": "Approved",
       "status_rank": 3,
@@ -8687,7 +8362,55 @@
       "prob": 1,
       "wusd": 750,
       "quotes": [
-        "0Q0JQ0000099gCX0AY"
+        "0Q0JQ000009QPbt0AG"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
+      "opp_id": "006JQ00000pbn3kYAA",
+      "opp": "Audubon Zoo Odenheimer Rotunda Reptile Exhibit - Model",
+      "account": "Woodward Design + Build",
+      "owner": "David Soule",
+      "franchise": "LA01",
+      "stage": "Closed Won",
+      "close_date": "2026-11-25",
+      "quote_id": "0Q0JQ000009Lsg90AC",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 750,
+      "usd": 750,
+      "prob": 1,
+      "wusd": 750,
+      "quotes": [
+        "0Q0JQ000009Lsg90AC"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
+      "opp_id": "006JQ000012U2IrYAK",
+      "opp": "Medlin Residence",
+      "account": "Todd Christian Construction",
+      "owner": "Brett Feemster",
+      "franchise": "GA02",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009UecL0AS",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 750,
+      "usd": 750,
+      "prob": 1,
+      "wusd": 750,
+      "quotes": [
+        "0Q0JQ000009UecL0AS"
       ],
       "statuses": [
         "Approved"
@@ -8712,30 +8435,6 @@
       "wusd": 750,
       "quotes": [
         "0Q0JQ000009I7970AC"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000012FzxZYAS",
-      "opp": "Building 340 - Brooklyn Navy Yard - Upsell - 1",
-      "account": "Steeldeck NY",
-      "owner": "Paul Rose",
-      "franchise": "NY02",
-      "stage": "Closed Won",
-      "close_date": "2026-11-19",
-      "quote_id": "0Q0JQ000009QPbt0AG",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 750,
-      "usd": 750,
-      "prob": 1,
-      "wusd": 750,
-      "quotes": [
-        "0Q0JQ000009QPbt0AG"
       ],
       "statuses": [
         "Approved"
@@ -8784,30 +8483,6 @@
       "wusd": 525,
       "quotes": [
         "0Q0JQ000007xUvh0AE"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ00000pbn3kYAA",
-      "opp": "RFQ/CM: Audubon Zoo Odenheimer Rotunda Reptile Encounters",
-      "account": "Woodward Design + Build",
-      "owner": "David Soule",
-      "franchise": "LA01",
-      "stage": "Quoting",
-      "close_date": "2026-11-30",
-      "quote_id": "0Q0JQ000009Lsg90AC",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 750,
-      "usd": 750,
-      "prob": 0.35,
-      "wusd": 262.5,
-      "quotes": [
-        "0Q0JQ000009Lsg90AC"
       ],
       "statuses": [
         "Approved"
@@ -8886,6 +8561,30 @@
       ]
     },
     {
+      "opp_id": "006JQ000012UF6QYAW",
+      "opp": "Venetian High Limit Slots - Upsell - 1",
+      "account": "BLOC9 Architecture PLLC",
+      "owner": "Teagan Pahl",
+      "franchise": "NV01",
+      "stage": "Qualification",
+      "close_date": "2026-11-24",
+      "quote_id": "0Q0JQ000009UlAn0AK",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "USD",
+      "local": 750,
+      "usd": 750,
+      "prob": 0.1,
+      "wusd": 75,
+      "quotes": [
+        "0Q0JQ000009UlAn0AK"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ00000qpyaUYAQ",
       "opp": "17214 Bellevue",
       "account": "Lochwood-Lozier Family LLC",
@@ -8910,6 +8609,31 @@
       ]
     },
     {
+      "opp_id": "006JQ000011TOp3YAG",
+      "opp": "CC5",
+      "account": "Lark Group [BC01]",
+      "owner": "Matt Domanski",
+      "franchise": "BC01",
+      "stage": "Closed Won",
+      "close_date": "2026-11-05",
+      "quote_id": "0Q0JQ000009G9Gf0AK",
+      "synced": true,
+      "status": "Approved",
+      "status_rank": 3,
+      "currency": "CAD",
+      "local": 1049.99,
+      "usd": 742.56,
+      "prob": 1,
+      "wusd": 742.56,
+      "quotes": [
+        "0Q0JQ000009B63J0AS",
+        "0Q0JQ000009G9Gf0AK"
+      ],
+      "statuses": [
+        "Approved"
+      ]
+    },
+    {
       "opp_id": "006JQ000011YclqYAC",
       "opp": "Save-On-Foods - 2258 Ocean Park",
       "account": "Pattison Food Group",
@@ -8928,31 +8652,6 @@
       "wusd": 742.56,
       "quotes": [
         "0Q0JQ000009CqfB0AS"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000011TOp3YAG",
-      "opp": "CC5",
-      "account": "Lark Group [BC01]",
-      "owner": "Matt Domanski",
-      "franchise": "BC01",
-      "stage": "Closed Won",
-      "close_date": "2026-11-05",
-      "quote_id": "0Q0JQ000009G9Gf0AK",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "CAD",
-      "local": 1049.99,
-      "usd": 742.56,
-      "prob": 1,
-      "wusd": 742.56,
-      "quotes": [
-        "0Q0JQ000009G9Gf0AK",
-        "0Q0JQ000009B63J0AS"
       ],
       "statuses": [
         "Approved"
@@ -9065,8 +8764,8 @@
       "account": "Structure Tone",
       "owner": "Maria Mercedes Dalmaso",
       "franchise": "HCR",
-      "stage": "Negotiation",
-      "close_date": "2026-11-30",
+      "stage": "Closed Won",
+      "close_date": "2026-11-24",
       "quote_id": "0Q0JQ000008tAQM0A2",
       "synced": true,
       "status": "Approved",
@@ -9074,8 +8773,8 @@
       "currency": "USD",
       "local": 500,
       "usd": 500,
-      "prob": 0.7,
-      "wusd": 350,
+      "prob": 1,
+      "wusd": 500,
       "quotes": [
         "0Q0JQ000008tAQM0A2"
       ],
@@ -9230,6 +8929,30 @@
       ]
     },
     {
+      "opp_id": "006JQ000012cZ9ZYAU",
+      "opp": "HMY- 30 Motortown en Madrid - LSS S2B",
+      "account": "HMY",
+      "owner": "David Muñoz",
+      "franchise": "ESP01",
+      "stage": "Demo",
+      "close_date": "2026-12-08",
+      "quote_id": "0Q0JQ000009XKXR0A4",
+      "synced": false,
+      "status": "Draft",
+      "status_rank": 1,
+      "currency": "EUR",
+      "local": 2.5,
+      "usd": 2.8,
+      "prob": 0.25,
+      "wusd": 0.7,
+      "quotes": [
+        "0Q0JQ000009XKXR0A4"
+      ],
+      "statuses": [
+        "Draft"
+      ]
+    },
+    {
       "opp_id": "006JQ000010i3EbYAI",
       "opp": "S2B - COMPLEJO HIDROELÉCTRICO ACARAY - YGUAZÚ",
       "account": "Dekalyseis",
@@ -9254,14 +8977,14 @@
       ]
     },
     {
-      "opp_id": "006JQ000011XfGDYA0",
-      "opp": "77091 - Skanska - JMH - ED Expansion and Renovation Project-PPR",
-      "account": "Multivista FL02_Miami",
+      "opp_id": "006JQ000012FaW9YAK",
+      "opp": "89097 - Bugatti 7 8 - CHO#01 Extra Setups",
+      "account": "Multivista MO01_Kansas, Missouri and Illinois",
       "owner": "Mariano Franchini",
       "franchise": "HCR",
       "stage": "Closed Won",
-      "close_date": "2026-10-30",
-      "quote_id": "0Q0JQ000009CW0X0AW",
+      "close_date": "2026-11-18",
+      "quote_id": "0Q0JQ000009QFpR0AW",
       "synced": true,
       "status": "Approved",
       "status_rank": 3,
@@ -9271,7 +8994,7 @@
       "prob": 1,
       "wusd": 0,
       "quotes": [
-        "0Q0JQ000009CW0X0AW"
+        "0Q0JQ000009QFpR0AW"
       ],
       "statuses": [
         "Approved"
@@ -9344,30 +9067,6 @@
       "wusd": 0,
       "quotes": [
         "0Q0JQ000009E5970AC"
-      ],
-      "statuses": [
-        "Approved"
-      ]
-    },
-    {
-      "opp_id": "006JQ000012FaW9YAK",
-      "opp": "89097 - Bugatti 7 8 - CHO#01 Extra Setups",
-      "account": "Multivista MO01_Kansas, Missouri and Illinois",
-      "owner": "Mariano Franchini",
-      "franchise": "HCR",
-      "stage": "Closed Won",
-      "close_date": "2026-11-18",
-      "quote_id": "0Q0JQ000009QFpR0AW",
-      "synced": true,
-      "status": "Approved",
-      "status_rank": 3,
-      "currency": "USD",
-      "local": 0,
-      "usd": 0,
-      "prob": 1,
-      "wusd": 0,
-      "quotes": [
-        "0Q0JQ000009QFpR0AW"
       ],
       "statuses": [
         "Approved"
