@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:44:58.773Z",
+  "generatedAt": "2026-12-02T16:42:20.048Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -8,152 +8,526 @@
       "totalIssues": 3379,
       "statusSummary": {
         "To Do": 17,
-        "In Progress": 41,
-        "Done": 3321
+        "In Progress": 39,
+        "Done": 3323
       },
       "issues": [
         {
-          "key": "SCAN-6629",
-          "summary": "Scan to Services - MA01 - 90465 - Criterium Dudka Engineers  - 120 West 7th Street ",
-          "status": "S2S Production",
+          "key": "SCAN-6647",
+          "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
+          "status": "S2S Queue",
           "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
+          "assignee": "sirajudheen",
+          "priority": "High",
           "type": "ScanTo",
-          "updated": "2026-12-02T03:36:05.781-0700",
-          "dueDate": "2026-12-10",
-          "created": "2026-11-24T13:42:30.131-0700",
+          "updated": "2026-12-02T09:30:03.201-0700",
+          "dueDate": "2027-01-15",
+          "created": "2026-11-30T04:03:37.351-0700",
           "resolutionDate": null,
           "deliveryStatus": null,
-          "territory": "MA01",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 1518.17,
-          "squareFootage": 7172,
-          "projectName": "120 West 7th Street",
+          "territory": "GBR02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 24057.3,
+          "squareFootage": 120455,
+          "projectName": "Zedwell City",
           "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ma01/90465/3D Point Clouds/2026-11-12",
-          "mapLink": "https://maps.app.goo.gl/DHyep8akQgj1H25G8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000wH2DiYAK/view",
-          "quotedTurnaround": 7,
-          "projectId": "90465",
-          "originalDueDate": "2026-12-10",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503865/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/8QExJyUr9W9GUevG9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000xeAbQYAU/view",
+          "quotedTurnaround": 34,
+          "projectId": "503865",
+          "originalDueDate": "2027-01-15",
           "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-11-25",
-          "dataValidatedDate": "2026-12-01",
+          "components": [],
+          "inProgressDate": "2026-11-30",
+          "dataValidatedDate": "2026-11-30",
           "comments": [
             {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-01T09:57:52.612-0700",
-              "body": ""
+              "author": "Alvin Chan",
+              "created": "2026-12-02T04:03:07.111-0700",
+              "body": "Hi Constanza, Hope you are doing well. I wanted to follow up and check whether there have been any updates on this project since our last correspondence. We are currently under huge pressure from the client regarding the delivery programme, so any update you can provide would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T07:17:30.840-0700",
+              "body": "Hi Constanza, To add to my previous email, Phase 1 should include the exterior areas together with the internal areas from Level 1 to Roof level. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T07:16:10.792-0700",
+              "body": "Hi Constanza,  \nMany thanks for your update. If at all possible, we would be very grateful if you could provide the revised delivery date as early as possible. We are currently under significant pressure from the client and would like to provide them with an update as soon as possible. Any information you can share ahead of Friday would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Scan to Services",
+              "created": "2026-12-01T07:11:17.332-0700",
+              "body": "Hi Alvin,  \nPerfect, thank you very much for the additional comments and clarification.  \nWe will review everything and confirm the delivery date by Thursday or Friday this week, so you can share the update with the client accordingly.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T04:28:29.888-0700",
+              "body": "Hi Constanza,  \nMany thanks for the reply.  \nTo add more context, some of the floor originally in phase 1 was moved to phase 2 due to site condition. Some in theory, the phase 1 work should be less than the one quoted in spreadsheet.   \nIt will be much appreciated if you can reply to us as the client is pushing us for the delivery date.  \nAny questions or clarifications needed, please do not hesitate to let us know. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Scan to Services",
+              "created": "2026-12-01T04:22:02.492-0700",
+              "body": "Hi Alvin,  \nThank you for your email.  \nThe project is currently in the setup stage. Once we have a clearer view of the proposed timelines for each phase, we will share the corresponding dates with you.  \nAt this point, the estimated final delivery date of January 15 reflects the combined turnaround times of both phases.  \nWe will keep you informed as soon as we have further details and a more accurate timeline to share.   \nThank you for your understanding.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T03:19:02.470-0700",
+              "body": "Hi Team, Hope you are doing well, and thank you for validating the project data. Could you please review the estimated delivery date for this project? According to the spreadsheet, the current Phase 1 scope is expected to take approximately 18-20 working days through the Scan to Services process. Based on this, the estimated delivery date of 15 January appears to be a lot later than we anticipated. We would appreciate it if you could review the timeline and confirm the expected delivery date. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
             },
             {
               "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-01T07:56:44.690-0700",
-              "body": ""
+              "created": "2026-11-30T13:48:04.796-0700",
+              "body": "please take a look at this project. Thanks"
             },
             {
-              "author": "Automation for Jira",
-              "created": "2026-11-30T05:00:20.418-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-30T12:00:17.445-0700",
+              "body": "Please find the attached Scope for details2-phased project\nRevit Version: Revit 2024Revit Template: Template from Ryder /gbr02/503865/Project Information/Project TemplatesProject Base Point and True North:Easting: 532650.0Northing:181120.0Elevation: 0.0Angle to True North: 0.00Model Coordination: Due to the above, we cannot guarantee alignment between those files and the survey model we will produce. Multivista will not align the existing models to the new produced model.Originator code: We suggest to use MVS as the originator code if no objection.Modelling methodology:Naming of levels: Multivista will follow the naming convention from the BEP section 3.3.Object naming: Multivista will lean onto the object naming from BEP section 3.4.Workset: Please review if there are any requirements regarding to workset in BEP\nBEP and existing model: /gbr02/503865/Project Information/Other Project Information"
             },
             {
-              "author": "Automation for Jira",
-              "created": "2026-11-27T05:00:20.463-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-25T14:27:32.623-0700",
-              "body": "Email sent to customer requesting checklist."
+              "author": "Multivista",
+              "created": "2026-11-30T04:03:41.572-0700",
+              "body": "(587 kB)\n (597 kB)"
             }
           ]
         },
         {
-          "key": "SCAN-6398",
-          "summary": "Revisions - Scan to Services - PA01 - 90338 - Oliver Construction - MB Kia",
-          "status": "Revisions",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "High",
+          "key": "SCAN-5920",
+          "summary": "tScan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse",
+          "status": "Waiting for Scan Data",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
           "type": "ScanTo",
-          "updated": "2026-12-02T03:07:41.444-0700",
-          "dueDate": "2026-12-02",
-          "created": "2026-09-30T08:08:27.998-0700",
+          "updated": "2026-12-02T09:29:22.171-0700",
+          "dueDate": null,
+          "created": "2026-05-20T07:46:53.983-0700",
           "resolutionDate": null,
           "deliveryStatus": null,
-          "territory": "PA01",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 15847.01,
-          "squareFootage": 30000,
-          "projectName": "MB Kia",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/90338",
-          "mapLink": "https://maps.app.goo.gl/iYsv1Vd25NuGjSxN7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000105ETFYA2/view",
-          "quotedTurnaround": 20,
-          "projectId": "90338",
-          "originalDueDate": "2026-10-29",
+          "territory": "GA01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 11698.11,
+          "squareFootage": 20216,
+          "projectName": "Forsyth County Courthouse",
+          "projectType": "Government",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/84378/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/jpBfd2GoHijvv7vx5",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbvRdYAI/view",
+          "quotedTurnaround": 22,
+          "projectId": "84378",
+          "originalDueDate": null,
           "additionalInfo": null,
           "components": [
-            "Revisions - Free Fix"
+            "Checklist Missing",
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
           ],
-          "inProgressDate": "2026-10-01",
-          "dataValidatedDate": "2026-10-01",
+          "inProgressDate": "2026-05-20",
+          "dataValidatedDate": null,
           "comments": [
             {
-              "author": "Martin Isola",
-              "created": "2026-10-16T08:19:39.546-0700",
-              "body": "Hi Justin,\nI was speaking with the team this morning, and we need a bit more time to finish the plans to the quality standard we like to deliver.\nAs we originally discussed, the plans will be ready by Monday, October 19. We appreciate your patience and understanding, and we're working as quickly as possible to get them completed.\nThanks, \nMartin"
+              "author": "Automation for Jira",
+              "created": "2026-05-29T05:00:28.776-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
             },
             {
-              "author": "Justin Davis",
-              "created": "2026-10-16T06:00:31.895-0700",
-              "body": "Hey Martin,   \nJust checking to see if there is any chance, we can get these plans today? The client just called and is very upset we don't have them. I know our team is moving as fast as possible just want to see what we can get him now. Thanks.   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+              "author": "Automation for Jira",
+              "created": "2026-05-27T05:01:22.301-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
             },
             {
-              "author": "Martin Isola",
-              "created": "2026-10-08T07:23:03.866-0700",
-              "body": "Hi,\nWe currently have a delivery date of October 19. If we are able to complete portions of the work earlier, we will send them ahead of that date.\nThank you."
+              "author": "Automation for Jira",
+              "created": "2026-05-25T05:01:43.719-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
             },
             {
-              "author": "Justin Davis",
-              "created": "2026-10-08T05:48:50.158-0700",
-              "body": "Hi Martin,   \nJust wanted to see if we had a date yet for the site plan and elevations? Sorry this client is getting a lot of pressure to get these and hes pushing us. Thank you for the efforts!  \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+              "author": "Automation for Jira",
+              "created": "2026-05-22T05:01:05.048-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
             },
             {
-              "author": "Martin Isola",
-              "created": "2026-10-01T11:38:26.935-0700",
-              "body": "Hi Justin,\nI need to confirm, but about 2 weeks.\nThanks"
-            },
-            {
-              "author": "Justin Davis",
-              "created": "2026-10-01T10:50:10.331-0700",
-              "body": "Martin,   \nOne last thing, is there a time frame I can give them for the site plan and exterior elevations? Thanks   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+              "author": "Automation for Jira",
+              "created": "2026-05-21T10:37:46.232-0700",
+              "body": "Email sent to customer requesting checklist."
             },
             {
               "author": "Martin Isola",
-              "created": "2026-10-01T09:29:03.129-0700",
-              "body": ""
+              "created": "2026-05-21T10:37:39.739-0700",
+              "body": "Hi Ed,\nThank you for the clarification. I completely understand that this is a unique scope of work and differs from our typical projects.\nHowever, we absolutely need a checklist showing the exact scope that needs to be reviewed and incorporated into the model. The checklist must reflect what was sold to the client and define the true intention of the ticket; it is the only reliable way we have to communicate the production requirements to the modeling team.\nEven for a one-time update, we cannot bypass this step. The system strictly requires a checklist to move forward, and I am unable to advance the project without it.\nPlease provide the checklist as soon as possible so we can properly route this project to production.\nBest regards,"
+            },
+            {
+              "author": "Edgar Dulog",
+              "created": "2026-05-20T14:21:02.807-0700",
+              "body": "Hi Martin,\nThis a unique scope of work and is unlike anything to date.\nThere's currently nothing built out for this on a checklist.\nYou will only be updating the existing model one time after ALL MEP and Finished point cloud files have been delivered.\nThanks\nEd DulogReality Capture Technician3D Laser Scanning | Webcam\nMultivista, part of HexagonM: 404-663-8272multivista.com<https://www.multivista.com/>\nGet Outlook for Android<https://aka.ms/AAb9ysg>________________________________From: Martin Isola <jira@multivista.atlassian.net>Sent: Wednesday, May 20, 2026 4:32:45 PMTo: Edgar Dulog - Multivista <e.dulog@multivista.com>Subject:  Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse\n—-—-—-—Reply above this line.\nMartin Isola commented:\nHi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks\nRespectfully yours,\nHexagon Scan to Servicesscantoservices@multivista.com<scantoservices@multivista.com>\nView request<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6ImJlYTg2YWZhMjFmZjYxMWZiMjlkY2E2NzhjMzY2NmY5OTc2MTc0ZWFiZmNlNmVjMjc1NjQzZDMxZjg4MGNmN2QiLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiMTM4MTEiLCJpc3N1ZSI6IlNDQU4tNTkyMCJ9LCJleHAiOjE3ODE3MjgzNDIsImlhdCI6MTc3OTMwOTE0Mn0.BP3ZKuhbsQqv9bOuKqktwhHJPbBPZJDkoTBHQv4LA9A&sda_source=notification-email> · Turn off this request's notifications<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920/unsubscribe?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6IjA4ODE5YjNmNTY4YTYwZjRlODBmNzc5NzU2YzZlNzMxN2FiZjIzYTQ4NGZkZGE2MjI4MjUxYjUyMmJkM2JkYzciLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiNzEyMDIwOjk0MjVmNTkzLWVlMTQtNDkyNC04ZjJmLTA5MmY3NWNkMjI1ZCIsImlzc3VlIjoiU0NBTi01OTIwIn0sImV4cCI6MTc4MTcyODM0MiwiaWF0IjoxNzc5MzA5MTQyfQ.kgqEDeZ1J6IT86_t7aycsXdZHnyNyG1r4FIZjKIbtuw>\nThis is shared with Edgar Dulog, Brent Pearce, and Will Harnish.\nPowered by Jira Service Management<https://www.atlassian.com/software/jira/service-desk/powered-by?utm_medium=jira-in-product&utm_source=jira_service_desk_email_footer&utm_content=multivista>\nSent on May 20, 2026 1:32:22 PM PDThttps://usw2-track.atlassian.com/CI0/0101019e47173c31-aebcd868-46c3-4f3f-a8a5-34697cec634d-000000/1WfBqGWv-TUzP6lBPEJaRxTRZecMjoJ3W171Lh9rM5U=452"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-20T13:31:52.344-0700",
+              "body": "Email sent to customer requesting checklist."
             },
             {
               "author": "Martin Isola",
-              "created": "2026-10-01T09:28:51.798-0700",
-              "body": "Hi,\nWe can expedite the site plan and exterior elevations by delivering those first, followed by the complete model as a second phase. This would allow the client to get the most critical drawings earlier while the remainder of the project is still in production.\nOn another note, I noticed that the quote has not yet been submitted for approval. Please submit it as soon as possible so we can review the rush option and confirm the revised schedule.\nThanks,"
-            },
-            {
-              "author": "Justin Davis",
-              "created": "2026-09-30T11:33:06.975-0700",
-              "body": "Hey Guys,   \nThis client is willing to pay a rush fee if that’s possible. They need the site and elevations asap. Let me know if there is anything we can do to get them those plans before the final deliverable is done and what that timeline/cost might look like. Thanks   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+              "created": "2026-05-20T13:31:45.662-0700",
+              "body": "Hi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks"
             },
             {
               "author": "Multivista",
-              "created": "2026-09-30T08:08:30.537-0700",
+              "created": "2026-05-20T07:46:56.292-0700",
+              "body": ""
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6649",
+          "summary": "Scan to Services - GA02 - 87716 - MB Kahn - MUSC Health - West Campus SCAN",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "Brian Nahuel Aduco",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T09:23:45.248-0700",
+          "dueDate": "2026-12-09",
+          "created": "2026-11-30T07:48:26.412-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA02",
+          "serviceType": "Floor Flatness Report",
+          "price": 2520,
+          "squareFootage": 65170,
+          "projectName": "West Campus SCAN",
+          "projectType": "Retail",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/87716/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/EHvrWk5Y4DdTuvKJ8",
+          "salesforceLink": "https://mds.lightning.force.com/lightning/r/Opportunity/006JQ00000jIwBhYAK/view; https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011wcrpYAA/view",
+          "quotedTurnaround": 7,
+          "projectId": "87716",
+          "originalDueDate": "2026-12-09",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-30",
+          "dataValidatedDate": "2026-11-30",
+          "comments": [
+            {
+              "author": "Mark King",
+              "created": "2026-12-01T15:01:26.311-0700",
+              "body": "Hi  - can you update what the issue is with this? Do you know why Brett added me into this."
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-12-01T13:09:43.411-0700",
+              "body": "Mark we need help with this! This is from the RTC 500 screwing the data up! \nBrett T. Feemster \nSenior Regional Partner & Director of National Accounts\n>Multivista, part of Hexagon \nM:706-338-5773 \nmultivista.com"
+            },
+            {
+              "author": "Brian Nahuel Aduco",
+              "created": "2026-12-01T13:07:08.603-0700",
+              "body": "Hi  , we downloaded the DXF, but it doesn't seem to be right. Here is a screenshot of how it looks on our end:\nCould you please re-upload it? Maybe a DWG format would be more useful.Thanks"
+            },
+            {
+              "author": "Brian Nahuel Aduco",
+              "created": "2026-12-01T08:33:42.100-0700",
+              "body": "That is perfect for us, thanks Patrick!"
+            },
+            {
+              "author": "Patrick Strickland",
+              "created": "2026-12-01T07:17:30.428-0700",
+              "body": "Hey Brian,  \nI put all the newer files labeled Post Demo. Also the DXF file is in there as well. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
+            },
+            {
+              "author": "Brian Nahuel Aduco",
+              "created": "2026-12-01T05:35:43.297-0700",
+              "body": "Hi  \nWe’ve been reviewing the point cloud and expect to deliver the FFR tomorrow (we’ll aim for EOD today, though I can’t guarantee it 100%). To help speed things up, I have two quick questions:\nWe see several point clouds on the FTP—could you confirm which ones we should be working with?\n\nAccording to the checklist, we need to overlay the analysis onto a drawing. Could you please share that file with us? Ideally in .dwg format, as that will help us save time.\n\nThanks in advance,"
+            },
+            {
+              "author": "Brian Nahuel Aduco",
+              "created": "2026-11-30T12:49:36.612-0700",
+              "body": "Yes Brett, thanks"
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-30T12:45:37.396-0700",
+              "body": "This one? \nBrett T. Feemster \nSenior Regional Partner & Director of National Accounts\n>Multivista, part of Hexagon \nM:706-338-5773 \nmultivista.com\n (154 kB)"
+            },
+            {
+              "author": "Brian Nahuel Aduco",
+              "created": "2026-11-30T12:43:26.860-0700",
+              "body": "Hi Bret, we are downloading the point cloud and I'll let you know how soon we can deliver this report. In the meantime, I wanted to ask if you could share the PPR checklist for this project with us, as it contains important information for us to understand the scope.Thanks"
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-30T12:21:36.027-0700",
+              "body": "<!--[if gte mso 9]>  \nPlease expedite this ASAP \nBrett T. Feemster \nSenior Regional Partner & Director of National Accounts\n>Multivista, part of Hexagon \nM:706-338-5773 \nmultivista.com"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6633",
+          "summary": "Scan to Services - GA02 - 91048 - Court Atkins Group - Sea Turtle Patrol Renovation",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Melina Aldana Gavioli",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T08:56:33.394-0700",
+          "dueDate": "2026-12-14",
+          "created": "2026-11-25T10:06:20.408-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 4500.18,
+          "squareFootage": 12000,
+          "projectName": "Sea Turtle Patrol Renovation",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91048/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/K3dxPFtNDbJnF5UQ8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UQwsYAG/view",
+          "quotedTurnaround": 12,
+          "projectId": "91048",
+          "originalDueDate": "2026-12-14",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-11-26",
+          "dataValidatedDate": "2026-11-26",
+          "comments": [
+            {
+              "author": "Patrick Strickland",
+              "created": "2026-12-01T09:03:31.393-0700",
+              "body": "Hey Melinda the UAV is up now. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
+            },
+            {
+              "author": "Patrick Strickland",
+              "created": "2026-11-27T12:46:45.585-0700",
+              "body": "Yes this will be up later today. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-27T12:18:22.830-0700",
+              "body": "Patrick can you advise? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 2:17 PM, Brett Feemster - Multivista <b.feemster@multivista.com> wrote:\n﻿ True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-27T12:17:56.950-0700",
+              "body": "True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Melina Aldana Gavioli",
+              "created": "2026-11-27T11:09:48.655-0700",
+              "body": "Also, could you please specify which modelling methodology is required for this project? It was not marked in the checklist. \nPlease confirm as soon as possible so we can proceed.Thanks in advance."
+            },
+            {
+              "author": "Melina Aldana Gavioli",
+              "created": "2026-11-27T10:35:13.476-0700",
+              "body": "Hi Team, I’m currently setting up the project with the client’s template. Just to double check, could you please confirm if it’s okay to keep only these three levels (First Floor, Second Floor and Roof) and remove the remaining ones?\nPlease confirm as soon as possible so we can proceed.Thanks in advance."
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-27T07:52:01.576-0700",
+              "body": "Squared up And zerod \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 5:47 AM, Maria Constanza Aguero Gomez <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-27T03:46:08.564-0700",
+              "body": "Hi team, could you please specify your needs regarding this point in Notes?  There are no coordinates for this project so the Revit Control Points will remain as 0,0,0. Please let us know your comments. Thanks."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-26T08:44:15.741-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-25T10:06:22.816-0700",
               "body": "(213 kB)"
             }
           ]
+        },
+        {
+          "key": "SCAN-6337",
+          "summary": "Scan to Services - GBR02 - 503524 - Vinci Construction - HOLLY PARK ESTATE 10x Buildings - 149-179 Holly Park",
+          "status": "Done",
+          "statusCategory": "Done",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T08:23:02.809-0700",
+          "dueDate": "2026-11-16",
+          "created": "2026-09-15T13:54:21.747-0700",
+          "resolutionDate": "2026-11-16T13:41:47.955-0700",
+          "deliveryStatus": "On time",
+          "territory": "GBR02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 35789.29,
+          "squareFootage": 325512,
+          "projectName": "149-179 Holly Park",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503524/3D Point clouds",
+          "mapLink": "https://maps.app.goo.gl/5Cc2habSw5yVG7Zm9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000q7QnqYAE/view",
+          "quotedTurnaround": 40,
+          "projectId": "503524",
+          "originalDueDate": "2026-11-11",
+          "additionalInfo": "Delivery Schedule and Final Due date agreed with the Franchise",
+          "components": [
+            "Franchise Delay"
+          ],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
+        {
+          "key": "SCAN-6406",
+          "summary": "Scan to Services - NY02 - 89890 - About the Work - NYC Center",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T08:06:05.309-0700",
+          "dueDate": "2026-12-18",
+          "created": "2026-10-02T12:46:30.025-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "NY02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 65795,
+          "squareFootage": 165000,
+          "projectName": "NYC Center",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/89890/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/bV1n2EtDdTCxLRjd9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000qjZA9YAM/view",
+          "quotedTurnaround": 50,
+          "projectId": "89890",
+          "originalDueDate": "2026-12-18",
+          "additionalInfo": null,
+          "components": [
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-10-02",
+          "dataValidatedDate": "2026-10-09",
+          "comments": [
+            {
+              "author": "Liviu NY",
+              "created": "2026-10-09T13:24:47.586-0700",
+              "body": "Martin,  \nI understand that this is a large project, but we still need to keep things moving forward. It has been a week since we sent the initial point cloud, and we still need some guidance on the areas where you identified issues.  \nCould you please share a few screenshots and/or the names of the specific setups and areas where you encountered problems? This would help us better understand the issues and determine the next steps. ||Liviu Hrituleac |\n>Operations Manager 3D Laser Scanning | NY | NJ | CT |  Office (914) 358-5636  Mobile (914) 512-4425  \nwww.multivista.com  30 Glenn Street, White Plains, NY 10603  !! \nOn Oct 9, 2026, at 16:13, Martin Isola <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-09T13:12:40.758-0700",
+              "body": "Hi Liviu,\nI haven’t had a chance to put together the report yet.\nIn the meantime, please don’t wait for my QC comments before starting to review the point cloud and working on reducing the double lines. We’re going to need the cleanest point cloud possible, and ideally a fully corrected point cloud to avoid issues during production.\nIf the problem appears to be isolated, our preference is always to have the entire point cloud reviewed and corrected so we can avoid similar issues elsewhere in the project.\nCould we also please involve the 3D Laser Support  team to assist with the review and corrections? Their support will help us identify and resolve any registration issues as early as possible.\nThanks,"
+            },
+            {
+              "author": "Liviu NY",
+              "created": "2026-10-07T13:58:29.649-0700",
+              "body": "Okay, if it is an isolated area, can I send you only that specific floor/area? or do you still need me to export the entire building?  \nThank you. \n \n \nLiviu Hrituleac Operations Manager - 3D Laser Scanning : NY : NJ : CT : Office (914) 358-5636 Mobile (914) 512-4425 \nwww.multivista.com \n  30 Glenn Street, White Plains, NY 10603  \nhttp://www.multivista.com/ \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-07T13:50:28.621-0700",
+              "body": "Hi Liviu,\nI’ve been reviewing the point cloud and found a few areas where I’m seeing what appears to be double lines.\nI’ll continue inspecting the cloud and tomorrow I’ll send over some screenshots so your team can review the registration and verify whether any adjustments are needed.\nIn the meantime, we’re putting the team together and setting up the models so we can get started. However, we will need the point cloud to be reviewed before moving too far into production.\nThanks for your help with this."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-07T09:57:21.158-0700",
+              "body": "Hi Liviu,\nI am working on the preliminary QC for this point cloud. The downloading time was longer than we expect. \nI will have the delivery date shortly.\nThanks"
+            },
+            {
+              "author": "Liviu NY",
+              "created": "2026-10-07T09:34:38.503-0700",
+              "body": "Hi Team, any news on this one?"
+            },
+            {
+              "author": "Liviu NY",
+              "created": "2026-10-02T13:54:14.345-0700",
+              "body": "Done. lgsx is also uploaded now."
+            },
+            {
+              "author": "Liviu NY",
+              "created": "2026-10-02T12:58:40.246-0700",
+              "body": "Hi Martin, It’s uploading as we speak. It’s a huge file, 55 GB, about one hour remaining. \n \n \nLiviu Hrituleac Operations Manager - 3D Laser Scanning : NY : NJ : CT : Office (914) 358-5636 Mobile (914) 512-4425 \nwww.multivista.com \n  30 Glenn Street, White Plains, NY 10603  \nhttp://www.multivista.com/ \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-02T12:49:34.793-0700",
+              "body": "Hi team, could you please upload the LSGX file to the FTP?\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-10-02T12:46:32.848-0700",
+              "body": "(214 kB)\n (4.46 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6566",
+          "summary": "Scan to Services - AUS04 - 300166 - UNSW - Building F25",
+          "status": "Done",
+          "statusCategory": "Done",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T08:05:41.733-0700",
+          "dueDate": "2026-12-02",
+          "created": "2026-11-10T23:59:19.014-0700",
+          "resolutionDate": "2026-12-02T08:05:41.705-0700",
+          "deliveryStatus": "On time",
+          "territory": "AUS04",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 2829.72,
+          "squareFootage": 5000,
+          "projectName": "Building F25",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-au/aus04/300166/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/G6Vc7a7uqPBFnnvF6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011eNBKYA2/view",
+          "quotedTurnaround": 12,
+          "projectId": "300166",
+          "originalDueDate": "2026-11-27",
+          "additionalInfo": null,
+          "components": [
+            "Franchise Delay",
+            "Registration Error",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
+        {
+          "key": "SCAN-6652",
+          "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City_Phase 1",
+          "status": "In Progress",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "Sub-task",
+          "updated": "2026-12-02T07:01:05.416-0700",
+          "dueDate": null,
+          "created": "2026-12-02T07:00:49.060-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": null,
+          "serviceType": null,
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": null,
+          "quotedTurnaround": null,
+          "projectId": null,
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-02",
+          "dataValidatedDate": null,
+          "comments": []
         },
         {
           "key": "SCAN-6583",
@@ -163,7 +537,7 @@
           "assignee": "Rojes Malachi",
           "priority": "Unprioritized",
           "type": "ScanTo",
-          "updated": "2026-12-02T02:27:22.880-0700",
+          "updated": "2026-12-02T06:52:44.838-0700",
           "dueDate": "2026-12-11",
           "created": "2026-11-13T12:08:14.114-0700",
           "resolutionDate": null,
@@ -240,88 +614,690 @@
           ]
         },
         {
-          "key": "SCAN-6566",
-          "summary": "Scan to Services - AUS04 - 300166 - UNSW - Building F25",
-          "status": "S2S QC",
+          "key": "SCAN-6651",
+          "summary": "Upsell - Scan to Services - TN02 - 89227 - Mc3lroy Architecture - Yazoo City Fire Station - Upsell",
+          "status": "S2S Queue",
           "statusCategory": "In Progress",
+          "assignee": "Abhilasha Kumari",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T06:43:20.371-0700",
+          "dueDate": "2026-12-07",
+          "created": "2026-12-01T12:40:35.592-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "TN02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 105,
+          "squareFootage": 10000,
+          "projectName": "Yazoo City Fire Station",
+          "projectType": "Government",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/tn02/89227",
+          "mapLink": "https://maps.app.goo.gl/ByFXG5rkgxVp9gGC7",
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000zNYsJYAW%2Fview&data=05%7C02%7Ca.chavez%40multivista.com%7C2776767a27974bf7f8fd08df0aa4ad23%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639241374554030985%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0HBCTZxlf7OfTQ%2FI1m8qGQOruY8Kb7sfykvzZTPT32U%3D&reserved=0",
+          "quotedTurnaround": 4,
+          "projectId": "89227",
+          "originalDueDate": "2026-12-07",
+          "additionalInfo": null,
+          "components": [
+            "Revisions - Upsell"
+          ],
+          "inProgressDate": "2026-12-01",
+          "dataValidatedDate": "2026-12-01",
+          "comments": [
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-01T12:41:53.225-0700",
+              "body": "Please create this section and add it to the deliverables:"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-01T12:40:39.204-0700",
+              "body": "Comment by: Multivista on 09/10/2026"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-01T12:40:39.175-0700",
+              "body": "Comment by: Martin Isola on 09/10/2026"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6611",
+          "summary": "Scan to Services - NY02 - 90788 - Steeldeck NY - BUILDING 340",
+          "status": "Done",
+          "statusCategory": "Done",
           "assignee": "Rojes Malachi",
           "priority": "Unprioritized",
           "type": "ScanTo",
-          "updated": "2026-12-02T02:19:30.235-0700",
+          "updated": "2026-12-02T05:34:33.705-0700",
           "dueDate": "2026-12-02",
-          "created": "2026-11-10T23:59:19.014-0700",
+          "created": "2026-11-20T05:45:19.966-0700",
+          "resolutionDate": "2026-12-02T05:34:33.686-0700",
+          "deliveryStatus": "On time",
+          "territory": "NY02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 750,
+          "squareFootage": 20000,
+          "projectName": "BUILDING 340",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/90788/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/X88eWq3Pkf5fHu518",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012FzxZYAS/view",
+          "quotedTurnaround": 6,
+          "projectId": "90788",
+          "originalDueDate": "2026-12-02",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
+        {
+          "key": "SCAN-6622",
+          "summary": "Scan to Services - GA02 - 91045 - Todd Christian Construction - Medlin Residence",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:30:24.069-0700",
+          "dueDate": "2026-12-04",
+          "created": "2026-11-24T07:45:44.201-0700",
           "resolutionDate": null,
           "deliveryStatus": null,
-          "territory": "AUS04",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 2829.72,
-          "squareFootage": 5000,
-          "projectName": "Building F25",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-au/aus04/300166/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/G6Vc7a7uqPBFnnvF6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011eNBKYA2/view",
-          "quotedTurnaround": 12,
-          "projectId": "300166",
-          "originalDueDate": "2026-11-27",
+          "territory": "GA02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 750,
+          "squareFootage": 3700,
+          "projectName": "Medlin Residence",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91045/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/QXdSHiEum5f7JPGP8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012U2IrYAK/view",
+          "quotedTurnaround": 7,
+          "projectId": "91045",
+          "originalDueDate": "2026-12-04",
           "additionalInfo": null,
-          "components": [
-            "Franchise Delay",
-            "Registration Error",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-11-11",
-          "dataValidatedDate": "2026-11-11",
+          "components": [],
+          "inProgressDate": "2026-11-25",
+          "dataValidatedDate": "2026-11-25",
           "comments": [
             {
-              "author": "Rojes Malachi",
-              "created": "2026-11-23T04:01:56.936-0700",
-              "body": "Hi    we reviewed the new data the previous mentioned merging  is resolved but till there is small merging , can you please confirm if we can continue in this or not ?"
+              "author": "Patrick Strickland",
+              "created": "2026-12-01T09:05:18.523-0700",
+              "body": "Hey Maria,   \nThis was captured yesterday and I have asked for project setup to put a rush on it. I did let Martin know last week that we ran into a problem getting out there. I will update you as soon as I hear from them \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
             },
             {
-              "author": "Martin Isola",
-              "created": "2026-11-18T13:43:32.058-0700",
-              "body": "Hi Luke,\nThe team is checking; we will let you if it was fixed.\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-18T13:42:56.237-0700",
-              "body": "Hi  could you please check the new point cloud and let me know?\nTHanks"
-            },
-            {
-              "author": "Luke Chivers",
-              "created": "2026-11-18T13:28:24.516-0700",
-              "body": "Hey Team \nJust checking the revised point cloud fixed the issue and was all good to continue with the modelling? \nRegards  \nLuke Chivers \nRegional Director\n>Multivista, part of Hexagon \nM:+61 477 744 063  \nE: l.chivers@multivista.comLI: www.linkedin.com/in/lchiversmultivista \nmultivista.com| LinkedIn"
-            },
-            {
-              "author": "Luke Chivers",
-              "created": "2026-11-17T14:34:42.243-0700",
-              "body": "All Good Team, I think I identified the issue. \nRe-publishing, hopefully all good now.  \nLuke Chivers \nRegional Director\n>Multivista, part of Hexagon \nM:+61 477 744 063  \nE: l.chivers@multivista.comLI: www.linkedin.com/in/lchiversmultivista \nmultivista.com| LinkedIn"
-            },
-            {
-              "author": "Luke Chivers",
-              "created": "2026-11-17T13:54:48.795-0700",
-              "body": "Maria \nI can only see one image, and I can’t tell where it is from. Can you please resend? \nRegards  \nLuke Chivers \nRegional Director\n>Multivista, part of Hexagon \nM:+61 477 744 063  \nE: l.chivers@multivista.comLI: www.linkedin.com/in/lchiversmultivista \nmultivista.com| LinkedIn"
+              "author": "Brett Feemster",
+              "created": "2026-12-01T08:50:33.256-0700",
+              "body": "Patrick? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Dec 1, 2026, at 10:27 AM, Maria Constanza Aguero Gomez <jira@multivista.atlassian.net> wrote:"
             },
             {
               "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-17T06:09:23.234-0700",
-              "body": "Hi Team, we have identified several merging issues with the current point cloud, as highlighted in the images below. Could you please review it? \nWe are currently unable to move forward with the modelling until we receive a corrected and properly aligned point cloud.\nYour prompt attention to this matter would be greatly appreciated, as these issues are impacting our progress and project timeline.\nThank you! Best regards,"
+              "created": "2026-12-01T08:27:26.472-0700",
+              "body": "Hi team, as the final delivery deadline is approaching, we wanted to follow up because we have not yet received the drone data. Could you please provide us with an update on its status and let us know when we can expect to receive it? Best regards."
             },
             {
               "author": "sirajudheen",
-              "created": "2026-11-16T22:37:01.090-0700",
-              "body": "We are facing several point cloud merging issues and are unable to proceed with the modelling using the current point cloud. Could you please review the issue and check?"
+              "created": "2026-12-01T07:59:40.815-0700",
+              "body": "The delivery date is approaching, but we still haven't received the drone data."
             },
             {
               "author": "Martin Isola",
-              "created": "2026-11-11T10:03:18.029-0700",
+              "created": "2026-11-26T06:37:33.305-0700",
+              "body": "Thanks, I’ll let the team know.\nRegards,"
+            },
+            {
+              "author": "Patrick Strickland",
+              "created": "2026-11-26T05:38:15.673-0700",
+              "body": "Hey Martin,  \nWe had a set back for this project and won’t be able to get the drone data till Monday. \n \nThanks,      \nPatrick Strickland Director of Laser Scan Office(912) 659-7987Mobile(205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-26T04:36:53.240-0700",
+              "body": "Hi  ,\nAs I mentioned in in my previous message, UAV datea will be available shortly, please check MDS tomorrow.\nThanks"
+            },
+            {
+              "author": "sirajudheen",
+              "created": "2026-11-26T04:15:31.898-0700",
+              "body": "There is very limited scan data available for the roof area. We may need to proceed with assumptions due to the lack of sufficient data.\nHowever, the checklist requests a roof plan. Could you please confirm whether the roof plan is required? Can we proceed with the available data and make reasonable assumptions for the missing areas?"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-25T13:39:55.712-0700",
+              "body": "There will be UAV mapping as well.\nUse imperial unit"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-24T07:45:46.630-0700",
+              "body": "(2.45 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6432",
+          "summary": "Revisions - Scan to Services - NV01 - 89933 - The Orleans Hotel & Casino - The Orleans Hotel and Casino Pool Remodel",
+          "status": "Revisions",
+          "statusCategory": "In Progress",
+          "assignee": "Rocio Ferreyra",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:15:59.148-0700",
+          "dueDate": "2026-12-02",
+          "created": "2026-10-08T13:21:59.052-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "NV01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 23270.63,
+          "squareFootage": 75000,
+          "projectName": "The Orleans Hotel and Casino Pool Remodel",
+          "projectType": "Entertainment",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/nv01/89933/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/VpR1qwdmjtbkehBk6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000waBDFYA2/view",
+          "quotedTurnaround": 30,
+          "projectId": "89933",
+          "originalDueDate": "2026-11-20",
+          "additionalInfo": null,
+          "components": [
+            "Revisions - Free Fix"
+          ],
+          "inProgressDate": "2026-10-09",
+          "dataValidatedDate": "2026-10-09",
+          "comments": [
+            {
+              "author": "Jacob Wilkinson",
+              "created": "2026-11-05T15:40:32.517-0700",
+              "body": "Thanks Martin,  \nI appreciate you looking into it for me, is there any way we could get that WIP file sometime today?  \nThanks, \nJacob Wilkinson  Jr Data Manager Business Operations Multivista, part of Hexagon  M: 602-688-0301  multivista.com"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-05T06:50:11.220-0700",
+              "body": "Hi Jacob,\nUnfortunately, we cannot deliver the final model earlier than the current estimated date. However, to help the client get started, we will provide a WIP model tomorrow so they can begin reviewing the site and visualizing the project.\nI've attached a preview of the WIP model. Most buildings and major site elements are already included. The primary items still in progress are the pool area and trees/landscaping, which will be completed in the final delivery.\nWe hope this interim deliverable helps the client move forward while we finalize the model.\nThank you for your understanding."
+            },
+            {
+              "author": "Jacob Wilkinson",
+              "created": "2026-11-04T11:32:05.105-0700",
+              "body": "Thank you Martin! \nJacob Wilkinson  Jr Data Manager Business Operations Multivista, part of Hexagon  M: 602-688-0301  multivista.com"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-03T12:17:50.824-0700",
+              "body": "Hi Jacob,\nLet me review it with the modeling team and be back with you tomorrow.\nThanks,"
+            },
+            {
+              "author": "Jacob Wilkinson",
+              "created": "2026-11-03T11:51:45.081-0700",
+              "body": "Hi Team,  \nI wanted to reach out regarding the Orleans Pool model and see if we can prioritize its completion ahead of the current estimated delivery date. The client is needing the model as soon as possible, and it is currently holding up their project schedule. We have a strong working relationship with this client and have completed numerous projects for them, as shown in the attached image. Maintaining that relationship and continuing to provide the level of service they expect is very important.  \nI understand the team has provided an estimated delivery date, and I appreciate the work that goes into these models. However, given the impact this delay is having on the client's schedule and the importance of this account, I'd like to ask that we make this project a top priority and see if we can get it delivered as soon as possible. Could you please let me know what can be done to expedite the modeling process and what the earliest realistic delivery date would be?   \nThank you for your help and flexibility.  \nBest, \nJacob Wilkinson  Jr Data Manager Business Operations Multivista, part of Hexagon  M: 602-688-0301  multivista.com"
+            },
+            {
+              "author": "Teagan Pahl",
+              "created": "2026-10-09T08:23:55.470-0700",
+              "body": "To clarify,\nMultivista REVIT template (default)\nYes, surrounding facades are outside of the scope."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-10-09T07:18:56.323-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-09T07:18:52.373-0700",
+              "body": "Hi team,\nCould you please confirm this option?\nAdditionally, can we confirm that the surrounding façades of the building are out of the scope?\nThanks,"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-09T07:14:55.996-0700",
+              "body": "Multivista REVIT template (default)\nYes, surrounding facades are outside of the scope."
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-10-08T13:22:01.070-0700",
+              "body": "(212 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6398",
+          "summary": "Revisions - Scan to Services - PA01 - 90338 - Oliver Construction - MB Kia",
+          "status": "Revisions",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:14:03.635-0700",
+          "dueDate": "2026-12-04",
+          "created": "2026-09-30T08:08:27.998-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "PA01",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 15847.01,
+          "squareFootage": 30000,
+          "projectName": "MB Kia",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/90338",
+          "mapLink": "https://maps.app.goo.gl/iYsv1Vd25NuGjSxN7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000105ETFYA2/view",
+          "quotedTurnaround": 20,
+          "projectId": "90338",
+          "originalDueDate": "2026-10-29",
+          "additionalInfo": null,
+          "components": [
+            "Revisions - Free Fix"
+          ],
+          "inProgressDate": "2026-10-01",
+          "dataValidatedDate": "2026-10-01",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-16T08:19:39.546-0700",
+              "body": "Hi Justin,\nI was speaking with the team this morning, and we need a bit more time to finish the plans to the quality standard we like to deliver.\nAs we originally discussed, the plans will be ready by Monday, October 19. We appreciate your patience and understanding, and we're working as quickly as possible to get them completed.\nThanks, \nMartin"
+            },
+            {
+              "author": "Justin Davis",
+              "created": "2026-10-16T06:00:31.895-0700",
+              "body": "Hey Martin,   \nJust checking to see if there is any chance, we can get these plans today? The client just called and is very upset we don't have them. I know our team is moving as fast as possible just want to see what we can get him now. Thanks.   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-08T07:23:03.866-0700",
+              "body": "Hi,\nWe currently have a delivery date of October 19. If we are able to complete portions of the work earlier, we will send them ahead of that date.\nThank you."
+            },
+            {
+              "author": "Justin Davis",
+              "created": "2026-10-08T05:48:50.158-0700",
+              "body": "Hi Martin,   \nJust wanted to see if we had a date yet for the site plan and elevations? Sorry this client is getting a lot of pressure to get these and hes pushing us. Thank you for the efforts!  \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-01T11:38:26.935-0700",
+              "body": "Hi Justin,\nI need to confirm, but about 2 weeks.\nThanks"
+            },
+            {
+              "author": "Justin Davis",
+              "created": "2026-10-01T10:50:10.331-0700",
+              "body": "Martin,   \nOne last thing, is there a time frame I can give them for the site plan and exterior elevations? Thanks   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-01T09:29:03.129-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-01T09:28:51.798-0700",
+              "body": "Hi,\nWe can expedite the site plan and exterior elevations by delivering those first, followed by the complete model as a second phase. This would allow the client to get the most critical drawings earlier while the remainder of the project is still in production.\nOn another note, I noticed that the quote has not yet been submitted for approval. Please submit it as soon as possible so we can review the rush option and confirm the revised schedule.\nThanks,"
+            },
+            {
+              "author": "Justin Davis",
+              "created": "2026-09-30T11:33:06.975-0700",
+              "body": "Hey Guys,   \nThis client is willing to pay a rush fee if that’s possible. They need the site and elevations asap. Let me know if there is anything we can do to get them those plans before the final deliverable is done and what that timeline/cost might look like. Thanks   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-09-30T08:08:30.537-0700",
+              "body": "(213 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6602",
+          "summary": "Scan to Services - IL01 - 88471 - KOO Architecture - ABLA Brooks - 1313-23 W1 3th St - Units 1313, 1315, 1319",
+          "status": "S2S Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Rocio Ferreyra",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:03:15.894-0700",
+          "dueDate": "2026-12-18",
+          "created": "2026-11-17T12:24:12.780-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 0,
+          "squareFootage": 3362,
+          "projectName": "ABLA Brooks - 1313-23 W1 3th St",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/il01/88471",
+          "mapLink": "https://maps.app.goo.gl/ZyyfUmmcHAoMgqsV6",
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000pbsJd%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7Ceefadb557f6e4518acd808dea55db423%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639130019015912859%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XmXdSQSFsU7AfoqRPcHUzX8poNfvpZtDFI%2Bsr3oBa6k%3D&reserved=0",
+          "quotedTurnaround": 10,
+          "projectId": "88471",
+          "originalDueDate": "2026-12-10",
+          "additionalInfo": null,
+          "components": [
+            "Corporate Delay"
+          ],
+          "inProgressDate": "2026-11-18",
+          "dataValidatedDate": "2026-11-26",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-26T12:19:34.495-0700",
               "body": ""
             },
             {
               "author": "Multivista",
-              "created": "2026-11-10T23:59:21.539-0700",
-              "body": "(244 kB)"
+              "created": "2026-11-17T12:24:17.067-0700",
+              "body": "(3.19 MB)\n (1.09 MB)\n (259 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6167",
+          "summary": "Scan to Services - GBR04 - 503133 - Bellway Homes - City Gate",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:01:07.054-0700",
+          "dueDate": "2026-12-10",
+          "created": "2026-08-03T06:13:36.030-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR04",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 36083.86,
+          "squareFootage": 410928,
+          "projectName": "City Gate",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/503133",
+          "mapLink": "https://maps.app.goo.gl/WXFwLN74VKAdSuQ6A",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000008vvo90AA/view",
+          "quotedTurnaround": 60,
+          "projectId": "503133",
+          "originalDueDate": "2026-12-24",
+          "additionalInfo": "Phase delivery. Proposed schedule shared and approved with the Franchise. \n\n Weekly Update",
+          "components": [
+            "Registration Error",
+            "Rush Request",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-08-04",
+          "dataValidatedDate": "2026-10-01",
+          "comments": [
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-18T05:00:16.542-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-16T05:00:28.044-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-14T05:01:46.518-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-11T05:01:24.773-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-09T05:01:40.548-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-07T05:01:34.531-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-04T05:01:28.356-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-09-01T05:01:03.339-0700",
+              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-08-04T08:18:08.897-0700",
+              "body": "Hi James,\nPlease provide the new Salesforce site link.\nThis old one doesn´t work anymore.  Thanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-08-03T06:13:38.756-0700",
+              "body": "(230 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6629",
+          "summary": "Scan to Services - MA01 - 90465 - Criterium Dudka Engineers  - 120 West 7th Street ",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:01:04.789-0700",
+          "dueDate": "2026-12-10",
+          "created": "2026-11-24T13:42:30.131-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "MA01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 1518.17,
+          "squareFootage": 7172,
+          "projectName": "120 West 7th Street",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ma01/90465/3D Point Clouds/2026-11-12",
+          "mapLink": "https://maps.app.goo.gl/DHyep8akQgj1H25G8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000wH2DiYAK/view",
+          "quotedTurnaround": 7,
+          "projectId": "90465",
+          "originalDueDate": "2026-12-10",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-11-25",
+          "dataValidatedDate": "2026-12-01",
+          "comments": [
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-01T09:57:52.612-0700",
+              "body": ""
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-01T07:56:44.690-0700",
+              "body": ""
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-30T05:00:20.418-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-27T05:00:20.463-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-25T14:27:32.623-0700",
+              "body": "Email sent to customer requesting checklist."
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6457",
+          "summary": "Scan to Services - GBR02 - 503795 - Storey - 47 Charles Street - S2B",
+          "status": "Waiting for Info",
+          "statusCategory": "To Do",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-02T05:01:00.069-0700",
+          "dueDate": "2002-01-31",
+          "created": "2026-10-15T06:56:35.794-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR02",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 4175.02,
+          "squareFootage": 13000,
+          "projectName": "47 Charles Street",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503795/3D Point clouds",
+          "mapLink": "https://maps.app.goo.gl/A1tq7WWCooWzTHs49",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000ztxsMYAQ/view",
+          "quotedTurnaround": 13,
+          "projectId": "503795",
+          "originalDueDate": "2026-11-03",
+          "additionalInfo": "Project ON HOLD",
+          "components": [
+            "Franchise Delay"
+          ],
+          "inProgressDate": "2026-10-15",
+          "dataValidatedDate": "2026-10-15",
+          "comments": [
+            {
+              "author": "Rocio Ferreyra",
+              "created": "2026-11-16T05:30:59.508-0700",
+              "body": "Hi Alvin,\nThanks for the update! I’ll put the ticket on hold until we have further information regarding the Scan to BIM phase of this project.\nBest regards,"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-11-12T01:42:18.712-0700",
+              "body": "Hi Team,  \nThe scan2bim will be on hold until phase 2 capturing.  \nI believe it will be early 2027.  \nShould we put this ticket on hold for the time being?  \nAlvin"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-11T05:00:43.481-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-09T05:00:49.719-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-06T05:00:38.339-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-04T05:02:10.525-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Klaus Rieke",
+              "created": "2026-10-26T10:44:03.406-0700",
+              "body": "Hi Martin and Constanza,  \nThe project has two phases. Just to elaborate on Alvin's email and to add clarification:  \nPhase 1 (now): Currently undergoing for the 2d drawing package as per ticket. Please advise when Create Architecture (Dolores team) can expect the floor plans ahead of the final drawing package delivery?  \nPhase 2 (about 3-6 months): after strip out completed. We go back on-site and the phase 2 delivery will be a 3d revit model.  \nAny further questions on the scope or phases, please let us know.  \nCheers, Klaus"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-10-26T09:45:38.863-0700",
+              "body": "Hi Team, We have identified a misunderstanding regarding the project scope. The Scan-to-BIM requirement applies to Phase 2 rather than Phase 1, therefore the original ticket, , is the correct scope. And of course as mentioned in the previous ticket and communications, the Create team will need to handle the area measurement once the plans are available. Could you please place the modelling work on hold for the time being while we review and confirm the requirements internally? Apologies for any inconvenience, and thank you for your assistance. \nBest Regards,  \n \nAlvin Chan Reality Capture Operations Manager  Office +44 (0)2086 109 869Mobile +44 (0)7946 632 567\nmultivista.com \n 3 Scrutton Street, London EC2A 4HF   \n<http://www.multivista.com/> \n \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-15T07:07:32.792-0700",
+              "body": "Team,Once we have the plans ready, we need to send them to the Architectural team.\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-10-15T06:56:40.091-0700",
+              "body": "(216 kB)\n (225 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6588",
+          "summary": "Scan to Services - GBR04 - 503845 - Urbanise Construction - Essity Trafford Park",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-02T04:38:20.157-0700",
+          "dueDate": "2027-01-20",
+          "created": "2026-11-16T05:28:44.318-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR04",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 106455.3,
+          "squareFootage": 379000,
+          "projectName": "Essity Trafford Park",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/503845",
+          "mapLink": "https://maps.app.goo.gl/K67WZb9iumZB3ifE6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000zpRuHYAU/view",
+          "quotedTurnaround": 40,
+          "projectId": "503845",
+          "originalDueDate": "2027-01-20",
+          "additionalInfo": null,
+          "components": [
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-11-16",
+          "dataValidatedDate": "2026-11-25",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-26T06:40:45.838-0700",
+              "body": "Hi team,\nI already sent an invite for tomorrow to review scope and details. The original turnaround time for this project was estimated to 8 weeks due to the size and complexity.\nThanks,"
+            },
+            {
+              "author": "James Kelly",
+              "created": "2026-11-26T00:39:03.846-0700",
+              "body": "Morning Martin, \nCan you add Alex Bauer and Markk Donnelly to this call please. \n1pm (BST). \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn"
+            },
+            {
+              "author": "James Kelly",
+              "created": "2026-11-26T00:37:07.094-0700",
+              "body": "Morning Martin, \nThe 20th of January is over 7 weeks? Can I ask why it is taking so long please? \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-25T08:25:54.303-0700",
+              "body": "Hi  ,\nCould we grab some time tomorrow for a quick kickoff?\nIt’s a large project with a lot of moving parts, so I’d like to make sure we align on the scope and key details before diving in.\nLet me know if you have 20–30 minutes to spare tomorrow, or feel free to throw some time on my calendar.\nThanks,"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-25T08:20:45.134-0700",
+              "body": ""
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-23T06:25:33.434-0700",
+              "body": "Point cloud data already available for validation."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-23T05:00:38.996-0700",
+              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "James Kelly",
+              "created": "2026-11-17T08:41:21.201-0700",
+              "body": "Afternoon, \nDefault please. \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-17T08:28:45.585-0700",
+              "body": "Hi team,\nCould you please confirm this option?\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-16T05:28:46.924-0700",
+              "body": "(247 kB)"
             }
           ]
         },
@@ -364,83 +1340,6 @@
               "author": "Multivista",
               "created": "2026-11-10T08:57:24.802-0700",
               "body": "(715 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6647",
-          "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-01T23:29:02.933-0700",
-          "dueDate": "2027-01-15",
-          "created": "2026-11-30T04:03:37.351-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 24057.3,
-          "squareFootage": 120455,
-          "projectName": "Zedwell City",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503865/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/8QExJyUr9W9GUevG9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000xeAbQYAU/view",
-          "quotedTurnaround": 34,
-          "projectId": "503865",
-          "originalDueDate": "2027-01-15",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-30",
-          "dataValidatedDate": "2026-11-30",
-          "comments": [
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T07:17:30.840-0700",
-              "body": "Hi Constanza, To add to my previous email, Phase 1 should include the exterior areas together with the internal areas from Level 1 to Roof level. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T07:16:10.792-0700",
-              "body": "Hi Constanza,  \nMany thanks for your update. If at all possible, we would be very grateful if you could provide the revised delivery date as early as possible. We are currently under significant pressure from the client and would like to provide them with an update as soon as possible. Any information you can share ahead of Friday would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Scan to Services",
-              "created": "2026-12-01T07:11:17.332-0700",
-              "body": "Hi Alvin,  \nPerfect, thank you very much for the additional comments and clarification.  \nWe will review everything and confirm the delivery date by Thursday or Friday this week, so you can share the update with the client accordingly.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T04:28:29.888-0700",
-              "body": "Hi Constanza,  \nMany thanks for the reply.  \nTo add more context, some of the floor originally in phase 1 was moved to phase 2 due to site condition. Some in theory, the phase 1 work should be less than the one quoted in spreadsheet.   \nIt will be much appreciated if you can reply to us as the client is pushing us for the delivery date.  \nAny questions or clarifications needed, please do not hesitate to let us know. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Scan to Services",
-              "created": "2026-12-01T04:22:02.492-0700",
-              "body": "Hi Alvin,  \nThank you for your email.  \nThe project is currently in the setup stage. Once we have a clearer view of the proposed timelines for each phase, we will share the corresponding dates with you.  \nAt this point, the estimated final delivery date of January 15 reflects the combined turnaround times of both phases.  \nWe will keep you informed as soon as we have further details and a more accurate timeline to share.   \nThank you for your understanding.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T03:19:02.470-0700",
-              "body": "Hi Team, Hope you are doing well, and thank you for validating the project data. Could you please review the estimated delivery date for this project? According to the spreadsheet, the current Phase 1 scope is expected to take approximately 18-20 working days through the Scan to Services process. Based on this, the estimated delivery date of 15 January appears to be a lot later than we anticipated. We would appreciate it if you could review the timeline and confirm the expected delivery date. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-30T13:48:04.796-0700",
-              "body": "please take a look at this project. Thanks"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-30T12:00:17.445-0700",
-              "body": "Please find the attached Scope for details2-phased project\nRevit Version: Revit 2024Revit Template: Template from Ryder /gbr02/503865/Project Information/Project TemplatesProject Base Point and True North:Easting: 532650.0Northing:181120.0Elevation: 0.0Angle to True North: 0.00Model Coordination: Due to the above, we cannot guarantee alignment between those files and the survey model we will produce. Multivista will not align the existing models to the new produced model.Originator code: We suggest to use MVS as the originator code if no objection.Modelling methodology:Naming of levels: Multivista will follow the naming convention from the BEP section 3.3.Object naming: Multivista will lean onto the object naming from BEP section 3.4.Workset: Please review if there are any requirements regarding to workset in BEP\nBEP and existing model: /gbr02/503865/Project Information/Other Project Information"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-30T04:03:41.572-0700",
-              "body": "(587 kB)\n (597 kB)"
             }
           ]
         },
@@ -514,88 +1413,6 @@
           ]
         },
         {
-          "key": "SCAN-6649",
-          "summary": "Scan to Services - GA02 - 87716 - MB Kahn - MUSC Health - West Campus SCAN",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "Brian Nahuel Aduco",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T15:01:26.434-0700",
-          "dueDate": "2026-12-09",
-          "created": "2026-11-30T07:48:26.412-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA02",
-          "serviceType": "Floor Flatness Report",
-          "price": 2520,
-          "squareFootage": 65170,
-          "projectName": "West Campus SCAN",
-          "projectType": "Retail",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/87716/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/EHvrWk5Y4DdTuvKJ8",
-          "salesforceLink": "https://mds.lightning.force.com/lightning/r/Opportunity/006JQ00000jIwBhYAK/view; https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011wcrpYAA/view",
-          "quotedTurnaround": 7,
-          "projectId": "87716",
-          "originalDueDate": "2026-12-09",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-30",
-          "dataValidatedDate": "2026-11-30",
-          "comments": [
-            {
-              "author": "Mark King",
-              "created": "2026-12-01T15:01:26.311-0700",
-              "body": "Hi  - can you update what the issue is with this? Do you know why Brett added me into this."
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-12-01T13:09:43.411-0700",
-              "body": "Mark we need help with this! This is from the RTC 500 screwing the data up! \nBrett T. Feemster \nSenior Regional Partner & Director of National Accounts\n>Multivista, part of Hexagon \nM:706-338-5773 \nmultivista.com"
-            },
-            {
-              "author": "Brian Nahuel Aduco",
-              "created": "2026-12-01T13:07:08.603-0700",
-              "body": "Hi  , we downloaded the DXF, but it doesn't seem to be right. Here is a screenshot of how it looks on our end:\nCould you please re-upload it? Maybe a DWG format would be more useful.Thanks"
-            },
-            {
-              "author": "Brian Nahuel Aduco",
-              "created": "2026-12-01T08:33:42.100-0700",
-              "body": "That is perfect for us, thanks Patrick!"
-            },
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-12-01T07:17:30.428-0700",
-              "body": "Hey Brian,  \nI put all the newer files labeled Post Demo. Also the DXF file is in there as well. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Brian Nahuel Aduco",
-              "created": "2026-12-01T05:35:43.297-0700",
-              "body": "Hi  \nWe’ve been reviewing the point cloud and expect to deliver the FFR tomorrow (we’ll aim for EOD today, though I can’t guarantee it 100%). To help speed things up, I have two quick questions:\nWe see several point clouds on the FTP—could you confirm which ones we should be working with?\n\nAccording to the checklist, we need to overlay the analysis onto a drawing. Could you please share that file with us? Ideally in .dwg format, as that will help us save time.\n\nThanks in advance,"
-            },
-            {
-              "author": "Brian Nahuel Aduco",
-              "created": "2026-11-30T12:49:36.612-0700",
-              "body": "Yes Brett, thanks"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-30T12:45:37.396-0700",
-              "body": "This one? \nBrett T. Feemster \nSenior Regional Partner & Director of National Accounts\n>Multivista, part of Hexagon \nM:706-338-5773 \nmultivista.com\n (154 kB)"
-            },
-            {
-              "author": "Brian Nahuel Aduco",
-              "created": "2026-11-30T12:43:26.860-0700",
-              "body": "Hi Bret, we are downloading the point cloud and I'll let you know how soon we can deliver this report. In the meantime, I wanted to ask if you could share the PPR checklist for this project with us, as it contains important information for us to understand the scope.Thanks"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-30T12:21:36.027-0700",
-              "body": "<!--[if gte mso 9]>  \nPlease expedite this ASAP \nBrett T. Feemster \nSenior Regional Partner & Director of National Accounts\n>Multivista, part of Hexagon \nM:706-338-5773 \nmultivista.com"
-            }
-          ]
-        },
-        {
           "key": "SCAN-6586",
           "summary": "Scan to Services - TN01 - 90906 - Layson Building Company - 2023 Otter Creek",
           "status": "Done",
@@ -627,90 +1444,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6406",
-          "summary": "Scan to Services - NY02 - 89890 - About the Work - NYC Center",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T13:35:37.623-0700",
-          "dueDate": "2026-12-18",
-          "created": "2026-10-02T12:46:30.025-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "NY02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 65795,
-          "squareFootage": 165000,
-          "projectName": "NYC Center",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/89890/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/bV1n2EtDdTCxLRjd9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000qjZA9YAM/view",
-          "quotedTurnaround": 50,
-          "projectId": "89890",
-          "originalDueDate": "2026-12-18",
-          "additionalInfo": null,
-          "components": [
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-10-02",
-          "dataValidatedDate": "2026-10-09",
-          "comments": [
-            {
-              "author": "Liviu NY",
-              "created": "2026-10-09T13:24:47.586-0700",
-              "body": "Martin,  \nI understand that this is a large project, but we still need to keep things moving forward. It has been a week since we sent the initial point cloud, and we still need some guidance on the areas where you identified issues.  \nCould you please share a few screenshots and/or the names of the specific setups and areas where you encountered problems? This would help us better understand the issues and determine the next steps. ||Liviu Hrituleac |\n>Operations Manager 3D Laser Scanning | NY | NJ | CT |  Office (914) 358-5636  Mobile (914) 512-4425  \nwww.multivista.com  30 Glenn Street, White Plains, NY 10603  !! \nOn Oct 9, 2026, at 16:13, Martin Isola <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-09T13:12:40.758-0700",
-              "body": "Hi Liviu,\nI haven’t had a chance to put together the report yet.\nIn the meantime, please don’t wait for my QC comments before starting to review the point cloud and working on reducing the double lines. We’re going to need the cleanest point cloud possible, and ideally a fully corrected point cloud to avoid issues during production.\nIf the problem appears to be isolated, our preference is always to have the entire point cloud reviewed and corrected so we can avoid similar issues elsewhere in the project.\nCould we also please involve the 3D Laser Support  team to assist with the review and corrections? Their support will help us identify and resolve any registration issues as early as possible.\nThanks,"
-            },
-            {
-              "author": "Liviu NY",
-              "created": "2026-10-07T13:58:29.649-0700",
-              "body": "Okay, if it is an isolated area, can I send you only that specific floor/area? or do you still need me to export the entire building?  \nThank you. \n \n \nLiviu Hrituleac Operations Manager - 3D Laser Scanning : NY : NJ : CT : Office (914) 358-5636 Mobile (914) 512-4425 \nwww.multivista.com \n  30 Glenn Street, White Plains, NY 10603  \nhttp://www.multivista.com/ \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-07T13:50:28.621-0700",
-              "body": "Hi Liviu,\nI’ve been reviewing the point cloud and found a few areas where I’m seeing what appears to be double lines.\nI’ll continue inspecting the cloud and tomorrow I’ll send over some screenshots so your team can review the registration and verify whether any adjustments are needed.\nIn the meantime, we’re putting the team together and setting up the models so we can get started. However, we will need the point cloud to be reviewed before moving too far into production.\nThanks for your help with this."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-07T09:57:21.158-0700",
-              "body": "Hi Liviu,\nI am working on the preliminary QC for this point cloud. The downloading time was longer than we expect. \nI will have the delivery date shortly.\nThanks"
-            },
-            {
-              "author": "Liviu NY",
-              "created": "2026-10-07T09:34:38.503-0700",
-              "body": "Hi Team, any news on this one?"
-            },
-            {
-              "author": "Liviu NY",
-              "created": "2026-10-02T13:54:14.345-0700",
-              "body": "Done. lgsx is also uploaded now."
-            },
-            {
-              "author": "Liviu NY",
-              "created": "2026-10-02T12:58:40.246-0700",
-              "body": "Hi Martin, It’s uploading as we speak. It’s a huge file, 55 GB, about one hour remaining. \n \n \nLiviu Hrituleac Operations Manager - 3D Laser Scanning : NY : NJ : CT : Office (914) 358-5636 Mobile (914) 512-4425 \nwww.multivista.com \n  30 Glenn Street, White Plains, NY 10603  \nhttp://www.multivista.com/ \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-02T12:49:34.793-0700",
-              "body": "Hi team, could you please upload the LSGX file to the FTP?\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-10-02T12:46:32.848-0700",
-              "body": "(214 kB)\n (4.46 MB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6555",
@@ -931,50 +1664,6 @@
               "author": "Multivista",
               "created": "2026-11-17T12:08:50.735-0700",
               "body": "(259 kB)\n (1.09 MB)\n (3.19 MB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6602",
-          "summary": "Scan to Services - IL01 - 88471 - KOO Architecture - ABLA Brooks - 1313-23 W1 3th St - Units 1313, 1315",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "Rocio Ferreyra",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T13:23:48.163-0700",
-          "dueDate": "2026-12-18",
-          "created": "2026-11-17T12:24:12.780-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "IL01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 0,
-          "squareFootage": 3362,
-          "projectName": "ABLA Brooks - 1313-23 W1 3th St",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/il01/88471",
-          "mapLink": "https://maps.app.goo.gl/ZyyfUmmcHAoMgqsV6",
-          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000pbsJd%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7Ceefadb557f6e4518acd808dea55db423%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639130019015912859%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XmXdSQSFsU7AfoqRPcHUzX8poNfvpZtDFI%2Bsr3oBa6k%3D&reserved=0",
-          "quotedTurnaround": 10,
-          "projectId": "88471",
-          "originalDueDate": "2026-12-10",
-          "additionalInfo": null,
-          "components": [
-            "Corporate Delay"
-          ],
-          "inProgressDate": "2026-11-18",
-          "dataValidatedDate": "2026-11-26",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-26T12:19:34.495-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-17T12:24:17.067-0700",
-              "body": "(3.19 MB)\n (1.09 MB)\n (259 kB)"
             }
           ]
         },
@@ -1504,55 +2193,6 @@
           ]
         },
         {
-          "key": "SCAN-6651",
-          "summary": "Upsell - Scan to Services - TN02 - 89227 - Mc3lroy Architecture - Yazoo City Fire Station - Upsell",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": null,
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T12:42:26.243-0700",
-          "dueDate": "2026-12-07",
-          "created": "2026-12-01T12:40:35.592-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "TN02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 105,
-          "squareFootage": 10000,
-          "projectName": "Yazoo City Fire Station",
-          "projectType": "Government",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/tn02/89227",
-          "mapLink": "https://maps.app.goo.gl/ByFXG5rkgxVp9gGC7",
-          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000zNYsJYAW%2Fview&data=05%7C02%7Ca.chavez%40multivista.com%7C2776767a27974bf7f8fd08df0aa4ad23%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639241374554030985%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0HBCTZxlf7OfTQ%2FI1m8qGQOruY8Kb7sfykvzZTPT32U%3D&reserved=0",
-          "quotedTurnaround": 4,
-          "projectId": "89227",
-          "originalDueDate": "2026-12-07",
-          "additionalInfo": null,
-          "components": [
-            "Revisions - Upsell"
-          ],
-          "inProgressDate": "2026-12-01",
-          "dataValidatedDate": "2026-12-01",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-01T12:41:53.225-0700",
-              "body": "Please create this section and add it to the deliverables:"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-01T12:40:39.204-0700",
-              "body": "Comment by: Multivista on 09/10/2026"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-01T12:40:39.175-0700",
-              "body": "Comment by: Martin Isola on 09/10/2026"
-            }
-          ]
-        },
-        {
           "key": "SCAN-6313",
           "summary": "Scan to Services - TN02 - 89227 - Mc3lroy Architecture - Yazoo City Fire Station - Upsell",
           "status": "Done",
@@ -1616,90 +2256,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6633",
-          "summary": "Scan to Services - GA02 - 91048 - Court Atkins Group - Sea Turtle Patrol Renovation",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "Melina Aldana Gavioli",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T12:24:56.307-0700",
-          "dueDate": "2026-12-14",
-          "created": "2026-11-25T10:06:20.408-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 4500.18,
-          "squareFootage": 12000,
-          "projectName": "Sea Turtle Patrol Renovation",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91048/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/K3dxPFtNDbJnF5UQ8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UQwsYAG/view",
-          "quotedTurnaround": 12,
-          "projectId": "91048",
-          "originalDueDate": "2026-12-14",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-11-26",
-          "dataValidatedDate": "2026-11-26",
-          "comments": [
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-12-01T09:03:31.393-0700",
-              "body": "Hey Melinda the UAV is up now. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-11-27T12:46:45.585-0700",
-              "body": "Yes this will be up later today. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-27T12:18:22.830-0700",
-              "body": "Patrick can you advise? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 2:17 PM, Brett Feemster - Multivista <b.feemster@multivista.com> wrote:\n﻿ True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-27T12:17:56.950-0700",
-              "body": "True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Melina Aldana Gavioli",
-              "created": "2026-11-27T11:09:48.655-0700",
-              "body": "Also, could you please specify which modelling methodology is required for this project? It was not marked in the checklist. \nPlease confirm as soon as possible so we can proceed.Thanks in advance."
-            },
-            {
-              "author": "Melina Aldana Gavioli",
-              "created": "2026-11-27T10:35:13.476-0700",
-              "body": "Hi Team, I’m currently setting up the project with the client’s template. Just to double check, could you please confirm if it’s okay to keep only these three levels (First Floor, Second Floor and Roof) and remove the remaining ones?\nPlease confirm as soon as possible so we can proceed.Thanks in advance."
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-27T07:52:01.576-0700",
-              "body": "Squared up And zerod \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 5:47 AM, Maria Constanza Aguero Gomez <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-27T03:46:08.564-0700",
-              "body": "Hi team, could you please specify your needs regarding this point in Notes?  There are no coordinates for this project so the Revit Control Points will remain as 0,0,0. Please let us know your comments. Thanks."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-26T08:44:15.741-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-25T10:06:22.816-0700",
-              "body": "(213 kB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6094",
@@ -1819,332 +2375,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6432",
-          "summary": "Revisions - Scan to Services - NV01 - 89933 - The Orleans Hotel & Casino - The Orleans Hotel and Casino Pool Remodel",
-          "status": "Revisions",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-01T11:15:08.163-0700",
-          "dueDate": "2026-12-02",
-          "created": "2026-10-08T13:21:59.052-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "NV01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 23270.63,
-          "squareFootage": 75000,
-          "projectName": "The Orleans Hotel and Casino Pool Remodel",
-          "projectType": "Entertainment",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/nv01/89933/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/VpR1qwdmjtbkehBk6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000waBDFYA2/view",
-          "quotedTurnaround": 30,
-          "projectId": "89933",
-          "originalDueDate": "2026-11-20",
-          "additionalInfo": null,
-          "components": [
-            "Revisions - Free Fix"
-          ],
-          "inProgressDate": "2026-10-09",
-          "dataValidatedDate": "2026-10-09",
-          "comments": [
-            {
-              "author": "Jacob Wilkinson",
-              "created": "2026-11-05T15:40:32.517-0700",
-              "body": "Thanks Martin,  \nI appreciate you looking into it for me, is there any way we could get that WIP file sometime today?  \nThanks, \nJacob Wilkinson  Jr Data Manager Business Operations Multivista, part of Hexagon  M: 602-688-0301  multivista.com"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-05T06:50:11.220-0700",
-              "body": "Hi Jacob,\nUnfortunately, we cannot deliver the final model earlier than the current estimated date. However, to help the client get started, we will provide a WIP model tomorrow so they can begin reviewing the site and visualizing the project.\nI've attached a preview of the WIP model. Most buildings and major site elements are already included. The primary items still in progress are the pool area and trees/landscaping, which will be completed in the final delivery.\nWe hope this interim deliverable helps the client move forward while we finalize the model.\nThank you for your understanding."
-            },
-            {
-              "author": "Jacob Wilkinson",
-              "created": "2026-11-04T11:32:05.105-0700",
-              "body": "Thank you Martin! \nJacob Wilkinson  Jr Data Manager Business Operations Multivista, part of Hexagon  M: 602-688-0301  multivista.com"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-03T12:17:50.824-0700",
-              "body": "Hi Jacob,\nLet me review it with the modeling team and be back with you tomorrow.\nThanks,"
-            },
-            {
-              "author": "Jacob Wilkinson",
-              "created": "2026-11-03T11:51:45.081-0700",
-              "body": "Hi Team,  \nI wanted to reach out regarding the Orleans Pool model and see if we can prioritize its completion ahead of the current estimated delivery date. The client is needing the model as soon as possible, and it is currently holding up their project schedule. We have a strong working relationship with this client and have completed numerous projects for them, as shown in the attached image. Maintaining that relationship and continuing to provide the level of service they expect is very important.  \nI understand the team has provided an estimated delivery date, and I appreciate the work that goes into these models. However, given the impact this delay is having on the client's schedule and the importance of this account, I'd like to ask that we make this project a top priority and see if we can get it delivered as soon as possible. Could you please let me know what can be done to expedite the modeling process and what the earliest realistic delivery date would be?   \nThank you for your help and flexibility.  \nBest, \nJacob Wilkinson  Jr Data Manager Business Operations Multivista, part of Hexagon  M: 602-688-0301  multivista.com"
-            },
-            {
-              "author": "Teagan Pahl",
-              "created": "2026-10-09T08:23:55.470-0700",
-              "body": "To clarify,\nMultivista REVIT template (default)\nYes, surrounding facades are outside of the scope."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-10-09T07:18:56.323-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-09T07:18:52.373-0700",
-              "body": "Hi team,\nCould you please confirm this option?\nAdditionally, can we confirm that the surrounding façades of the building are out of the scope?\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-09T07:14:55.996-0700",
-              "body": "Multivista REVIT template (default)\nYes, surrounding facades are outside of the scope."
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-10-08T13:22:01.070-0700",
-              "body": "(212 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6337",
-          "summary": "Scan to Services - GBR02 - 503524 - Vinci Construction - HOLLY PARK ESTATE 10x Buildings - 149-179 Holly Park",
-          "status": "Done",
-          "statusCategory": "Done",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T09:13:14.030-0700",
-          "dueDate": "2026-11-16",
-          "created": "2026-09-15T13:54:21.747-0700",
-          "resolutionDate": "2026-11-16T13:41:47.955-0700",
-          "deliveryStatus": "On time",
-          "territory": "GBR02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 35789.29,
-          "squareFootage": 325512,
-          "projectName": "149-179 Holly Park",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503524/3D Point clouds",
-          "mapLink": "https://maps.app.goo.gl/5Cc2habSw5yVG7Zm9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000q7QnqYAE/view",
-          "quotedTurnaround": 40,
-          "projectId": "503524",
-          "originalDueDate": "2026-11-11",
-          "additionalInfo": "Delivery Schedule and Final Due date agreed with the Franchise",
-          "components": [
-            "Franchise Delay"
-          ],
-          "inProgressDate": null,
-          "dataValidatedDate": null,
-          "comments": []
-        },
-        {
-          "key": "SCAN-6622",
-          "summary": "Scan to Services - GA02 - 91045 - Todd Christian Construction - Medlin Residence",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T09:05:18.523-0700",
-          "dueDate": "2026-12-04",
-          "created": "2026-11-24T07:45:44.201-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 750,
-          "squareFootage": 3700,
-          "projectName": "Medlin Residence",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91045/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/QXdSHiEum5f7JPGP8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012U2IrYAK/view",
-          "quotedTurnaround": 7,
-          "projectId": "91045",
-          "originalDueDate": "2026-12-04",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-25",
-          "dataValidatedDate": "2026-11-25",
-          "comments": [
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-12-01T09:05:18.523-0700",
-              "body": "Hey Maria,   \nThis was captured yesterday and I have asked for project setup to put a rush on it. I did let Martin know last week that we ran into a problem getting out there. I will update you as soon as I hear from them \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-12-01T08:50:33.256-0700",
-              "body": "Patrick? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Dec 1, 2026, at 10:27 AM, Maria Constanza Aguero Gomez <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-01T08:27:26.472-0700",
-              "body": "Hi team, as the final delivery deadline is approaching, we wanted to follow up because we have not yet received the drone data. Could you please provide us with an update on its status and let us know when we can expect to receive it? Best regards."
-            },
-            {
-              "author": "sirajudheen",
-              "created": "2026-12-01T07:59:40.815-0700",
-              "body": "The delivery date is approaching, but we still haven't received the drone data."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-26T06:37:33.305-0700",
-              "body": "Thanks, I’ll let the team know.\nRegards,"
-            },
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-11-26T05:38:15.673-0700",
-              "body": "Hey Martin,  \nWe had a set back for this project and won’t be able to get the drone data till Monday. \n \nThanks,      \nPatrick Strickland Director of Laser Scan Office(912) 659-7987Mobile(205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-26T04:36:53.240-0700",
-              "body": "Hi  ,\nAs I mentioned in in my previous message, UAV datea will be available shortly, please check MDS tomorrow.\nThanks"
-            },
-            {
-              "author": "sirajudheen",
-              "created": "2026-11-26T04:15:31.898-0700",
-              "body": "There is very limited scan data available for the roof area. We may need to proceed with assumptions due to the lack of sufficient data.\nHowever, the checklist requests a roof plan. Could you please confirm whether the roof plan is required? Can we proceed with the available data and make reasonable assumptions for the missing areas?"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-25T13:39:55.712-0700",
-              "body": "There will be UAV mapping as well.\nUse imperial unit"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-24T07:45:46.630-0700",
-              "body": "(2.45 MB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6611",
-          "summary": "Scan to Services - NY02 - 90788 - Steeldeck NY - BUILDING 340",
-          "status": "S2S Final QC",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T07:58:42.828-0700",
-          "dueDate": "2026-12-02",
-          "created": "2026-11-20T05:45:19.966-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "NY02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 750,
-          "squareFootage": 20000,
-          "projectName": "BUILDING 340",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/90788/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/X88eWq3Pkf5fHu518",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012FzxZYAS/view",
-          "quotedTurnaround": 6,
-          "projectId": "90788",
-          "originalDueDate": "2026-12-02",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-20",
-          "dataValidatedDate": "2026-11-24",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-24T13:20:36.231-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-20T05:45:22.141-0700",
-              "body": "(231 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6588",
-          "summary": "Scan to Services - GBR04 - 503845 - Urbanise Construction - Essity Trafford Park",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-01T07:01:40.644-0700",
-          "dueDate": "2027-01-20",
-          "created": "2026-11-16T05:28:44.318-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR04",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 106455.3,
-          "squareFootage": 379000,
-          "projectName": "Essity Trafford Park",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/503845",
-          "mapLink": "https://maps.app.goo.gl/K67WZb9iumZB3ifE6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000zpRuHYAU/view",
-          "quotedTurnaround": 40,
-          "projectId": "503845",
-          "originalDueDate": "2027-01-20",
-          "additionalInfo": null,
-          "components": [
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-11-16",
-          "dataValidatedDate": "2026-11-25",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-26T06:40:45.838-0700",
-              "body": "Hi team,\nI already sent an invite for tomorrow to review scope and details. The original turnaround time for this project was estimated to 8 weeks due to the size and complexity.\nThanks,"
-            },
-            {
-              "author": "James Kelly",
-              "created": "2026-11-26T00:39:03.846-0700",
-              "body": "Morning Martin, \nCan you add Alex Bauer and Markk Donnelly to this call please. \n1pm (BST). \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn"
-            },
-            {
-              "author": "James Kelly",
-              "created": "2026-11-26T00:37:07.094-0700",
-              "body": "Morning Martin, \nThe 20th of January is over 7 weeks? Can I ask why it is taking so long please? \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-25T08:25:54.303-0700",
-              "body": "Hi  ,\nCould we grab some time tomorrow for a quick kickoff?\nIt’s a large project with a lot of moving parts, so I’d like to make sure we align on the scope and key details before diving in.\nLet me know if you have 20–30 minutes to spare tomorrow, or feel free to throw some time on my calendar.\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-25T08:20:45.134-0700",
-              "body": ""
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-23T06:25:33.434-0700",
-              "body": "Point cloud data already available for validation."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-23T05:00:38.996-0700",
-              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "James Kelly",
-              "created": "2026-11-17T08:41:21.201-0700",
-              "body": "Afternoon, \nDefault please. \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-17T08:28:45.585-0700",
-              "body": "Hi team,\nCould you please confirm this option?\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-16T05:28:46.924-0700",
-              "body": "(247 kB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6621",
@@ -2618,92 +2848,6 @@
           ]
         },
         {
-          "key": "SCAN-5920",
-          "summary": "Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse",
-          "status": "Validation",
-          "statusCategory": "In Progress",
-          "assignee": "Scan to Services",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-01T00:17:50.371-0700",
-          "dueDate": null,
-          "created": "2026-05-20T07:46:53.983-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 11698.11,
-          "squareFootage": 20216,
-          "projectName": "Forsyth County Courthouse",
-          "projectType": "Government",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/84378/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/jpBfd2GoHijvv7vx5",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbvRdYAI/view",
-          "quotedTurnaround": 22,
-          "projectId": "84378",
-          "originalDueDate": null,
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-05-20",
-          "dataValidatedDate": null,
-          "comments": [
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-29T05:00:28.776-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-27T05:01:22.301-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-25T05:01:43.719-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-22T05:01:05.048-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-21T10:37:46.232-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-05-21T10:37:39.739-0700",
-              "body": "Hi Ed,\nThank you for the clarification. I completely understand that this is a unique scope of work and differs from our typical projects.\nHowever, we absolutely need a checklist showing the exact scope that needs to be reviewed and incorporated into the model. The checklist must reflect what was sold to the client and define the true intention of the ticket; it is the only reliable way we have to communicate the production requirements to the modeling team.\nEven for a one-time update, we cannot bypass this step. The system strictly requires a checklist to move forward, and I am unable to advance the project without it.\nPlease provide the checklist as soon as possible so we can properly route this project to production.\nBest regards,"
-            },
-            {
-              "author": "Edgar Dulog",
-              "created": "2026-05-20T14:21:02.807-0700",
-              "body": "Hi Martin,\nThis a unique scope of work and is unlike anything to date.\nThere's currently nothing built out for this on a checklist.\nYou will only be updating the existing model one time after ALL MEP and Finished point cloud files have been delivered.\nThanks\nEd DulogReality Capture Technician3D Laser Scanning | Webcam\nMultivista, part of HexagonM: 404-663-8272multivista.com<https://www.multivista.com/>\nGet Outlook for Android<https://aka.ms/AAb9ysg>________________________________From: Martin Isola <jira@multivista.atlassian.net>Sent: Wednesday, May 20, 2026 4:32:45 PMTo: Edgar Dulog - Multivista <e.dulog@multivista.com>Subject:  Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse\n—-—-—-—Reply above this line.\nMartin Isola commented:\nHi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks\nRespectfully yours,\nHexagon Scan to Servicesscantoservices@multivista.com<scantoservices@multivista.com>\nView request<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6ImJlYTg2YWZhMjFmZjYxMWZiMjlkY2E2NzhjMzY2NmY5OTc2MTc0ZWFiZmNlNmVjMjc1NjQzZDMxZjg4MGNmN2QiLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiMTM4MTEiLCJpc3N1ZSI6IlNDQU4tNTkyMCJ9LCJleHAiOjE3ODE3MjgzNDIsImlhdCI6MTc3OTMwOTE0Mn0.BP3ZKuhbsQqv9bOuKqktwhHJPbBPZJDkoTBHQv4LA9A&sda_source=notification-email> · Turn off this request's notifications<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920/unsubscribe?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6IjA4ODE5YjNmNTY4YTYwZjRlODBmNzc5NzU2YzZlNzMxN2FiZjIzYTQ4NGZkZGE2MjI4MjUxYjUyMmJkM2JkYzciLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiNzEyMDIwOjk0MjVmNTkzLWVlMTQtNDkyNC04ZjJmLTA5MmY3NWNkMjI1ZCIsImlzc3VlIjoiU0NBTi01OTIwIn0sImV4cCI6MTc4MTcyODM0MiwiaWF0IjoxNzc5MzA5MTQyfQ.kgqEDeZ1J6IT86_t7aycsXdZHnyNyG1r4FIZjKIbtuw>\nThis is shared with Edgar Dulog, Brent Pearce, and Will Harnish.\nPowered by Jira Service Management<https://www.atlassian.com/software/jira/service-desk/powered-by?utm_medium=jira-in-product&utm_source=jira_service_desk_email_footer&utm_content=multivista>\nSent on May 20, 2026 1:32:22 PM PDThttps://usw2-track.atlassian.com/CI0/0101019e47173c31-aebcd868-46c3-4f3f-a8a5-34697cec634d-000000/1WfBqGWv-TUzP6lBPEJaRxTRZecMjoJ3W171Lh9rM5U=452"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-20T13:31:52.344-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-05-20T13:31:45.662-0700",
-              "body": "Hi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-05-20T07:46:56.292-0700",
-              "body": ""
-            }
-          ]
-        },
-        {
           "key": "SCAN-6445",
           "summary": "Scan to Services - TN01 - 90116 - WeGo Public Transit - Central",
           "status": "S2S Production",
@@ -2889,43 +3033,6 @@
               "author": "Multivista",
               "created": "2026-11-17T17:37:53.889-0700",
               "body": "(491 kB)\n  (236 kB)\n (5.44 MB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6650",
-          "summary": "Scan to Services - IL01 - 88471 - KOO Architecture - 1313-23 W1 3th St",
-          "status": "Validation",
-          "statusCategory": "In Progress",
-          "assignee": "Scan to Services",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-11-30T12:21:20.789-0700",
-          "dueDate": null,
-          "created": "2026-11-30T10:43:25.839-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "IL01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": null,
-          "squareFootage": null,
-          "projectName": null,
-          "projectType": null,
-          "ftpFolderPath": null,
-          "mapLink": null,
-          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000pbsJd%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7Ceefadb557f6e4518acd808dea55db423%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639130019015912859%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XmXdSQSFsU7AfoqRPcHUzX8poNfvpZtDFI%2Bsr3oBa6k%3D&reserved=0",
-          "quotedTurnaround": null,
-          "projectId": "88471",
-          "originalDueDate": null,
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-30",
-          "dataValidatedDate": null,
-          "comments": [
-            {
-              "author": "Multivista",
-              "created": "2026-11-30T10:43:29.503-0700",
-              "body": "(3.19 MB)\n (1.09 MB)\n (259 kB)"
             }
           ]
         },
@@ -3257,90 +3364,6 @@
               "author": "Martin Isola",
               "created": "2026-11-27T09:10:20.662-0700",
               "body": ""
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6457",
-          "summary": "Scan to Services - GBR02 - 503795 - Storey - 47 Charles Street - S2B",
-          "status": "Waiting for Info",
-          "statusCategory": "To Do",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-11-30T05:00:19.939-0700",
-          "dueDate": "2002-01-31",
-          "created": "2026-10-15T06:56:35.794-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR02",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 4175.02,
-          "squareFootage": 13000,
-          "projectName": "47 Charles Street",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503795/3D Point clouds",
-          "mapLink": "https://maps.app.goo.gl/A1tq7WWCooWzTHs49",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000ztxsMYAQ/view",
-          "quotedTurnaround": 13,
-          "projectId": "503795",
-          "originalDueDate": "2026-11-03",
-          "additionalInfo": "Project ON HOLD",
-          "components": [
-            "Franchise Delay"
-          ],
-          "inProgressDate": "2026-10-15",
-          "dataValidatedDate": "2026-10-15",
-          "comments": [
-            {
-              "author": "Rocio Ferreyra",
-              "created": "2026-11-16T05:30:59.508-0700",
-              "body": "Hi Alvin,\nThanks for the update! I’ll put the ticket on hold until we have further information regarding the Scan to BIM phase of this project.\nBest regards,"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-11-12T01:42:18.712-0700",
-              "body": "Hi Team,  \nThe scan2bim will be on hold until phase 2 capturing.  \nI believe it will be early 2027.  \nShould we put this ticket on hold for the time being?  \nAlvin"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-11T05:00:43.481-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-09T05:00:49.719-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-06T05:00:38.339-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-04T05:02:10.525-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Klaus Rieke",
-              "created": "2026-10-26T10:44:03.406-0700",
-              "body": "Hi Martin and Constanza,  \nThe project has two phases. Just to elaborate on Alvin's email and to add clarification:  \nPhase 1 (now): Currently undergoing for the 2d drawing package as per ticket. Please advise when Create Architecture (Dolores team) can expect the floor plans ahead of the final drawing package delivery?  \nPhase 2 (about 3-6 months): after strip out completed. We go back on-site and the phase 2 delivery will be a 3d revit model.  \nAny further questions on the scope or phases, please let us know.  \nCheers, Klaus"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-10-26T09:45:38.863-0700",
-              "body": "Hi Team, We have identified a misunderstanding regarding the project scope. The Scan-to-BIM requirement applies to Phase 2 rather than Phase 1, therefore the original ticket, , is the correct scope. And of course as mentioned in the previous ticket and communications, the Create team will need to handle the area measurement once the plans are available. Could you please place the modelling work on hold for the time being while we review and confirm the requirements internally? Apologies for any inconvenience, and thank you for your assistance. \nBest Regards,  \n \nAlvin Chan Reality Capture Operations Manager  Office +44 (0)2086 109 869Mobile +44 (0)7946 632 567\nmultivista.com \n 3 Scrutton Street, London EC2A 4HF   \n<http://www.multivista.com/> \n \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-15T07:07:32.792-0700",
-              "body": "Team,Once we have the plans ready, we need to send them to the Architectural team.\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-10-15T06:56:40.091-0700",
-              "body": "(216 kB)\n (225 kB)"
             }
           ]
         },
@@ -7983,92 +8006,6 @@
               "author": "Multivista",
               "created": "2026-11-19T06:05:09.213-0700",
               "body": "(213 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6167",
-          "summary": "Scan to Services - GBR04 - 503133 - Bellway Homes - City Gate",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-11-25T09:03:57.663-0700",
-          "dueDate": "2026-12-10",
-          "created": "2026-08-03T06:13:36.030-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR04",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 36083.86,
-          "squareFootage": 410928,
-          "projectName": "City Gate",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/503133",
-          "mapLink": "https://maps.app.goo.gl/WXFwLN74VKAdSuQ6A",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000008vvo90AA/view",
-          "quotedTurnaround": 60,
-          "projectId": "503133",
-          "originalDueDate": "2026-12-24",
-          "additionalInfo": "Phase delivery. Proposed schedule shared and approved with the Franchise. \n\n Weekly Update",
-          "components": [
-            "Registration Error",
-            "Rush Request",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-08-04",
-          "dataValidatedDate": "2026-10-01",
-          "comments": [
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-18T05:00:16.542-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-16T05:00:28.044-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-14T05:01:46.518-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-11T05:01:24.773-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-09T05:01:40.548-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-07T05:01:34.531-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-04T05:01:28.356-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-09-01T05:01:03.339-0700",
-              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-08-04T08:18:08.897-0700",
-              "body": "Hi James,\nPlease provide the new Salesforce site link.\nThis old one doesn´t work anymore.  Thanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-08-03T06:13:38.756-0700",
-              "body": "(230 kB)"
             }
           ]
         },
