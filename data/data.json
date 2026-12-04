@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:58:48.136Z",
+  "generatedAt": "2026-12-04T10:35:41.942Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -8,10 +8,161 @@
       "totalIssues": 3384,
       "statusSummary": {
         "To Do": 6,
-        "In Progress": 47,
-        "Done": 3331
+        "In Progress": 48,
+        "Done": 3330
       },
       "issues": [
+        {
+          "key": "SCAN-6560",
+          "summary": "Scan to Services - GBR02 - 503161 - New City College - BSIX Building - New City College - Colour-coded",
+          "status": "Reopened",
+          "statusCategory": "In Progress",
+          "assignee": "Yasmin Soria",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-04T02:18:20.453-0700",
+          "dueDate": "2026-11-19",
+          "created": "2026-11-10T10:26:16.648-0700",
+          "resolutionDate": "2026-11-19T13:50:30.781-0700",
+          "deliveryStatus": "On time",
+          "territory": "GBR02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 750,
+          "squareFootage": 121000,
+          "projectName": "BSIX Building - New City College",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503161/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/QnaE3A7BpNsscMtY6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UrVdYAK/view",
+          "quotedTurnaround": 6,
+          "projectId": "503161",
+          "originalDueDate": "2026-11-19",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-11",
+          "dataValidatedDate": "2026-11-11",
+          "comments": [
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-04T02:18:18.120-0700",
+              "body": "Thanks for your quick response. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Rocio Ferreyra",
+              "created": "2026-12-03T08:48:15.002-0700",
+              "body": "Hi Alvin,\nThe updated Site Plan (DWG and PDF) is now available on FTP and MDS.\nBest regards,"
+            },
+            {
+              "author": "Scan to Services",
+              "created": "2026-12-03T07:15:17.943-0700",
+              "body": "Hi Alvin, We’ve received the comments and will review the requested updates. We’ll let you know once the deliverables have been updated and are available. Best regards, \nRocio Ferreyra  Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-03T06:15:31.184-0700",
+              "body": "Hi Constanza and team, I spoke with Carolina this morning, and the client has requested that the parking lines be included in the site plan. Unfortunately, this requirement was not communicated to us earlier due to a miscommunication. We have already extracted the parking linework; however, due to software limitations, we are unable to generate the DWG and PDF with the required visualization and presentation quality. Would the team be able to extract the parking lines from the attached DWG, prepare a presentable site plan, upload it to MDS, and let us know once it is available? If you have any questions or require any additional information, please let us know. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--\n (1.78 MB)"
+            },
+            {
+              "author": "Callum Parsley",
+              "created": "2026-11-10T13:37:43.322-0700",
+              "body": "Here you go.  \nhttps://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UrVdYAK/view  \n \nCallum Parsley Account Manager - Healthcare & Higher EducationMultivista, part of Hexagon T: 07949 055 161 E: c.parsley@multivista.com3 Scrutton Street, London, EC2A 4HFmultivista.com: LinkedIn\n \n \n<http://www.multivista.com/>\n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-11-10T10:35:30.269-0700",
+              "body": "Hi Team,  \nHope you are doing well.  \nFor some reason, MDS is not allowing me to upload the email that contained the client's instructions regarding the colour-coding requirements discussed when we originally submitted the ticket.  \nAlthough I appreciate that this project was completed some time ago, the colour-coding requirements were included as part of the original scope and I believe it was included in the upsell scope.  \n@Callum Parsley, can you please provide the SF link for the upsell?   \nPlease let me know if you have any questions or require any further information, and I will be happy to assist. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--\n (4.48 MB)"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-10T10:26:20.861-0700",
+              "body": "(8.69 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6633",
+          "summary": "Scan to Services - GA02 - 91048 - Court Atkins Group - Sea Turtle Patrol Renovation",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "Melina Aldana Gavioli",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-03T16:39:03.348-0700",
+          "dueDate": "2026-12-14",
+          "created": "2026-11-25T10:06:20.408-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 4500.18,
+          "squareFootage": 12000,
+          "projectName": "Sea Turtle Patrol Renovation",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91048/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/K3dxPFtNDbJnF5UQ8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UQwsYAG/view",
+          "quotedTurnaround": 12,
+          "projectId": "91048",
+          "originalDueDate": "2026-12-14",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-11-26",
+          "dataValidatedDate": "2026-11-26",
+          "comments": [
+            {
+              "author": "Patrick Strickland",
+              "created": "2026-12-01T09:03:31.393-0700",
+              "body": "Hey Melinda the UAV is up now. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
+            },
+            {
+              "author": "Patrick Strickland",
+              "created": "2026-11-27T12:46:45.585-0700",
+              "body": "Yes this will be up later today. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-27T12:18:22.830-0700",
+              "body": "Patrick can you advise? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 2:17 PM, Brett Feemster - Multivista <b.feemster@multivista.com> wrote:\n﻿ True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-27T12:17:56.950-0700",
+              "body": "True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Melina Aldana Gavioli",
+              "created": "2026-11-27T11:09:48.655-0700",
+              "body": "Also, could you please specify which modelling methodology is required for this project? It was not marked in the checklist. \nPlease confirm as soon as possible so we can proceed.Thanks in advance."
+            },
+            {
+              "author": "Melina Aldana Gavioli",
+              "created": "2026-11-27T10:35:13.476-0700",
+              "body": "Hi Team, I’m currently setting up the project with the client’s template. Just to double check, could you please confirm if it’s okay to keep only these three levels (First Floor, Second Floor and Roof) and remove the remaining ones?\nPlease confirm as soon as possible so we can proceed.Thanks in advance."
+            },
+            {
+              "author": "Brett Feemster",
+              "created": "2026-11-27T07:52:01.576-0700",
+              "body": "Squared up And zerod \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 5:47 AM, Maria Constanza Aguero Gomez <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-27T03:46:08.564-0700",
+              "body": "Hi team, could you please specify your needs regarding this point in Notes?  There are no coordinates for this project so the Revit Control Points will remain as 0,0,0. Please let us know your comments. Thanks."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-26T08:44:15.741-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-25T10:06:22.816-0700",
+              "body": "(213 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6647",
           "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
@@ -533,37 +684,6 @@
               "body": "Can I please get a delivery date for this? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 13, 2026, at 2:09 PM, Multivista <jira@multivista.atlassian.net> wrote:"
             }
           ]
-        },
-        {
-          "key": "SCAN-6560",
-          "summary": "Scan to Services - GBR02 - 503161 - New City College - BSIX Building - New City College - Colour-coded",
-          "status": "Done",
-          "statusCategory": "Done",
-          "assignee": "Yasmin Soria",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-03T08:48:22.175-0700",
-          "dueDate": "2026-11-19",
-          "created": "2026-11-10T10:26:16.648-0700",
-          "resolutionDate": "2026-11-19T13:50:30.781-0700",
-          "deliveryStatus": "On time",
-          "territory": "GBR02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 750,
-          "squareFootage": 121000,
-          "projectName": "BSIX Building - New City College",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503161/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/QnaE3A7BpNsscMtY6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UrVdYAK/view",
-          "quotedTurnaround": 6,
-          "projectId": "503161",
-          "originalDueDate": "2026-11-19",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": null,
-          "dataValidatedDate": null,
-          "comments": []
         },
         {
           "key": "SCAN-6654",
@@ -1673,90 +1793,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6633",
-          "summary": "Scan to Services - GA02 - 91048 - Court Atkins Group - Sea Turtle Patrol Renovation",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "Melina Aldana Gavioli",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-02T12:41:31.996-0700",
-          "dueDate": "2026-12-14",
-          "created": "2026-11-25T10:06:20.408-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 4500.18,
-          "squareFootage": 12000,
-          "projectName": "Sea Turtle Patrol Renovation",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91048/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/K3dxPFtNDbJnF5UQ8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011UQwsYAG/view",
-          "quotedTurnaround": 12,
-          "projectId": "91048",
-          "originalDueDate": "2026-12-14",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-11-26",
-          "dataValidatedDate": "2026-11-26",
-          "comments": [
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-12-01T09:03:31.393-0700",
-              "body": "Hey Melinda the UAV is up now. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Patrick Strickland",
-              "created": "2026-11-27T12:46:45.585-0700",
-              "body": "Yes this will be up later today. \n \nThanks,  \nPatrick StricklandDirector of Laser Scan Office (912) 659-7987Mobile (205) 568-9711\nwww.multivista.com\n 125 Park of Commerce Drive, Suite 215, Savannah, Georgia 31405  \n<http://www.multivista.com/>"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-27T12:18:22.830-0700",
-              "body": "Patrick can you advise? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 2:17 PM, Brett Feemster - Multivista <b.feemster@multivista.com> wrote:\n﻿ True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-27T12:17:56.950-0700",
-              "body": "True as built \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 1:10 PM, Melina Aldana Gavioli <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Melina Aldana Gavioli",
-              "created": "2026-11-27T11:09:48.655-0700",
-              "body": "Also, could you please specify which modelling methodology is required for this project? It was not marked in the checklist. \nPlease confirm as soon as possible so we can proceed.Thanks in advance."
-            },
-            {
-              "author": "Melina Aldana Gavioli",
-              "created": "2026-11-27T10:35:13.476-0700",
-              "body": "Hi Team, I’m currently setting up the project with the client’s template. Just to double check, could you please confirm if it’s okay to keep only these three levels (First Floor, Second Floor and Roof) and remove the remaining ones?\nPlease confirm as soon as possible so we can proceed.Thanks in advance."
-            },
-            {
-              "author": "Brett Feemster",
-              "created": "2026-11-27T07:52:01.576-0700",
-              "body": "Squared up And zerod \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 27, 2026, at 5:47 AM, Maria Constanza Aguero Gomez <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-27T03:46:08.564-0700",
-              "body": "Hi team, could you please specify your needs regarding this point in Notes?  There are no coordinates for this project so the Revit Control Points will remain as 0,0,0. Please let us know your comments. Thanks."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-26T08:44:15.741-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-25T10:06:22.816-0700",
-              "body": "(213 kB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6094",
