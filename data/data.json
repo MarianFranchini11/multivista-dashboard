@@ -1,17 +1,54 @@
 {
-  "generatedAt": "2026-12-06T20:22:44.199Z",
+  "generatedAt": "2026-12-07T02:25:03.673Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
       "key": "SCAN",
       "name": "SCAN",
-      "totalIssues": 3384,
+      "totalIssues": 3385,
       "statusSummary": {
-        "To Do": 5,
+        "To Do": 6,
         "In Progress": 46,
         "Done": 3333
       },
       "issues": [
+        {
+          "key": "SCAN-6659",
+          "summary": "Scan to Services - NE01 - 91160 - Eric Roumph Residence - Home",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-06T14:16:39.021-0700",
+          "dueDate": null,
+          "created": "2026-12-06T14:16:36.205-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "NE01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012xiD3YAI/view",
+          "quotedTurnaround": null,
+          "projectId": "91160",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-06T14:16:38.883-0700",
+              "body": "(249 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6654",
           "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - Priority 2 - Terminal 1_NT21",
