@@ -1,17 +1,118 @@
 {
-  "generatedAt": "2026-12-08T01:51:59.312Z",
+  "generatedAt": "2026-12-08T07:03:07.916Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
       "key": "SCAN",
       "name": "SCAN",
-      "totalIssues": 3387,
+      "totalIssues": 3388,
       "statusSummary": {
-        "To Do": 6,
+        "To Do": 7,
         "In Progress": 45,
         "Done": 3336
       },
       "issues": [
+        {
+          "key": "SCAN-6662",
+          "summary": "Scan to Services - AL01 - 89086 - Magaldi Technologies - MH Valve",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-07T23:21:25.607-0700",
+          "dueDate": null,
+          "created": "2026-12-07T23:21:21.018-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "AL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.my.salesforce.com%2Flightning%2Fr%2FOpportunity%2F006JQ000012hiXBYAY%2Fview&data=05%7C02%7Cb.colvin%40multivista.com%7C0e3389715f6041f15b4d08df4f1cbb68%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639316656985840107%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=SMjqZoo2b6I8i2CO2YcYbJnr2LoRAPF2%2ByH9Wjyl0sM%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "89086",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-07T23:21:25.471-0700",
+              "body": "(851 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6610",
+          "summary": "Scan to Services - IL01 - 91124 - Elizabeth Krueger Design - 1838 Burling",
+          "status": "S2S QC",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-07T23:15:41.968-0700",
+          "dueDate": "2026-12-08",
+          "created": "2026-11-19T15:11:43.306-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 5032.74,
+          "squareFootage": 6050,
+          "projectName": "1838 Burling",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/il01/91124",
+          "mapLink": "https://maps.app.goo.gl/gz1HZrRGT8YB7Ws98",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000008n5Er0AI/view",
+          "quotedTurnaround": 10,
+          "projectId": "91124",
+          "originalDueDate": "2026-12-08",
+          "additionalInfo": null,
+          "components": [
+            "Registration Error"
+          ],
+          "inProgressDate": "2026-11-20",
+          "dataValidatedDate": "2026-11-24",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-24T13:21:35.635-0700",
+              "body": "Thanks"
+            },
+            {
+              "author": "Daniel Tufano",
+              "created": "2026-11-24T13:14:09.144-0700",
+              "body": "Updated files are now on the ftp site. \nDan Tufano  Senior Operations Manager  Mobile (630) 881-6285  \nwww.multivista.com : LinkedIn : Facebook : X : Instagram  \n1955 Raymond Drive, STE 105 Northbrook IL 60062 \n <http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors   -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Tuesday, November 24, 2026 12:41 PM To: Dan Tufano - Multivista <d.tufano@multivista.com> Subject:  Scan to Services - IL01 - 91124 - Elizabeth Krueger Design - 1838 Burling  \n—-—-—-—  \nReply above this line.   \nMartin Isola commented: \nHI Daniel, \nI was checking the point cloud and I see several error on the registracion, Could you please check it and resubmit to be able to start as soon as possible? \n \n \nDue to the rush request we will be starting with the current PC, but please submit the corrected one as soon as possible. \nThanks\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com \nView request · Turn off this request's notifications \nThis is shared with Daniel Tufano. \nPowered by Jira Service Management \nSent on November 24, 2026 10:40:46 AM PST"
+            },
+            {
+              "author": "Daniel Tufano",
+              "created": "2026-11-24T12:06:34.991-0700",
+              "body": "Yes I will check this within the hour Sent from my iPhone \nOn Nov 24, 2026, at 12:41 PM, Martin Isola <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-24T11:39:44.394-0700",
+              "body": "HI Daniel,\nI was checking the point cloud and I see several error on the registracion, Could you please check it and resubmit to be able to start as soon as possible?\nDue to the rush request we will be starting with the current PC, but please submit the corrected one as soon as possible.\nThanks"
+            },
+            {
+              "author": "Daniel Tufano",
+              "created": "2026-11-24T07:39:14.230-0700",
+              "body": "i need an update on the delivery date for this, as the client has a hard deadline of December 8th.  can we put this at the top of my queue for pushing through?"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-19T15:11:47.037-0700",
+              "body": "(222 kB)\n (1.51 MB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6659",
           "summary": "Scan to Services - NE01 - 91160 - Eric Roumph Residence - Home",
@@ -2362,70 +2463,6 @@
               "author": "Multivista",
               "created": "2026-11-30T04:03:41.572-0700",
               "body": "(587 kB)\n (597 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6610",
-          "summary": "Scan to Services - IL01 - 91124 - Elizabeth Krueger Design - 1838 Burling",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-04T05:30:22.370-0700",
-          "dueDate": "2026-12-08",
-          "created": "2026-11-19T15:11:43.306-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "IL01",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 5032.74,
-          "squareFootage": 6050,
-          "projectName": "1838 Burling",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/il01/91124",
-          "mapLink": "https://maps.app.goo.gl/gz1HZrRGT8YB7Ws98",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000008n5Er0AI/view",
-          "quotedTurnaround": 10,
-          "projectId": "91124",
-          "originalDueDate": "2026-12-08",
-          "additionalInfo": null,
-          "components": [
-            "Registration Error"
-          ],
-          "inProgressDate": "2026-11-20",
-          "dataValidatedDate": "2026-11-24",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-24T13:21:35.635-0700",
-              "body": "Thanks"
-            },
-            {
-              "author": "Daniel Tufano",
-              "created": "2026-11-24T13:14:09.144-0700",
-              "body": "Updated files are now on the ftp site. \nDan Tufano  Senior Operations Manager  Mobile (630) 881-6285  \nwww.multivista.com : LinkedIn : Facebook : X : Instagram  \n1955 Raymond Drive, STE 105 Northbrook IL 60062 \n <http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors   -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Tuesday, November 24, 2026 12:41 PM To: Dan Tufano - Multivista <d.tufano@multivista.com> Subject:  Scan to Services - IL01 - 91124 - Elizabeth Krueger Design - 1838 Burling  \n—-—-—-—  \nReply above this line.   \nMartin Isola commented: \nHI Daniel, \nI was checking the point cloud and I see several error on the registracion, Could you please check it and resubmit to be able to start as soon as possible? \n \n \nDue to the rush request we will be starting with the current PC, but please submit the corrected one as soon as possible. \nThanks\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com \nView request · Turn off this request's notifications \nThis is shared with Daniel Tufano. \nPowered by Jira Service Management \nSent on November 24, 2026 10:40:46 AM PST"
-            },
-            {
-              "author": "Daniel Tufano",
-              "created": "2026-11-24T12:06:34.991-0700",
-              "body": "Yes I will check this within the hour Sent from my iPhone \nOn Nov 24, 2026, at 12:41 PM, Martin Isola <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-24T11:39:44.394-0700",
-              "body": "HI Daniel,\nI was checking the point cloud and I see several error on the registracion, Could you please check it and resubmit to be able to start as soon as possible?\nDue to the rush request we will be starting with the current PC, but please submit the corrected one as soon as possible.\nThanks"
-            },
-            {
-              "author": "Daniel Tufano",
-              "created": "2026-11-24T07:39:14.230-0700",
-              "body": "i need an update on the delivery date for this, as the client has a hard deadline of December 8th.  can we put this at the top of my queue for pushing through?"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-19T15:11:47.037-0700",
-              "body": "(222 kB)\n (1.51 MB)"
             }
           ]
         },
