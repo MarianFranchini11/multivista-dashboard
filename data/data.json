@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:54:09.871Z",
+  "generatedAt": "2026-12-10T09:22:51.097Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -7,11 +7,162 @@
       "name": "SCAN",
       "totalIssues": 3400,
       "statusSummary": {
-        "To Do": 16,
-        "In Progress": 39,
+        "To Do": 15,
+        "In Progress": 40,
         "Done": 3345
       },
       "issues": [
+        {
+          "key": "SCAN-6646",
+          "summary": "Scan to Services - GBR11 - 503808 - Bristol and Weston NHS Foundation Trust  - Weston General Hospital - University ",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-10T02:10:11.314-0700",
+          "dueDate": "2027-01-22",
+          "created": "2026-11-26T04:07:49.406-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR11",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 33735.48,
+          "squareFootage": 278000,
+          "projectName": "Weston General Hospital",
+          "projectType": "Healthcare",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr11/503808/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/MgDfkUNHFyg22KCa7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000ywJe1YAE/view",
+          "quotedTurnaround": 40,
+          "projectId": "503808",
+          "originalDueDate": "2027-01-22",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-26",
+          "dataValidatedDate": "2026-11-27",
+          "comments": [
+            {
+              "author": "Rojes Malachi",
+              "created": "2026-12-10T02:10:11.198-0700",
+              "body": "Hi   Please confirm if site add on is in scope for this project the scope document doesn't mention any site , also the boundary is not defined"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-30T13:11:53.216-0700",
+              "body": "We would also like the project to be delivered as two separate models:\n1x Architectural (ARCH) model\n\n1x MEP model"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T12:47:28.894-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T12:03:58.173-0700",
+              "body": "Scan to Services - Multivista email\nSent: 11/17/2026\nAlvin Chan - Multivista\nVOTTERO Carolina;Sam Ross - Multivista;Daniel So - Multivista;\nHi Alvin,\nWe have reviewed the information received from the client (EIR, AIR, File Naming Convention, File Name Generator, TIDP template and the IFC export files). Below is the information we need and the items we believe fall outside that scope.\nA. Information needed from the client (project base point / coordinates)\nThe EIR (8.5 and 8.6) only says that the Project Base Point must sit at a common grid point, with True North / Project North consistent across models, and that models must be co-located using a native file from the Lead Appointed Party. No values, datum or coordinate system are given. The EIR also refers to the BEP for the coordinate set-up, units, levels and originator codes, but no BEP has been provided. The IFC settings use SitePlacement = 0 (we understand this to be shared coordinates), so the base point and survey point set-up will directly affect the IFC position.\nWe would need the following to set up the model correctly:\nWhether a BEP exists, who is issuing it (Lead Appointed Party) and when it will be shared\n\nCoordinate system (e.g. OSGB36 / OS National Grid) and vertical datum (e.g. ODN)\n\nProject Base Point and Survey Point values (E / N / elevation) and True North angle\n\nThe grids and levels file\n\nSite code and originator code for Hexagon / Multivista, and confirmation of Revit 2025 \n\nWhether a client Revit template / shared parameters file will be provided\n\nB. Alerts – items we believe are out of scope or cannot be completed from the existing conditions information alone\nThis is a refurbishment, but the AIR and EIR are written for new-build assets. The following would require additional information and effort that, as far as we understand, is not included in the quote:\nAsset data (serial numbers, condition, manufacturer, warranty, installation dates, SFG20 classification and maintenance data).\n\nFull COBie 2.4 delivery via IFC 2x3 (Type, Component, System, Zone, Attribute, Document sheets). This needs asset and system information from the client or other sources.\n\nLevel of detail / LOD per asset as set in the AIR. The AIR does not define a requirement or responsible party for existing assets, and the EIR says deviations for existing retained assets must be agreed with BFT. Elements that are hidden (e.g. services above ceilings or inside walls) cannot be modelled.\n\nRoom names, numbers and Zone data (ZoneName, ZoneClassificationCode, etc.), which require client input.\n\nConfiguring the Revit model so the IFC export works: the client property sets, parameter mapping and category mapping need parameters that do not exist in a standard model, and the client files refer to settings (phase ID, file paths) from another project. Setting this up and validating the IFC against the client's checks is additional effort.\n\nAligning the model to the client's co-ordination model or Lead Appointed Party files, if they differ from our set-up.\n\nBest regards,\nConstanza Agüero"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-11-26T04:15:55.261-0700",
+              "body": "Hi Team,  \nThe first point cloud is available on FTP for your validation and the second point cloud should be with you today/tomorrow. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-26T04:07:53.535-0700",
+              "body": "(414 kB)\n (561 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6607",
+          "summary": "Scan to Services - NY02 - 90930 - EstateHaus - Little Plains Road",
+          "status": "S2S QC",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-10T01:37:28.790-0700",
+          "dueDate": "2026-12-14",
+          "created": "2026-11-18T17:22:33.941-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "NY02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 7185,
+          "squareFootage": 12150,
+          "projectName": "Little Plains Road",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/90930/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/U9HSmXsJJYQKc3Vt5",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011VEATYA4/view",
+          "quotedTurnaround": 16,
+          "projectId": "90930",
+          "originalDueDate": "2026-12-14",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-20",
+          "dataValidatedDate": "2026-11-20",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-20T13:23:17.577-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-18T17:22:36.121-0700",
+              "body": "(211 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6665",
+          "summary": "Scan to Services - GA01 - 91212 - Braden Fellman Group LTD - 438 - 446 Seminole Ave Apartments",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-10T00:20:07.931-0700",
+          "dueDate": "2026-12-21",
+          "created": "2026-12-08T12:29:17.546-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 1648,
+          "squareFootage": 3419,
+          "projectName": "438 - 446 Seminole Ave Apartments (Basement)",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/91212/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/Y69cs5BGvyNq9kPFA",
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ000011zbRNYAY%2Fview&data=05%7C02%7Ce.dulog%40multivista.com%7Ce7988fb239ab4426a16008df55389aa7%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639323373738398974%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=NOgwq74d999QSuCUM3D%2FmKgpu3bZrQ9wpy%2BC0Myn8%2Fs%3D&reserved=0",
+          "quotedTurnaround": 8,
+          "projectId": "91212",
+          "originalDueDate": "2026-12-21",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-09",
+          "dataValidatedDate": "2026-12-09",
+          "comments": [
+            {
+              "author": "sirajudheen",
+              "created": "2026-12-10T00:20:07.869-0700",
+              "body": "The checklist mentions only one elevation. Could you please confirm whether elevations of the entire building are required or if one elevation at a specific location is sufficient? If one elevation is enough, please confirm the required location."
+            },
+            {
+              "author": "Rocio Ferreyra",
+              "created": "2026-12-09T07:53:59.873-0700",
+              "body": "Basement: \nExterior:"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-08T12:29:20.160-0700",
+              "body": "(206 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6672",
           "summary": "Scan to Services - GA01 - 91211 - Braden Fellman Group LTD - 433 - 439 North Highland Ave Apartments",
@@ -1096,48 +1247,6 @@
               "author": "Multivista",
               "created": "2026-12-07T05:53:04.799-0700",
               "body": "(221 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6665",
-          "summary": "Scan to Services - GA01 - 91212 - Braden Fellman Group LTD - 438 - 446 Seminole Ave Apartments",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-09T08:27:04.095-0700",
-          "dueDate": "2026-12-21",
-          "created": "2026-12-08T12:29:17.546-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA01",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 1648,
-          "squareFootage": 3419,
-          "projectName": "438 - 446 Seminole Ave Apartments (Basement)",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/91212/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/Y69cs5BGvyNq9kPFA",
-          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ000011zbRNYAY%2Fview&data=05%7C02%7Ce.dulog%40multivista.com%7Ce7988fb239ab4426a16008df55389aa7%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639323373738398974%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=NOgwq74d999QSuCUM3D%2FmKgpu3bZrQ9wpy%2BC0Myn8%2Fs%3D&reserved=0",
-          "quotedTurnaround": 8,
-          "projectId": "91212",
-          "originalDueDate": "2026-12-21",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-09",
-          "dataValidatedDate": "2026-12-09",
-          "comments": [
-            {
-              "author": "Rocio Ferreyra",
-              "created": "2026-12-09T07:53:59.873-0700",
-              "body": "Basement: \nExterior:"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-08T12:29:20.160-0700",
-              "body": "(206 kB)"
             }
           ]
         },
@@ -3074,105 +3183,6 @@
               "author": "Martin Isola",
               "created": "2026-11-04T10:51:44.822-0700",
               "body": ""
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6646",
-          "summary": "Scan to Services - GBR11 - 503808 - Bristol and Weston NHS Foundation Trust  - Weston General Hospital - University ",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-05T03:15:07.588-0700",
-          "dueDate": "2027-01-22",
-          "created": "2026-11-26T04:07:49.406-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR11",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 33735.48,
-          "squareFootage": 278000,
-          "projectName": "Weston General Hospital",
-          "projectType": "Healthcare",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr11/503808/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/MgDfkUNHFyg22KCa7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000ywJe1YAE/view",
-          "quotedTurnaround": 40,
-          "projectId": "503808",
-          "originalDueDate": "2027-01-22",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-26",
-          "dataValidatedDate": "2026-11-27",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-30T13:11:53.216-0700",
-              "body": "We would also like the project to be delivered as two separate models:\n1x Architectural (ARCH) model\n\n1x MEP model"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T12:47:28.894-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T12:03:58.173-0700",
-              "body": "Scan to Services - Multivista email\nSent: 11/17/2026\nAlvin Chan - Multivista\nVOTTERO Carolina;Sam Ross - Multivista;Daniel So - Multivista;\nHi Alvin,\nWe have reviewed the information received from the client (EIR, AIR, File Naming Convention, File Name Generator, TIDP template and the IFC export files). Below is the information we need and the items we believe fall outside that scope.\nA. Information needed from the client (project base point / coordinates)\nThe EIR (8.5 and 8.6) only says that the Project Base Point must sit at a common grid point, with True North / Project North consistent across models, and that models must be co-located using a native file from the Lead Appointed Party. No values, datum or coordinate system are given. The EIR also refers to the BEP for the coordinate set-up, units, levels and originator codes, but no BEP has been provided. The IFC settings use SitePlacement = 0 (we understand this to be shared coordinates), so the base point and survey point set-up will directly affect the IFC position.\nWe would need the following to set up the model correctly:\nWhether a BEP exists, who is issuing it (Lead Appointed Party) and when it will be shared\n\nCoordinate system (e.g. OSGB36 / OS National Grid) and vertical datum (e.g. ODN)\n\nProject Base Point and Survey Point values (E / N / elevation) and True North angle\n\nThe grids and levels file\n\nSite code and originator code for Hexagon / Multivista, and confirmation of Revit 2025 \n\nWhether a client Revit template / shared parameters file will be provided\n\nB. Alerts – items we believe are out of scope or cannot be completed from the existing conditions information alone\nThis is a refurbishment, but the AIR and EIR are written for new-build assets. The following would require additional information and effort that, as far as we understand, is not included in the quote:\nAsset data (serial numbers, condition, manufacturer, warranty, installation dates, SFG20 classification and maintenance data).\n\nFull COBie 2.4 delivery via IFC 2x3 (Type, Component, System, Zone, Attribute, Document sheets). This needs asset and system information from the client or other sources.\n\nLevel of detail / LOD per asset as set in the AIR. The AIR does not define a requirement or responsible party for existing assets, and the EIR says deviations for existing retained assets must be agreed with BFT. Elements that are hidden (e.g. services above ceilings or inside walls) cannot be modelled.\n\nRoom names, numbers and Zone data (ZoneName, ZoneClassificationCode, etc.), which require client input.\n\nConfiguring the Revit model so the IFC export works: the client property sets, parameter mapping and category mapping need parameters that do not exist in a standard model, and the client files refer to settings (phase ID, file paths) from another project. Setting this up and validating the IFC against the client's checks is additional effort.\n\nAligning the model to the client's co-ordination model or Lead Appointed Party files, if they differ from our set-up.\n\nBest regards,\nConstanza Agüero"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-11-26T04:15:55.261-0700",
-              "body": "Hi Team,  \nThe first point cloud is available on FTP for your validation and the second point cloud should be with you today/tomorrow. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-26T04:07:53.535-0700",
-              "body": "(414 kB)\n (561 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6607",
-          "summary": "Scan to Services - NY02 - 90930 - EstateHaus - Little Plains Road",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-05T03:12:03.529-0700",
-          "dueDate": "2026-12-14",
-          "created": "2026-11-18T17:22:33.941-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "NY02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 7185,
-          "squareFootage": 12150,
-          "projectName": "Little Plains Road",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/90930/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/U9HSmXsJJYQKc3Vt5",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011VEATYA4/view",
-          "quotedTurnaround": 16,
-          "projectId": "90930",
-          "originalDueDate": "2026-12-14",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-20",
-          "dataValidatedDate": "2026-11-20",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-20T13:23:17.577-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-18T17:22:36.121-0700",
-              "body": "(211 kB)"
             }
           ]
         },
