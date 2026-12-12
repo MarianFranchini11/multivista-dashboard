@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:46:07.106Z",
+  "generatedAt": "2026-12-12T10:57:18.292Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -12,6 +12,65 @@
         "Done": 3360
       },
       "issues": [
+        {
+          "key": "SCAN-6621",
+          "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - T3 - Fuel Pumps",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-11T23:12:55.019-0700",
+          "dueDate": "2026-12-15",
+          "created": "2026-11-23T11:51:39.211-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "ON01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 0,
+          "squareFootage": 10000,
+          "projectName": "Baggage Handling Upgrades",
+          "projectType": "Infrastructure",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/87803/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/BGUy6og9p5TsfPVh6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000yDfXRYA0/view",
+          "quotedTurnaround": 15,
+          "projectId": "87803",
+          "originalDueDate": "2026-12-15",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-11-24",
+          "dataValidatedDate": "2026-11-24",
+          "comments": [
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-08T04:45:23.205-0700",
+              "body": "Hi team, please let the client know that we will be making the updates in their ACC."
+            },
+            {
+              "author": "Rojes Malachi",
+              "created": "2026-12-08T03:05:06.865-0700",
+              "body": "Hi   Please note that we will be making the changes in the clients ACC"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-24T12:45:53.890-0700",
+              "body": "Hi   could you please review this new point cloud?This ticket is for the pump stations which are the remaining piece of the NT23 additional areas.\nPlease use the PC files titled \"ON01 - 87803 - Matheson Constructors - T3 - Fuel Pumps\"\nThanks"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-24T12:44:41.856-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-23T11:51:41.460-0700",
+              "body": "(270 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6579",
           "summary": "Scan to Services - IL01 - 88485 - KOO Architecture - ABLA Brooks - 1353-71 S Loomis St - Unit 1363 & 1367",
@@ -1095,65 +1154,6 @@
               "author": "Mariano Emilio Franchini",
               "created": "2026-10-21T05:23:40.780-0700",
               "body": ""
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6621",
-          "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - T3 - Fuel Pumps",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-11T05:30:12.659-0700",
-          "dueDate": "2026-12-15",
-          "created": "2026-11-23T11:51:39.211-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "ON01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 0,
-          "squareFootage": 10000,
-          "projectName": "Baggage Handling Upgrades",
-          "projectType": "Infrastructure",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/87803/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/BGUy6og9p5TsfPVh6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000yDfXRYA0/view",
-          "quotedTurnaround": 15,
-          "projectId": "87803",
-          "originalDueDate": "2026-12-15",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-11-24",
-          "dataValidatedDate": "2026-11-24",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-08T04:45:23.205-0700",
-              "body": "Hi team, please let the client know that we will be making the updates in their ACC."
-            },
-            {
-              "author": "Rojes Malachi",
-              "created": "2026-12-08T03:05:06.865-0700",
-              "body": "Hi   Please note that we will be making the changes in the clients ACC"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-24T12:45:53.890-0700",
-              "body": "Hi   could you please review this new point cloud?This ticket is for the pump stations which are the remaining piece of the NT23 additional areas.\nPlease use the PC files titled \"ON01 - 87803 - Matheson Constructors - T3 - Fuel Pumps\"\nThanks"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-24T12:44:41.856-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-23T11:51:41.460-0700",
-              "body": "(270 kB)"
             }
           ]
         },
