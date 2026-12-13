@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:57:18.292Z",
+  "generatedAt": "2026-12-13T04:18:39.418Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -7,11 +7,152 @@
       "name": "SCAN",
       "totalIssues": 3408,
       "statusSummary": {
-        "To Do": 14,
-        "In Progress": 34,
+        "To Do": 12,
+        "In Progress": 36,
         "Done": 3360
       },
       "issues": [
+        {
+          "key": "SCAN-6662",
+          "summary": "Scan to Services - AL01 - 89086 - Magaldi Technologies - MH Valve - Equipment Line",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-12T06:58:48.524-0700",
+          "dueDate": "2026-12-23",
+          "created": "2026-12-07T23:21:21.018-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "AL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 2799.96,
+          "squareFootage": 550,
+          "projectName": "MH Valve - Equipment Line",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/al01/89086/3D POINT CLOUDS",
+          "mapLink": "https://maps.app.goo.gl/YDziCGsUhJiWECVa7",
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.my.salesforce.com%2Flightning%2Fr%2FOpportunity%2F006JQ000012hiXBYAY%2Fview&data=05%7C02%7Cb.colvin%40multivista.com%7C0e3389715f6041f15b4d08df4f1cbb68%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639316656985840107%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=SMjqZoo2b6I8i2CO2YcYbJnr2LoRAPF2%2ByH9Wjyl0sM%3D&reserved=0",
+          "quotedTurnaround": 10,
+          "projectId": "89086",
+          "originalDueDate": "2026-12-23",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-08",
+          "dataValidatedDate": "2026-12-09",
+          "comments": [
+            {
+              "author": "JD Lott",
+              "created": "2026-12-08T16:08:37.123-0700",
+              "body": "There’s a very detailed email chain about this whole project so let me know if I need to forward all of that correspondence again \nGet Outlook for iOS"
+            },
+            {
+              "author": "Brandon Colvin",
+              "created": "2026-12-08T15:29:30.644-0700",
+              "body": "Please update it from within the model. I believe Martin told us to do this. All files are located in the FTP. Let us know if you have nay questions. Thanks \nBrandon Colvin \nDirect: 205.218.8836"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-08T08:27:09.923-0700",
+              "body": "Hi team, could you please clarify whether we should use the previous file and update this area within that same file, or submit a new file containing only this specific area? Thanks."
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-08T08:20:55.902-0700",
+              "body": "This is a project we've already modeled but have added in an equipment line to the original scan data. We need this produced as a STEP file"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-07T23:21:25.471-0700",
+              "body": "(851 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6673",
+          "summary": "Scan to Services - AUS04 - 300174 - UNSW - Building C24",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-12T05:56:20.473-0700",
+          "dueDate": "2026-12-22",
+          "created": "2026-12-09T13:15:20.983-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "AUS04",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 1560.2,
+          "squareFootage": 1750,
+          "projectName": "UNSW - Building C24",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-au/aus04/300174/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/hZhuTGSDRYmAFkcY6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012gsqQYAQ/view",
+          "quotedTurnaround": 8,
+          "projectId": "300174",
+          "originalDueDate": "2026-12-22",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-10",
+          "dataValidatedDate": "2026-12-10",
+          "comments": [
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-10T11:44:50.909-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-09T13:15:23.857-0700",
+              "body": "(244 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6607",
+          "summary": "Scan to Services - NY02 - 90930 - EstateHaus - Little Plains Road",
+          "status": "S2S Final QC",
+          "statusCategory": "In Progress",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-12T05:18:03.880-0700",
+          "dueDate": "2026-12-14",
+          "created": "2026-11-18T17:22:33.941-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "NY02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 7185,
+          "squareFootage": 12150,
+          "projectName": "Little Plains Road",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/90930/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/U9HSmXsJJYQKc3Vt5",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011VEATYA4/view",
+          "quotedTurnaround": 16,
+          "projectId": "90930",
+          "originalDueDate": "2026-12-14",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-20",
+          "dataValidatedDate": "2026-11-20",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-20T13:23:17.577-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-18T17:22:36.121-0700",
+              "body": "(211 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6621",
           "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - T3 - Fuel Pumps",
@@ -1459,48 +1600,6 @@
           ]
         },
         {
-          "key": "SCAN-6673",
-          "summary": "Scan to Services - AUS04 - 300174 - UNSW - Building C24",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-11T04:30:17.506-0700",
-          "dueDate": "2026-12-22",
-          "created": "2026-12-09T13:15:20.983-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "AUS04",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 1560.2,
-          "squareFootage": 1750,
-          "projectName": "UNSW - Building C24",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-au/aus04/300174/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/hZhuTGSDRYmAFkcY6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012gsqQYAQ/view",
-          "quotedTurnaround": 8,
-          "projectId": "300174",
-          "originalDueDate": "2026-12-22",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-10",
-          "dataValidatedDate": "2026-12-10",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-10T11:44:50.909-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-09T13:15:23.857-0700",
-              "body": "(244 kB)"
-            }
-          ]
-        },
-        {
           "key": "SCAN-6672",
           "summary": "Scan to Services - GA01 - 91211 - Braden Fellman Group LTD - 433 - 439 North Highland Ave Apartments",
           "status": "S2S Backlog",
@@ -1968,63 +2067,6 @@
               "author": "Martin Isola",
               "created": "2026-11-04T10:51:44.822-0700",
               "body": ""
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6662",
-          "summary": "Scan to Services - AL01 - 89086 - Magaldi Technologies - MH Valve - Equipment Line",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-10T12:14:53.399-0700",
-          "dueDate": "2026-12-23",
-          "created": "2026-12-07T23:21:21.018-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "AL01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 2799.96,
-          "squareFootage": 550,
-          "projectName": "MH Valve - Equipment Line",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/al01/89086/3D POINT CLOUDS",
-          "mapLink": "https://maps.app.goo.gl/YDziCGsUhJiWECVa7",
-          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.my.salesforce.com%2Flightning%2Fr%2FOpportunity%2F006JQ000012hiXBYAY%2Fview&data=05%7C02%7Cb.colvin%40multivista.com%7C0e3389715f6041f15b4d08df4f1cbb68%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639316656985840107%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=SMjqZoo2b6I8i2CO2YcYbJnr2LoRAPF2%2ByH9Wjyl0sM%3D&reserved=0",
-          "quotedTurnaround": 10,
-          "projectId": "89086",
-          "originalDueDate": "2026-12-23",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-08",
-          "dataValidatedDate": "2026-12-09",
-          "comments": [
-            {
-              "author": "JD Lott",
-              "created": "2026-12-08T16:08:37.123-0700",
-              "body": "There’s a very detailed email chain about this whole project so let me know if I need to forward all of that correspondence again \nGet Outlook for iOS"
-            },
-            {
-              "author": "Brandon Colvin",
-              "created": "2026-12-08T15:29:30.644-0700",
-              "body": "Please update it from within the model. I believe Martin told us to do this. All files are located in the FTP. Let us know if you have nay questions. Thanks \nBrandon Colvin \nDirect: 205.218.8836"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-08T08:27:09.923-0700",
-              "body": "Hi team, could you please clarify whether we should use the previous file and update this area within that same file, or submit a new file containing only this specific area? Thanks."
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-08T08:20:55.902-0700",
-              "body": "This is a project we've already modeled but have added in an equipment line to the original scan data. We need this produced as a STEP file"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-07T23:21:25.471-0700",
-              "body": "(851 kB)"
             }
           ]
         },
@@ -2652,48 +2694,6 @@
               "author": "Maria Constanza Aguero Gomez",
               "created": "2026-12-03T08:36:31.699-0700",
               "body": "Team, please make sure to always attach the checklist as part of the standard workflow. It should be included every time. Thank you!"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6607",
-          "summary": "Scan to Services - NY02 - 90930 - EstateHaus - Little Plains Road",
-          "status": "S2S QC",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-10T05:30:16.492-0700",
-          "dueDate": "2026-12-14",
-          "created": "2026-11-18T17:22:33.941-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "NY02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 7185,
-          "squareFootage": 12150,
-          "projectName": "Little Plains Road",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ny02/90930/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/U9HSmXsJJYQKc3Vt5",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011VEATYA4/view",
-          "quotedTurnaround": 16,
-          "projectId": "90930",
-          "originalDueDate": "2026-12-14",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-20",
-          "dataValidatedDate": "2026-11-20",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-20T13:23:17.577-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-18T17:22:36.121-0700",
-              "body": "(211 kB)"
             }
           ]
         },
