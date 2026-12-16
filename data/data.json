@@ -1,17 +1,276 @@
 {
-  "generatedAt": "2026-12-15T15:21:25.276Z",
+  "generatedAt": "2026-12-16T05:52:53.532Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
       "key": "SCAN",
       "name": "SCAN",
-      "totalIssues": 3413,
+      "totalIssues": 3416,
       "statusSummary": {
-        "To Do": 16,
-        "In Progress": 33,
-        "Done": 3364
+        "To Do": 18,
+        "In Progress": 32,
+        "Done": 3366
       },
       "issues": [
+        {
+          "key": "SCAN-6691",
+          "summary": "Scan to Services - GA02 - 91280 - SCAD - 439 East Broad Street",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T20:52:27.457-0700",
+          "dueDate": null,
+          "created": "2026-12-15T20:52:25.225-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000135naYYAQ/view",
+          "quotedTurnaround": null,
+          "projectId": "91280",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-15T20:52:27.358-0700",
+              "body": "(199 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6690",
+          "summary": "Scan to Services - GA01 - 91225 - Leapley Construction - 3620 Cloudland ",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T20:00:20.362-0700",
+          "dueDate": null,
+          "created": "2026-12-15T20:00:17.866-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.my.salesforce.com%2Flightning%2Fr%2FOpportunity%2F006JQ000012AO10YAG%2Fview&data=05%7C02%7Ck.ervin%40multivista.com%7C700744407b794186e7e508df5b1c3256%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639329848802446515%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=iJS51HdFAn%2FXwzmxrGQ%2BKJQRjIacpZ%2F3bMFW4VjXd2g%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "91225",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-15T20:00:20.237-0700",
+              "body": "(198 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6688",
+          "summary": "Scan to Services - CA01 - 89720 - Springpoint Group - Pacific Ave Residence",
+          "status": "S2S Backlog",
+          "statusCategory": "To Do",
+          "assignee": null,
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T15:26:05.256-0700",
+          "dueDate": "2027-01-12",
+          "created": "2026-12-14T15:19:48.727-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "CA01",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 9345.96,
+          "squareFootage": 6000,
+          "projectName": "Pacific Ave Residence",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ca01/89720/Point Clouds/3230Jackson",
+          "mapLink": "https://maps.app.goo.gl/unrdU9cxvv6yAdte8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012spiFYAQ/view",
+          "quotedTurnaround": 20,
+          "projectId": "89720",
+          "originalDueDate": "2027-01-12",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-15",
+          "dataValidatedDate": "2026-12-15",
+          "comments": [
+            {
+              "author": "Kia Ehya",
+              "created": "2026-12-15T15:26:05.151-0700",
+              "body": "Hi Martin, they said they want everything but of course it's hard to quantify these ahead of time. I counted the main areas and I have 68 interiors marked on these attachments below. We understand if this goes a little over our estimate, but if you can consolidate any or make the number more efficient then that would be great. I also realized they told his 5 levels but it really looks like 4 levels so I imagine that will reduce the quantities for floor and ceiling plans from 5 each to 4.  \nThanks \nKia Ehya \nVirtual Data Capture Systems Manager - N California Region  \nand Video Dept Manager  \n510-672-3800  \nk.ehya@multivista.com \nwww.multivista.com  \n245 S Spruce Ave # 800 – Unit G2B  \nSouth San Francisco, CA 9408"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-15T05:44:50.124-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-15T05:39:24.785-0700",
+              "body": "Hi Kia,\nCould you please provide the location of the interior location?\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-14T15:19:50.881-0700",
+              "body": "(258 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6670",
+          "summary": "Scan to Services - NA20 - 82660 - Blue Projects - Barry Callebaut CAN - Brantford",
+          "status": "Reopened",
+          "statusCategory": "In Progress",
+          "assignee": null,
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T13:54:33.858-0700",
+          "dueDate": "2026-12-21",
+          "created": "2026-12-09T12:01:35.585-0700",
+          "resolutionDate": "2026-12-15T07:58:04.971-0700",
+          "deliveryStatus": "On time",
+          "territory": "NA20",
+          "serviceType": "Floor Flatness Report",
+          "price": 0,
+          "squareFootage": 13722,
+          "projectName": "NA20 - 82660 - Blue Projects - Barry Callebaut CAN ",
+          "projectType": "Other",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/na20/82660/3D Point Clouds/Molding Mezzanine FFR Rescan",
+          "mapLink": "https://maps.app.goo.gl/2GkLouLToRJBQNTa8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000xnc29YAA/view",
+          "quotedTurnaround": 7,
+          "projectId": "82660",
+          "originalDueDate": "2026-12-21",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-10",
+          "dataValidatedDate": "2026-12-10",
+          "comments": [
+            {
+              "author": "Russ Bollig",
+              "created": "2026-12-15T13:54:29.622-0700",
+              "body": "Thanks Brian for all of your help!! \n \n \nRuss BolligDirectorHexagon Multivista - NebraskaMobile (515) 441-0448 <tel:(515)%20441-0448>\nmultivistaservices.hexagon.com: LinkedIn: Facebook: X: Instagram\n 6818 Grover Street, Suite 405, Omaha, NE 68106"
+            },
+            {
+              "author": "Brian Nahuel Aduco",
+              "created": "2026-12-15T07:59:36.568-0700",
+              "body": "Hi   the new FFR are ready to download. Here is the path: /mv-s3-ftps-transfer/na20/82660/Scan to Services/FFR Report/26-1215 FFRI hope this is helpful for the client. Please let me know if you have any questions. Best regards,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-09T12:01:39.503-0700",
+              "body": "(46 kB)\n (1011 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-5920",
+          "summary": "Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse",
+          "status": "Validation",
+          "statusCategory": "In Progress",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T12:57:06.280-0700",
+          "dueDate": null,
+          "created": "2026-05-20T07:46:53.983-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 11698.11,
+          "squareFootage": 20216,
+          "projectName": "Forsyth County Courthouse",
+          "projectType": "Government",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/84378/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/jpBfd2GoHijvv7vx5",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbvRdYAI/view",
+          "quotedTurnaround": 22,
+          "projectId": "84378",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing",
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-05-20",
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-29T05:00:28.776-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-27T05:01:22.301-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-25T05:01:43.719-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-22T05:01:05.048-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-21T10:37:46.232-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-05-21T10:37:39.739-0700",
+              "body": "Hi Ed,\nThank you for the clarification. I completely understand that this is a unique scope of work and differs from our typical projects.\nHowever, we absolutely need a checklist showing the exact scope that needs to be reviewed and incorporated into the model. The checklist must reflect what was sold to the client and define the true intention of the ticket; it is the only reliable way we have to communicate the production requirements to the modeling team.\nEven for a one-time update, we cannot bypass this step. The system strictly requires a checklist to move forward, and I am unable to advance the project without it.\nPlease provide the checklist as soon as possible so we can properly route this project to production.\nBest regards,"
+            },
+            {
+              "author": "Edgar Dulog",
+              "created": "2026-05-20T14:21:02.807-0700",
+              "body": "Hi Martin,\nThis a unique scope of work and is unlike anything to date.\nThere's currently nothing built out for this on a checklist.\nYou will only be updating the existing model one time after ALL MEP and Finished point cloud files have been delivered.\nThanks\nEd DulogReality Capture Technician3D Laser Scanning | Webcam\nMultivista, part of HexagonM: 404-663-8272multivista.com<https://www.multivista.com/>\nGet Outlook for Android<https://aka.ms/AAb9ysg>________________________________From: Martin Isola <jira@multivista.atlassian.net>Sent: Wednesday, May 20, 2026 4:32:45 PMTo: Edgar Dulog - Multivista <e.dulog@multivista.com>Subject:  Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse\n—-—-—-—Reply above this line.\nMartin Isola commented:\nHi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks\nRespectfully yours,\nHexagon Scan to Servicesscantoservices@multivista.com<scantoservices@multivista.com>\nView request<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6ImJlYTg2YWZhMjFmZjYxMWZiMjlkY2E2NzhjMzY2NmY5OTc2MTc0ZWFiZmNlNmVjMjc1NjQzZDMxZjg4MGNmN2QiLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiMTM4MTEiLCJpc3N1ZSI6IlNDQU4tNTkyMCJ9LCJleHAiOjE3ODE3MjgzNDIsImlhdCI6MTc3OTMwOTE0Mn0.BP3ZKuhbsQqv9bOuKqktwhHJPbBPZJDkoTBHQv4LA9A&sda_source=notification-email> · Turn off this request's notifications<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920/unsubscribe?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6IjA4ODE5YjNmNTY4YTYwZjRlODBmNzc5NzU2YzZlNzMxN2FiZjIzYTQ4NGZkZGE2MjI4MjUxYjUyMmJkM2JkYzciLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiNzEyMDIwOjk0MjVmNTkzLWVlMTQtNDkyNC04ZjJmLTA5MmY3NWNkMjI1ZCIsImlzc3VlIjoiU0NBTi01OTIwIn0sImV4cCI6MTc4MTcyODM0MiwiaWF0IjoxNzc5MzA5MTQyfQ.kgqEDeZ1J6IT86_t7aycsXdZHnyNyG1r4FIZjKIbtuw>\nThis is shared with Edgar Dulog, Brent Pearce, and Will Harnish.\nPowered by Jira Service Management<https://www.atlassian.com/software/jira/service-desk/powered-by?utm_medium=jira-in-product&utm_source=jira_service_desk_email_footer&utm_content=multivista>\nSent on May 20, 2026 1:32:22 PM PDThttps://usw2-track.atlassian.com/CI0/0101019e47173c31-aebcd868-46c3-4f3f-a8a5-34697cec634d-000000/1WfBqGWv-TUzP6lBPEJaRxTRZecMjoJ3W171Lh9rM5U=452"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-05-20T13:31:52.344-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-05-20T13:31:45.662-0700",
+              "body": "Hi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-05-20T07:46:56.292-0700",
+              "body": ""
+            }
+          ]
+        },
         {
           "key": "SCAN-6677",
           "summary": "Scan to Services - AL01 - 88839 - Montgomery Public Schools - Childrens Center",
@@ -20,7 +279,7 @@
           "assignee": "RARISH P",
           "priority": "Unprioritized",
           "type": "ScanTo",
-          "updated": "2026-12-15T08:12:31.779-0700",
+          "updated": "2026-12-15T12:30:19.504-0700",
           "dueDate": "2026-01-15",
           "created": "2026-12-10T13:34:49.878-0700",
           "resolutionDate": null,
@@ -46,6 +305,11 @@
           "inProgressDate": "2026-12-11",
           "dataValidatedDate": "2026-12-11",
           "comments": [
+            {
+              "author": "RARISH P",
+              "created": "2026-12-15T09:00:13.400-0700",
+              "body": "Hi   , Please find the attached word file for Missing ponit clouds above ceiling."
+            },
             {
               "author": "Martin Isola",
               "created": "2026-12-15T08:12:31.779-0700",
@@ -94,6 +358,195 @@
           ]
         },
         {
+          "key": "SCAN-6689",
+          "summary": "Scan to Services - PA01 - 91302 - Atkin Olshin Schade - Weiss house",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T12:29:22.584-0700",
+          "dueDate": null,
+          "created": "2026-12-15T12:29:20.322-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "PA01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012oGUZYA2/view",
+          "quotedTurnaround": null,
+          "projectId": "91302",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-15T12:29:22.457-0700",
+              "body": "(212 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6468",
+          "summary": "Scan to Services - ON01 - 90096 - Siemens Canada - 3D Scanning Modelling for Digital Twin Building X",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "Agustina Bustamante",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T11:58:22.367-0700",
+          "dueDate": "2026-12-23",
+          "created": "2026-10-20T12:25:07.226-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "ON01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 19698.81,
+          "squareFootage": 109926,
+          "projectName": " Siemens Canada",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/90096",
+          "mapLink": "https://maps.app.goo.gl/C5gnxt4waP2EZ86b9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000swWlCYAU/view",
+          "quotedTurnaround": 60,
+          "projectId": "90096",
+          "originalDueDate": "2027-02-10",
+          "additionalInfo": "1/2 Provision November",
+          "components": [
+            "Rush Request",
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-10-21",
+          "dataValidatedDate": "2026-11-18",
+          "comments": [
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-18T05:00:35.991-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-16T05:01:13.816-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-13T05:00:46.877-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-11T05:00:38.153-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-09T05:00:43.537-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-06T05:00:32.998-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-04T05:02:27.721-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-02T05:00:59.965-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-10-29T05:01:29.973-0700",
+              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Mariano Emilio Franchini",
+              "created": "2026-10-21T05:23:40.780-0700",
+              "body": ""
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6557",
+          "summary": "Scan to Services - AL01 - 79946 - Montgomery Public Schools - MacMillan International Academy - Facility Management",
+          "status": "Done",
+          "statusCategory": "Done",
+          "assignee": "RARISH P",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T11:46:15.172-0700",
+          "dueDate": "2026-12-15",
+          "created": "2026-11-10T08:57:22.178-0700",
+          "resolutionDate": "2026-12-15T11:46:08.266-0700",
+          "deliveryStatus": "On time",
+          "territory": "AL01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 8084.11,
+          "squareFootage": 93350,
+          "projectName": "MPS - MacMillan International Academy",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/al01/79946/3D Point Clouds MEP",
+          "mapLink": "https://maps.app.goo.gl/dLDP3freJzkR1Unz8",
+          "salesforceLink": "https://mds.lightning.force.com/lightning/r/opportunity/0064q00001%7C2cq9qaa/view",
+          "quotedTurnaround": 20,
+          "projectId": "79946",
+          "originalDueDate": "2026-12-09",
+          "additionalInfo": null,
+          "components": [
+            "Corporate Delay"
+          ],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
+        {
+          "key": "SCAN-6621",
+          "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - T3 - Fuel Pumps",
+          "status": "Done",
+          "statusCategory": "Done",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T11:38:57.793-0700",
+          "dueDate": "2026-12-15",
+          "created": "2026-11-23T11:51:39.211-0700",
+          "resolutionDate": "2026-12-15T11:38:57.774-0700",
+          "deliveryStatus": "On time",
+          "territory": "ON01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 0,
+          "squareFootage": 10000,
+          "projectName": "Baggage Handling Upgrades",
+          "projectType": "Infrastructure",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/87803/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/BGUy6og9p5TsfPVh6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000yDfXRYA0/view",
+          "quotedTurnaround": 15,
+          "projectId": "87803",
+          "originalDueDate": "2026-12-15",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
+        {
           "key": "SCAN-6671",
           "summary": "Scan to Services - NA32 - 91190 - Cortland Design - Arbor Crossing",
           "status": "S2S Production",
@@ -101,7 +554,7 @@
           "assignee": "Melina Aldana Gavioli",
           "priority": "Unprioritized",
           "type": "ScanTo",
-          "updated": "2026-12-15T08:07:12.123-0700",
+          "updated": "2026-12-15T11:34:34.237-0700",
           "dueDate": "2026-12-23",
           "created": "2026-12-09T12:02:16.807-0700",
           "resolutionDate": null,
@@ -126,6 +579,16 @@
           "dataValidatedDate": "2026-12-09",
           "comments": [
             {
+              "author": "Meghan McPherson",
+              "created": "2026-12-15T11:34:34.237-0700",
+              "body": "Hi Yasmin, please reference this mark up for the modelling scope area."
+            },
+            {
+              "author": "Yasmin Soria",
+              "created": "2026-12-15T10:41:14.005-0700",
+              "body": "Hi team, could you please confirm if the area outlined in red is the exact scope you would like us to model for the site? Thanks in advance!"
+            },
+            {
               "author": "Kevin Ervin",
               "created": "2026-12-11T09:18:24.582-0700",
               "body": "Those unit types were not available. Proceed with what you have \n \n \nKevin Ervin  Virtual Capture Systems Manager - SE Region  Mobile (404) 218-2324\nmultivista.com\n \n<http://www.multivista.com/> \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors  --"
@@ -148,32 +611,68 @@
           ]
         },
         {
-          "key": "SCAN-6670",
-          "summary": "Scan to Services - NA20 - 82660 - Blue Projects - Barry Callebaut CAN - Brantford",
+          "key": "SCAN-6464",
+          "summary": "Scan to Services - GBR02 - 503836 - PRP - B101458-DE - Thirlmere House",
           "status": "Done",
           "statusCategory": "Done",
-          "assignee": null,
+          "assignee": "Rojes Malachi",
           "priority": "Unprioritized",
           "type": "ScanTo",
-          "updated": "2026-12-15T07:59:36.662-0700",
-          "dueDate": "2026-12-21",
-          "created": "2026-12-09T12:01:35.585-0700",
-          "resolutionDate": "2026-12-15T07:58:04.971-0700",
+          "updated": "2026-12-15T11:27:19.402-0700",
+          "dueDate": "2026-11-03",
+          "created": "2026-10-20T05:31:34.617-0700",
+          "resolutionDate": "2026-11-03T12:45:43.901-0700",
           "deliveryStatus": "On time",
-          "territory": "NA20",
-          "serviceType": "Floor Flatness Report",
-          "price": 0,
-          "squareFootage": 13722,
-          "projectName": "NA20 - 82660 - Blue Projects - Barry Callebaut CAN ",
-          "projectType": "Other",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/na20/82660/3D Point Clouds/Molding Mezzanine FFR Rescan",
-          "mapLink": "https://maps.app.goo.gl/2GkLouLToRJBQNTa8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000xnc29YAA/view",
-          "quotedTurnaround": 7,
-          "projectId": "82660",
-          "originalDueDate": "2026-12-21",
+          "territory": "GBR02",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 1487.93,
+          "squareFootage": 34704,
+          "projectName": "Thirlmere House",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503836/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/bM6iBpKH9oqgBGN3A",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000qRCK7YAO/view",
+          "quotedTurnaround": 8,
+          "projectId": "503836",
+          "originalDueDate": "2026-11-03",
           "additionalInfo": null,
-          "components": [],
+          "components": [
+            "Checklist Missing",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
+        {
+          "key": "SCAN-5720",
+          "summary": "Scan to Services - ON03 - 87997 - Carmeuse - Macassa Mine",
+          "status": "Done",
+          "statusCategory": "Done",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-15T08:22:49.736-0700",
+          "dueDate": "2026-04-01",
+          "created": "2026-03-20T10:49:27.898-0700",
+          "resolutionDate": "2026-04-01T12:29:55.226-0700",
+          "deliveryStatus": "On time",
+          "territory": "ON03",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 930.36,
+          "squareFootage": 2000,
+          "projectName": "Macassa Mine",
+          "projectType": "Plant",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/on03/87997",
+          "mapLink": "https://maps.app.goo.gl/khVT1taCcnJL6NfF7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pc5nPYAQ/view",
+          "quotedTurnaround": 7,
+          "projectId": "87997",
+          "originalDueDate": "2026-04-01",
+          "additionalInfo": null,
+          "components": [
+            "Scan Data Missing"
+          ],
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
@@ -319,112 +818,6 @@
           ]
         },
         {
-          "key": "SCAN-6621",
-          "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - T3 - Fuel Pumps",
-          "status": "S2S Final QC",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-15T06:30:05.515-0700",
-          "dueDate": "2026-12-15",
-          "created": "2026-11-23T11:51:39.211-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "ON01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 0,
-          "squareFootage": 10000,
-          "projectName": "Baggage Handling Upgrades",
-          "projectType": "Infrastructure",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/87803/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/BGUy6og9p5TsfPVh6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000yDfXRYA0/view",
-          "quotedTurnaround": 15,
-          "projectId": "87803",
-          "originalDueDate": "2026-12-15",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-11-24",
-          "dataValidatedDate": "2026-11-24",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-08T04:45:23.205-0700",
-              "body": "Hi team, please let the client know that we will be making the updates in their ACC."
-            },
-            {
-              "author": "Rojes Malachi",
-              "created": "2026-12-08T03:05:06.865-0700",
-              "body": "Hi   Please note that we will be making the changes in the clients ACC"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-24T12:45:53.890-0700",
-              "body": "Hi   could you please review this new point cloud?This ticket is for the pump stations which are the remaining piece of the NT23 additional areas.\nPlease use the PC files titled \"ON01 - 87803 - Matheson Constructors - T3 - Fuel Pumps\"\nThanks"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-24T12:44:41.856-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-23T11:51:41.460-0700",
-              "body": "(270 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6688",
-          "summary": "Scan to Services - CA01 - 89720 - Springpoint Group - Pacific Ave Residence",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": null,
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-15T05:45:48.297-0700",
-          "dueDate": "2027-01-12",
-          "created": "2026-12-14T15:19:48.727-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "CA01",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 9345.96,
-          "squareFootage": 6000,
-          "projectName": "Pacific Ave Residence",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ca01/89720/Point Clouds/3230Jackson",
-          "mapLink": "https://maps.app.goo.gl/unrdU9cxvv6yAdte8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012spiFYAQ/view",
-          "quotedTurnaround": 20,
-          "projectId": "89720",
-          "originalDueDate": "2027-01-12",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-15",
-          "dataValidatedDate": "2026-12-15",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-15T05:44:50.124-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-15T05:39:24.785-0700",
-              "body": "Hi Kia,\nCould you please provide the location of the interior location?\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-14T15:19:50.881-0700",
-              "body": "(258 kB)"
-            }
-          ]
-        },
-        {
           "key": "SCAN-6608",
           "summary": "Scan to Services - GA01 - 91055 - Cooper Carry & Associates  - Confidential Project",
           "status": "S2S QC",
@@ -549,91 +942,6 @@
               "author": "Brett Feemster",
               "created": "2026-11-13T13:28:07.512-0700",
               "body": "Can I please get a delivery date for this? \nBrett Feemster Multivista- Savannah c: 706.338.5773 e: b.feemster@multivista.com http://www.multivista.com/ \nSent from my iPhone  \nOn Nov 13, 2026, at 2:09 PM, Multivista <jira@multivista.atlassian.net> wrote:"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6464",
-          "summary": "Scan to Services - GBR02 - 503836 - PRP - B101458-DE - Thirlmere House",
-          "status": "Reopened",
-          "statusCategory": "In Progress",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-15T05:30:03.540-0700",
-          "dueDate": "2026-11-03",
-          "created": "2026-10-20T05:31:34.617-0700",
-          "resolutionDate": "2026-11-03T12:45:43.901-0700",
-          "deliveryStatus": "On time",
-          "territory": "GBR02",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 1487.93,
-          "squareFootage": 34704,
-          "projectName": "Thirlmere House",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503836/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/bM6iBpKH9oqgBGN3A",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000qRCK7YAO/view",
-          "quotedTurnaround": 8,
-          "projectId": "503836",
-          "originalDueDate": "2026-11-03",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-10-20",
-          "dataValidatedDate": "2026-10-22",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-22T05:18:03.563-0700",
-              "body": "Thanks, checklist updated and sent into production.\nRegards"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-22T05:17:37.923-0700",
-              "body": ""
-            },
-            {
-              "author": "Yan Ching (Daniel) So",
-              "created": "2026-10-22T05:00:47.125-0700",
-              "body": "Hi Martin sorry for the confusion, ignore the check list option as the point cloud is correct"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-10-22T04:58:38.592-0700",
-              "body": "Hi Martin,  \nThe point cloud is squared, can you please update the ticket? \nBest Regards,  \n \nAlvin Chan Reality Capture Operations Manager  Office +44 (0)2086 109 869Mobile +44 (0)7946 632 567\nmultivista.com \n 3 Scrutton Street, London EC2A 4HF   \n<http://www.multivista.com/> \n \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-22T04:46:30.951-0700",
-              "body": "Hi Alvin,\nI had sent this question two days ago. did you have any answer/confirmation?\nThanks"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-10-22T02:07:05.094-0700",
-              "body": "Hi Team,  \nThe point cloud is on ftp for your validation. \nBest Regards,  \n \nAlvin Chan Reality Capture Operations Manager  Office +44 (0)2086 109 869Mobile +44 (0)7946 632 567\nmultivista.com \n 3 Scrutton Street, London EC2A 4HF   \n<http://www.multivista.com/> \n \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-10-21T05:00:12.943-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-20T11:23:33.025-0700",
-              "body": "Hi Alvin,\nThe point cloud provided doesn´t match the Check list orientation request. Could you please clarify?\nThanks"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-20T11:20:49.467-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-10-20T05:31:39.364-0700",
-              "body": "(1.96 MB)\n (620 kB)"
             }
           ]
         },
@@ -2780,92 +3088,6 @@
           ]
         },
         {
-          "key": "SCAN-5920",
-          "summary": "Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse",
-          "status": "Waiting for Scan Data",
-          "statusCategory": "To Do",
-          "assignee": "Scan to Services",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-14T05:00:17.492-0700",
-          "dueDate": null,
-          "created": "2026-05-20T07:46:53.983-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 11698.11,
-          "squareFootage": 20216,
-          "projectName": "Forsyth County Courthouse",
-          "projectType": "Government",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/84378/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/jpBfd2GoHijvv7vx5",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbvRdYAI/view",
-          "quotedTurnaround": 22,
-          "projectId": "84378",
-          "originalDueDate": null,
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-05-20",
-          "dataValidatedDate": null,
-          "comments": [
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-29T05:00:28.776-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-27T05:01:22.301-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-25T05:01:43.719-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-22T05:01:05.048-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-21T10:37:46.232-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-05-21T10:37:39.739-0700",
-              "body": "Hi Ed,\nThank you for the clarification. I completely understand that this is a unique scope of work and differs from our typical projects.\nHowever, we absolutely need a checklist showing the exact scope that needs to be reviewed and incorporated into the model. The checklist must reflect what was sold to the client and define the true intention of the ticket; it is the only reliable way we have to communicate the production requirements to the modeling team.\nEven for a one-time update, we cannot bypass this step. The system strictly requires a checklist to move forward, and I am unable to advance the project without it.\nPlease provide the checklist as soon as possible so we can properly route this project to production.\nBest regards,"
-            },
-            {
-              "author": "Edgar Dulog",
-              "created": "2026-05-20T14:21:02.807-0700",
-              "body": "Hi Martin,\nThis a unique scope of work and is unlike anything to date.\nThere's currently nothing built out for this on a checklist.\nYou will only be updating the existing model one time after ALL MEP and Finished point cloud files have been delivered.\nThanks\nEd DulogReality Capture Technician3D Laser Scanning | Webcam\nMultivista, part of HexagonM: 404-663-8272multivista.com<https://www.multivista.com/>\nGet Outlook for Android<https://aka.ms/AAb9ysg>________________________________From: Martin Isola <jira@multivista.atlassian.net>Sent: Wednesday, May 20, 2026 4:32:45 PMTo: Edgar Dulog - Multivista <e.dulog@multivista.com>Subject:  Scan to Services - GA01 - 84378 - Forsyth County - Forsyth County Main Courthouse\n—-—-—-—Reply above this line.\nMartin Isola commented:\nHi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks\nRespectfully yours,\nHexagon Scan to Servicesscantoservices@multivista.com<scantoservices@multivista.com>\nView request<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6ImJlYTg2YWZhMjFmZjYxMWZiMjlkY2E2NzhjMzY2NmY5OTc2MTc0ZWFiZmNlNmVjMjc1NjQzZDMxZjg4MGNmN2QiLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiMTM4MTEiLCJpc3N1ZSI6IlNDQU4tNTkyMCJ9LCJleHAiOjE3ODE3MjgzNDIsImlhdCI6MTc3OTMwOTE0Mn0.BP3ZKuhbsQqv9bOuKqktwhHJPbBPZJDkoTBHQv4LA9A&sda_source=notification-email> · Turn off this request's notifications<https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-5920/unsubscribe?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0Z3QiOiJhbm9ueW1vdXMtbGluayIsInFzaCI6IjA4ODE5YjNmNTY4YTYwZjRlODBmNzc5NzU2YzZlNzMxN2FiZjIzYTQ4NGZkZGE2MjI4MjUxYjUyMmJkM2JkYzciLCJpc3MiOiJzZXJ2aWNlZGVzay1qd3QtdG9rZW4taXNzdWVyIiwiY29udGV4dCI6eyJ1c2VyIjoiNzEyMDIwOjk0MjVmNTkzLWVlMTQtNDkyNC04ZjJmLTA5MmY3NWNkMjI1ZCIsImlzc3VlIjoiU0NBTi01OTIwIn0sImV4cCI6MTc4MTcyODM0MiwiaWF0IjoxNzc5MzA5MTQyfQ.kgqEDeZ1J6IT86_t7aycsXdZHnyNyG1r4FIZjKIbtuw>\nThis is shared with Edgar Dulog, Brent Pearce, and Will Harnish.\nPowered by Jira Service Management<https://www.atlassian.com/software/jira/service-desk/powered-by?utm_medium=jira-in-product&utm_source=jira_service_desk_email_footer&utm_content=multivista>\nSent on May 20, 2026 1:32:22 PM PDThttps://usw2-track.atlassian.com/CI0/0101019e47173c31-aebcd868-46c3-4f3f-a8a5-34697cec634d-000000/1WfBqGWv-TUzP6lBPEJaRxTRZecMjoJ3W171Lh9rM5U=452"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-05-20T13:31:52.344-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-05-20T13:31:45.662-0700",
-              "body": "Hi team,\nThanks for the clarification, but we need a checklist that shows the scope of this new phase. Please provide it with all the details filled.\nOnce we get it, we will be able to send it to production.\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-05-20T07:46:56.292-0700",
-              "body": ""
-            }
-          ]
-        },
-        {
           "key": "SCAN-6665",
           "summary": "Scan to Services - GA01 - 91212 - Braden Fellman Group LTD - 438 - 446 Seminole Ave Apartments",
           "status": "S2S Production",
@@ -3232,92 +3454,6 @@
           "inProgressDate": "2026-12-11",
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6468",
-          "summary": "Scan to Services - ON01 - 90096 - Siemens Canada - 3D Scanning Modelling for Digital Twin Building X",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "Agustina Bustamante",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-11T05:30:12.660-0700",
-          "dueDate": "2026-12-15",
-          "created": "2026-10-20T12:25:07.226-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "ON01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 19698.81,
-          "squareFootage": 109926,
-          "projectName": " Siemens Canada",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/90096",
-          "mapLink": "https://maps.app.goo.gl/C5gnxt4waP2EZ86b9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000swWlCYAU/view",
-          "quotedTurnaround": 60,
-          "projectId": "90096",
-          "originalDueDate": "2027-02-10",
-          "additionalInfo": "1/2 Provision November",
-          "components": [
-            "Rush Request",
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-10-21",
-          "dataValidatedDate": "2026-11-18",
-          "comments": [
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-18T05:00:35.991-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-16T05:01:13.816-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-13T05:00:46.877-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-11T05:00:38.153-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-09T05:00:43.537-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-06T05:00:32.998-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-04T05:02:27.721-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-02T05:00:59.965-0700",
-              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-10-29T05:01:29.973-0700",
-              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Mariano Emilio Franchini",
-              "created": "2026-10-21T05:23:40.780-0700",
-              "body": ""
-            }
-          ]
         },
         {
           "key": "SCAN-6584",
@@ -4644,50 +4780,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6557",
-          "summary": "Scan to Services - AL01 - 79946 - Montgomery Public Schools - MacMillan International Academy - Facility Management",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "RARISH P",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-07T09:45:51.310-0700",
-          "dueDate": "2026-12-15",
-          "created": "2026-11-10T08:57:22.178-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "AL01",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 8084.11,
-          "squareFootage": 93350,
-          "projectName": "MPS - MacMillan International Academy",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/al01/79946/3D Point Clouds MEP",
-          "mapLink": "https://maps.app.goo.gl/dLDP3freJzkR1Unz8",
-          "salesforceLink": "https://mds.lightning.force.com/lightning/r/opportunity/0064q00001%7C2cq9qaa/view",
-          "quotedTurnaround": 20,
-          "projectId": "79946",
-          "originalDueDate": "2026-12-09",
-          "additionalInfo": null,
-          "components": [
-            "Corporate Delay"
-          ],
-          "inProgressDate": "2026-11-11",
-          "dataValidatedDate": "2026-11-11",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-11T09:29:05.122-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-10T08:57:24.802-0700",
-              "body": "(715 kB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6286",
@@ -34636,39 +34728,6 @@
           "additionalInfo": null,
           "components": [
             "Checklist Missing"
-          ],
-          "inProgressDate": null,
-          "dataValidatedDate": null,
-          "comments": []
-        },
-        {
-          "key": "SCAN-5720",
-          "summary": "Scan to Services - ON03 - 87997 - Carmeuse - Macassa Mine",
-          "status": "Done",
-          "statusCategory": "Done",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-04-17T12:37:04.132-0700",
-          "dueDate": "2026-04-01",
-          "created": "2026-03-20T10:49:27.898-0700",
-          "resolutionDate": "2026-04-01T12:29:55.226-0700",
-          "deliveryStatus": "On time",
-          "territory": "ON03",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 930.36,
-          "squareFootage": 2000,
-          "projectName": "Macassa Mine",
-          "projectType": "Plant",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/on03/87997",
-          "mapLink": "https://maps.app.goo.gl/khVT1taCcnJL6NfF7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pc5nPYAQ/view",
-          "quotedTurnaround": 7,
-          "projectId": "87997",
-          "originalDueDate": "2026-04-01",
-          "additionalInfo": null,
-          "components": [
-            "Scan Data Missing"
           ],
           "inProgressDate": null,
           "dataValidatedDate": null,
