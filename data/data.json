@@ -1,17 +1,54 @@
 {
-  "generatedAt": "2026-12-16T20:59:25.402Z",
+  "generatedAt": "2026-12-17T01:44:59.453Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
       "key": "SCAN",
       "name": "SCAN",
-      "totalIssues": 3416,
+      "totalIssues": 3417,
       "statusSummary": {
-        "To Do": 18,
+        "To Do": 19,
         "In Progress": 29,
         "Done": 3369
       },
       "issues": [
+        {
+          "key": "SCAN-6692",
+          "summary": "Scan to Services - GA02 - 87716 - MB Kahn - MUSC Health - West Campus SCAN",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-16T15:50:41.946-0700",
+          "dueDate": null,
+          "created": "2026-12-16T15:50:39.708-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA02",
+          "serviceType": "Floor Flatness Report",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://mds.lightning.force.com/lightning/r/Opportunity/006JQ00000jIwBhYAK/view; https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011wcrpYAA/view",
+          "quotedTurnaround": null,
+          "projectId": "87716",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-16T15:50:41.820-0700",
+              "body": "(154 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6659",
           "summary": "Scan to Services - NE01 - 91160 - Eric Roumph Residence - Home",
