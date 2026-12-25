@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:12:26.371Z",
+  "generatedAt": "2026-12-25T18:39:48.167Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -7,11 +7,1053 @@
       "name": "SCAN",
       "totalIssues": 3434,
       "statusSummary": {
-        "To Do": 24,
-        "In Progress": 20,
+        "To Do": 21,
+        "In Progress": 23,
         "Done": 3390
       },
       "issues": [
+        {
+          "key": "SCAN-6691",
+          "summary": "Scan to Services - GA02 - 91280 - SCAD - 439 East Broad Street",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "Yasmin Soria",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:44.737-0700",
+          "dueDate": "2027-01-04",
+          "created": "2026-12-15T20:52:25.225-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 5740.37,
+          "squareFootage": 10500,
+          "projectName": "439 East Broad Street",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91280/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/NocySCN7dUpumFGR9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000135naYYAQ/view",
+          "quotedTurnaround": 13,
+          "projectId": "91280",
+          "originalDueDate": "2027-01-04",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-16",
+          "dataValidatedDate": "2026-12-16",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-16T07:45:17.025-0700",
+              "body": "Also, drone is available."
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-15T20:52:27.358-0700",
+              "body": "(199 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6644",
+          "summary": "Scan to Services - PA01 - 91154 - ASWHobart - 600 great springs",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:44.597-0700",
+          "dueDate": "2027-01-04",
+          "created": "2026-11-25T15:49:11.379-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "PA01",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 17818.9,
+          "squareFootage": 27000,
+          "projectName": "600 great springs",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/91154/91154/3D point clouds",
+          "mapLink": "https://maps.app.goo.gl/EV1JsQcasfMdm7Jy6",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011jT9dYAE/view",
+          "quotedTurnaround": 25,
+          "projectId": "91154",
+          "originalDueDate": "2027-01-01",
+          "additionalInfo": "The delivery date has been rescheduled because the original delivery date falls on a public holiday.",
+          "components": [
+            "Checklist Missing",
+            "Corporate Delay"
+          ],
+          "inProgressDate": "2026-11-26",
+          "dataValidatedDate": "2026-11-27",
+          "comments": [
+            {
+              "author": "martin.isola@multivista.com",
+              "created": "2026-12-23T13:01:47.947-0700",
+              "body": "Hi Michael,  \nThe agreed delivery date for the main house is tomorrow, December 24, and we're on track to meet it.  \nThanks! \nMartin Isola REALITY CAPTURE Hexagon Multivista T: +1 949 209-8779  M: +54 351 471-8727 Ext. 1008 E: martin.isola@multivista.com multivistaservices.hexagon.com"
+            },
+            {
+              "author": "Michael Wileczek",
+              "created": "2026-12-23T12:44:53.805-0700",
+              "body": "Hey Martin, just following up to see if we're on track for delivery of the main house today?"
+            },
+            {
+              "author": "Michael Wileczek",
+              "created": "2026-12-23T12:37:02.382-0700",
+              "body": "any update on if the main house will be uploaded by today/this week?"
+            },
+            {
+              "author": "Michael Wileczek",
+              "created": "2026-11-27T08:05:56.223-0700",
+              "body": "Multivista template. Ill also be putting a drone map on the mds to help with the exterior."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T07:59:09.410-0700",
+              "body": ""
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-27T06:57:15.998-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T06:56:57.156-0700",
+              "body": "Hi team,\nCould you please confirm this option?\nThanks,"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T06:50:03.842-0700",
+              "body": "Please disregard the previous email, the Point clouds are available now.\nThanks"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-11-27T06:48:08.852-0700",
+              "body": "Hi  I have been checking the FTP and I cannot find any point cloud, could you please check it?Thanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-25T15:49:13.517-0700",
+              "body": "(212 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6705",
+          "summary": "Scan to Services - CA07 - 91257 - O'Gara Coach Co. - Bugatti Beverly Hills",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Rocio Ferreyra",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:44.529-0700",
+          "dueDate": "2027-01-04",
+          "created": "2026-12-20T18:06:17.914-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "CA07",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 750,
+          "squareFootage": 1700,
+          "projectName": "Bugatti Beverly Hills",
+          "projectType": "Retail",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ca07/91257/3D Pointclouds",
+          "mapLink": "https://maps.app.goo.gl/UuY9Y7sfpacovkUY8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012lLQjYAM/view",
+          "quotedTurnaround": 6,
+          "projectId": "91257",
+          "originalDueDate": "2026-12-31",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing",
+            "Corporate Delay"
+          ],
+          "inProgressDate": "2026-12-22",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T06:20:08.503-0700",
+              "body": "Hi Michael,\nThank you for checklist R1. I am sending SCAN-6705 to production.\nThe data orientation was not selected, so we used Squared Up and Zero'd.\nFor future projects, please make sure this category is always indicated in the checklist, as it must be defined before scanning starts.\nThanks,"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T06:19:53.613-0700",
+              "body": ""
+            },
+            {
+              "author": "Michael Walmsley",
+              "created": "2026-12-22T14:36:23.494-0700",
+              "body": "Martin, \nHere it is revised to R1 and I added most answers to the notes. Thanks. \n<http://www.multivista.com/> \n \n \nMichael Walmsley  Senior Regional Partner  Mobile (503) 228-9338 www.multivista.com 20094 SW 56th Ave., Tualatin, OR 97062 \n <https://facebook.com/multivista> \n <https://www.linkedin.com/company/multivista/> \n <https://twitter.com/multivista> \n <https://itunes.apple.com/us/app/multivista/id763141884> \n <https://play.google.com/store/apps/details?id=com.multivista.mvphoto> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Tuesday, December 22, 2026 1:34 PM To: Michael Walmsley - Multivista <m.walmsley@multivista.com> Subject:  Scan to Services - CA07 - 91257 - O'Gara Coach Co. -   \n—-—-—-—   \nReply above this line.  \nMartin Isola commented: \nHi Michael, \nThank you for the checklist for Bugatti Beverly Hills. We have it, but some data is missing or needs confirmation before we can start, so I am moving \n  <https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-6705>Validation to Waiting Checklist. Could you please send the checklist again with the following completed? \nTotal building SQFT is empty. \n\nData orientation / coordinate system: no option is selected. \n\nExterior elevations: the checklist says 2 but the quote includes 4. Please confirm the quantity and the location of each elevation (a sketch or marked-up plan is fine). \n\nThe quote includes the MEP elements on the elevations (External MEP, visible envelope elements), but it is not ticked. Please confirm. \n\nThe ticket asks for an accurate representation of the existing signage. Please add this to the notes. \n\nProject address: please include city and zip code (8845 West Olympic Boulevard, Beverly Hills, CA 90211?). \n\n \nThanks,\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com  \nView request· Turn off this request's notifications \nThis is shared with Michael Walmsley and Louis Galvan. \nPowered by Jira Service Management  \nSent on December 22, 2026 2:34:19 PM PDT  \n (214 kB)"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-22T14:33:25.853-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T14:33:18.049-0700",
+              "body": "Hi Michael,\nThank you for the checklist for Bugatti Beverly Hills. We have it, but some data is missing or needs confirmation before we can start, so I am moving SCAN-6705 to Waiting Checklist. Could you please send the checklist again with the following completed?\nTotal building SQFT is empty.\n\nData orientation / coordinate system: no option is selected.\n\nExterior elevations: the checklist says 2 but the quote includes 4. Please confirm the quantity and the location of each elevation (a sketch or marked-up plan is fine).\n\nThe quote includes the MEP elements on the elevations (External MEP, visible envelope elements), but it is not ticked. Please confirm.\n\nThe ticket asks for an accurate representation of the existing signage. Please add this to the notes.\n\nProject address: please include city and zip code (8845 West Olympic Boulevard, Beverly Hills, CA 90211?).\n\nThanks,"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T14:31:49.290-0700",
+              "body": ""
+            },
+            {
+              "author": "Michael Walmsley",
+              "created": "2026-12-22T14:28:16.491-0700",
+              "body": "Not sure what happened. I was pretty sure I did but here it is regardless. \n<http://www.multivista.com/> \n \n \nMichael Walmsley  Senior Regional Partner  Mobile (503) 228-9338<tel:(503)%20228-9338> www.multivista.com 20094 SW 56th Ave., Tualatin, OR 97062 \n <https://facebook.com/multivista> \n <https://www.linkedin.com/company/multivista/> \n <https://twitter.com/multivista> \n <https://itunes.apple.com/us/app/multivista/id763141884> \n <https://play.google.com/store/apps/details?id=com.multivista.mvphoto> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \n (213 kB)"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-22T14:26:06.006-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T14:25:57.673-0700",
+              "body": "Hi Michael,\nI am moving SCAN-6705 (Bugatti Beverly Hills) to Waiting Checklist. Could you please send the checklist again with the following corrected?\nTotal building SQFT is empty.\n\nData orientation / coordinate system: no option is selected.\n\nExterior elevations: the checklist says 2 but the quote includes 4. Please confirm the quantity and the location of each elevation (a sketch or marked-up plan is fine).\n\nThe quote includes the MEP elements on the elevations (External MEP, visible envelope elements), but it is not ticked. Please confirm.\n\nThe ticket asks for an accurate representation of the existing signage. Please add this to the notes.\n\nProject address: please include city and zip code (8845 West Olympic Boulevard, Beverly Hills, CA 90211?).\n\nThanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-20T18:06:20.299-0700",
+              "body": "(213 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6457",
+          "summary": "Scan to Services - GBR02 - 503795 - Storey - 47 Charles Street - S2B",
+          "status": "Waiting for Info",
+          "statusCategory": "To Do",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:42.012-0700",
+          "dueDate": "2002-01-31",
+          "created": "2026-10-15T06:56:35.794-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR02",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 4175.02,
+          "squareFootage": 13000,
+          "projectName": "47 Charles Street",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503795/3D Point clouds",
+          "mapLink": "https://maps.app.goo.gl/A1tq7WWCooWzTHs49",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000ztxsMYAQ/view",
+          "quotedTurnaround": 13,
+          "projectId": "503795",
+          "originalDueDate": "2026-11-03",
+          "additionalInfo": "Project ON HOLD",
+          "components": [
+            "Franchise Delay"
+          ],
+          "inProgressDate": "2026-10-15",
+          "dataValidatedDate": "2026-10-15",
+          "comments": [
+            {
+              "author": "Rocio Ferreyra",
+              "created": "2026-11-16T05:30:59.508-0700",
+              "body": "Hi Alvin,\nThanks for the update! I’ll put the ticket on hold until we have further information regarding the Scan to BIM phase of this project.\nBest regards,"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-11-12T01:42:18.712-0700",
+              "body": "Hi Team,  \nThe scan2bim will be on hold until phase 2 capturing.  \nI believe it will be early 2027.  \nShould we put this ticket on hold for the time being?  \nAlvin"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-11T05:00:43.481-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-09T05:00:49.719-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-06T05:00:38.339-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-11-04T05:02:10.525-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Klaus Rieke",
+              "created": "2026-10-26T10:44:03.406-0700",
+              "body": "Hi Martin and Constanza,  \nThe project has two phases. Just to elaborate on Alvin's email and to add clarification:  \nPhase 1 (now): Currently undergoing for the 2d drawing package as per ticket. Please advise when Create Architecture (Dolores team) can expect the floor plans ahead of the final drawing package delivery?  \nPhase 2 (about 3-6 months): after strip out completed. We go back on-site and the phase 2 delivery will be a 3d revit model.  \nAny further questions on the scope or phases, please let us know.  \nCheers, Klaus"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-10-26T09:45:38.863-0700",
+              "body": "Hi Team, We have identified a misunderstanding regarding the project scope. The Scan-to-BIM requirement applies to Phase 2 rather than Phase 1, therefore the original ticket, , is the correct scope. And of course as mentioned in the previous ticket and communications, the Create team will need to handle the area measurement once the plans are available. Could you please place the modelling work on hold for the time being while we review and confirm the requirements internally? Apologies for any inconvenience, and thank you for your assistance. \nBest Regards,  \n \nAlvin Chan Reality Capture Operations Manager  Office +44 (0)2086 109 869Mobile +44 (0)7946 632 567\nmultivista.com \n 3 Scrutton Street, London EC2A 4HF   \n<http://www.multivista.com/> \n \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-10-15T07:07:32.792-0700",
+              "body": "Team,Once we have the plans ready, we need to send them to the Architectural team.\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-10-15T06:56:40.091-0700",
+              "body": "(216 kB)\n (225 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6661",
+          "summary": "Scan to Services - AZ02 - 84352 - HonorHealth - Shea Medical Center Virginia G Piper Cancer Center",
+          "status": "Waiting for Info",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:42.006-0700",
+          "dueDate": null,
+          "created": "2026-12-07T12:59:42.769-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "AZ02",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": "Shea Medical Center Virginia G Piper Cancer Center",
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbzSAYAY/view",
+          "quotedTurnaround": null,
+          "projectId": "84352",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-07",
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-14T05:00:17.745-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-11T11:57:10.669-0700",
+              "body": "Hi Jaden,\nAs you can see in the images above, I'm currently unable to review the quote because it hasn't been uploaded and approved in Salesforce.\nI understand that it was already approved in the previous platform. However, could you please submit it to Salesforce so we can complete the approval process and access the quote details?\nThis is a necessary step on our end before we can move forward with the project, so your help in getting this done would be greatly appreciated.\nBest regards,"
+            },
+            {
+              "author": "Jaden Gwaltney",
+              "created": "2026-12-11T11:18:34.636-0700",
+              "body": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbzSAYAY/view  \nThis project quote has been approved and closed won for a long time. There is nothing to approve. \nJaden Gwaltney  Account Executive Multivista, part of Hexagon  M: 480-489-0606  multivista.com"
+            },
+            {
+              "author": "Trevor Muhler",
+              "created": "2026-12-11T11:01:15.977-0700",
+              "body": "Hi Jaden, Did you see this quote request from the modeling team?  \ntrevor \n \n<http://www.multivista.com/> \n \n \nTrevor Muhler  Regional Director of Field Operations  Mobile (385) 602-4235 <tel:(385)%20602-4235> www.multivista.com \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-11T05:00:20.204-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-09T11:34:36.845-0700",
+              "body": "Hi Jaden, could you please submit the quote for approval? I can’t see it. Thanks."
+            },
+            {
+              "author": "Jaden Gwaltney",
+              "created": "2026-12-08T13:22:08.814-0700",
+              "body": "Linked updated on the MDS  \nAlso here https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbzSAYAY/view \nJaden Gwaltney  Account Executive Multivista, part of Hexagon  M: 480-489-0606  multivista.com"
+            },
+            {
+              "author": "Trevor Muhler",
+              "created": "2026-12-08T10:46:48.695-0700",
+              "body": "Jaden, Can you update the salesforce link in the MDS?  \nThanks, Trevor \n \n<http://www.multivista.com/> \n \n \nTrevor Muhler  Regional Director of Field Operations  Mobile (385) 602-4235 <tel:(385)%20602-4235> www.multivista.com \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-08T08:11:19.412-0700",
+              "body": "Hi Trevor, could you please share the Salesforce link updated? Thanks."
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-07T12:59:44.832-0700",
+              "body": "(219 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6282",
+          "summary": "Revisions - Scan to Services - FL03 - 89644 - Church of Scientology-Religious Trust - Clearwater, FL - Sandcastle Scan to Bim - 2026",
+          "status": "Waiting for Scan Data",
+          "statusCategory": "To Do",
+          "assignee": "sirajudheen",
+          "priority": "Critical",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:41.917-0700",
+          "dueDate": "2026-12-18",
+          "created": "2026-09-01T13:11:51.846-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "FL03",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 49768.16,
+          "squareFootage": 88000,
+          "projectName": "Sandcastle",
+          "projectType": "Recreation",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/fl03/89644",
+          "mapLink": "https://maps.app.goo.gl/MB56vdoSeye5zXWe7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000wE8igYAC/view",
+          "quotedTurnaround": 30,
+          "projectId": "89644",
+          "originalDueDate": "2026-10-14",
+          "additionalInfo": null,
+          "components": [
+            "Revisions - Free Fix",
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-09-02",
+          "dataValidatedDate": "2026-09-02",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-08T10:39:46.612-0700",
+              "body": "Hi  \nThanks for the update. I am including   to help Josh on the registrations issues. \nPlease let us know when the point cloud is ready on the FTP.\nBest Regards,"
+            },
+            {
+              "author": "rob.tanagho",
+              "created": "2026-09-08T10:12:49.632-0700",
+              "body": "Hi Martin, \nJosh did not fully understand the issue because of the very small screenshots shared so he was hoping to speak with someone there to discuss. However, he went in and made some tweaks in trying to submit the complete registered point cloud last night, but the system crashed during the transfer. He is going to try again tonight and hopefully his tweaks will show improvement in these areas. He has never had this issue previously, so we are assuming everything is correct on our end hopefully. \nI am hoping not to delay projected timelines for the levels of the hotel to the client any further as they already asked me for this update this morning. \nThanks, \nRob \nRob Tanagho \nManaging Partner - Tampa \nSales and Operations\n>Multivista, part of Hexagon \nM:310-741-7015 \nmultivista.com"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-04T09:40:00.459-0700",
+              "body": "Hi  and team,\nAs shown in the screenshots, our modeling team identified a slight inclination on the left side of the point cloud, while the areas highlighted in green appear to align correctly. Based on what we are seeing, we believe this may be related to the registration of the point cloud.\nWe understand that this is a large and complex building, and it is possible that some of the observed conditions reflect the actual building geometry. However, before proceeding further, we would like to confirm whether this deviation is expected or if it indicates an issue with the point cloud registration.\nIf you can confirm that the point cloud is correct and accurately represents the building, we can continue modeling using the current dataset. We would just like to have certainty on this point to avoid potential rework later in the project and to minimize any quality concerns that could be raised by the client during the review process.\nWe appreciate your help and look forward to your confirmation.\nThanks,\nMartin Isola"
+            },
+            {
+              "author": "mariano.franchini@hexagon.com",
+              "created": "2026-09-04T09:07:51.075-0700",
+              "body": "Including @scantoservicesfor support \n  Mariano FranchiniDIRECTOR OF REALITY CAPTURE & SCAN TO SERVICESHexagon MultivistaT: +1 949 209-8779  M: +54 351 471-8727E:  mariano.franchini@hexagon.commultivistaservices.hexagon.com"
+            },
+            {
+              "author": "Joshua Slocum",
+              "created": "2026-09-04T08:48:53.015-0700",
+              "body": "Hello Scan dept, \nCould someone please call me about this as I’m not 100% sure what/where the problem is/ what it is stemming from. I know it’s an old bldg. built on a slope and it changes angle and has weird splits on its levels and has been added to in different sections over time so I’m not sure if that’s the problem of if the data is canting vs dropping in elevation (the images sent are small so its had to tell. Or if its how the bldg. actually is. \nThanks, \nJosh Slocum VP of Operations Central FL/ FAA Cert.UAV Pilot  Mobile (386) 562-6408<tel:(386)%20562-6408> \nmultivista.com \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "rob.tanagho",
+              "created": "2026-09-04T06:43:47.367-0700",
+              "body": "Bringing Josh in to assist since Nathan only helped while Josh was out. \nRob Tanagho Multivista 310-741-7015 \nPlease excuse any typos. Sent from my iPhone  \nOn Sep 4, 2026, at 9:33 AM, Martin Isola <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-04T06:32:14.393-0700",
+              "body": "Hi   and  \nWe have been working on this project and identified some issues with the point cloud registration.\nPlease take a look at the attached screenshots. The point cloud in the red-marked areas appears to be tilted by approximately 3–4 inches, while the green-marked areas align correctly. Could you please review and confirm?\nThis is the type of issue that typically only becomes apparent once modeling begins. It is not easily noticeable during an initial visual review of the point cloud, but it has a significant impact on the modeling process and the accuracy of the resulting deliverables.\nAs this level of misalignment will significantly impact the modeling process and accuracy of the deliverables, we do not recommend proceeding with modeling until the issue is resolved.\nCould you please let us know if a corrected version can be provided and when we can expect it?\nThanks,"
+            },
+            {
+              "author": "sirajudheen",
+              "created": "2026-09-03T22:01:05.117-0700",
+              "body": "The point cloud at the red-marked locations is tilted by approximately 3–4 inches, while the green-marked locations are fine. Could you please review and confirm?"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-02T11:50:58.652-0700",
+              "body": "Hi Team,\nPlease review the point cloud and this comment“The 1st level with the hotel, restaurant, and technical areas on the same floor would be the first priority. \nThen 2nd and 3rd floor and so on.” and provide a delivery schedule for each level.\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-09-01T13:11:56.311-0700",
+              "body": "(2.82 MB)\n (1.09 MB)\n (264 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6720",
+          "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A3",
+          "status": "Waiting for Scan Data",
+          "statusCategory": "To Do",
+          "assignee": null,
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T05:00:41.910-0700",
+          "dueDate": null,
+          "created": "2026-12-23T12:27:32.131-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 9118.62,
+          "squareFootage": 319592,
+          "projectName": "Diageo Shieldhall",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr01/503968",
+          "mapLink": "https://maps.app.goo.gl/3rMwQ9jVZw4MqNU66",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QnoEYAS/view",
+          "quotedTurnaround": 19,
+          "projectId": "503968",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing",
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-12-23",
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-25T05:00:41.910-0700",
+              "body": "Follow-up email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-24T05:00:46.949-0700",
+              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T12:30:17.433-0700",
+              "body": "There are three factory buildings involved, with the following requirements:\nStructural steelwork, roof structure and columns to be modelled.\n\nPipework to be included for approximately 3m below roof level, excluding the existing sprinkler system. The amount of pipework is relatively limited\n\n\nSimple \"poly box\" representations of the bottling line machinery for spatial awareness and coordination purposes.\n\nThe client's primary objective is to use the model to support the design and installation of a new sprinkler system.\nA1 Packing Hall + Packing Hall Canopy90m x 182m (176,313 sq ft)\nA2 Dispatch110m x 70m (82,882 sq ft)\nA5 Empty Bottle Store + Canopy115m x 84m (103,979 sq ft"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6681",
+          "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - Priority 2 - Terminal 3_NT17",
+          "status": "S2S Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Rojes Malachi",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T04:30:10.560-0700",
+          "dueDate": "2027-01-11",
+          "created": "2026-12-11T11:44:11.779-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "ON01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 13044.55,
+          "squareFootage": 22033,
+          "projectName": "  Pearson Airport -  Terminal 3_NT17",
+          "projectType": "Infrastructure",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/87803/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/KFZdkgVWEJDU24a56",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000107n3WYAQ/view",
+          "quotedTurnaround": 20,
+          "projectId": "87803",
+          "originalDueDate": "2027-01-11",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-12-14",
+          "dataValidatedDate": "2026-12-14",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-14T13:40:34.829-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-14T11:59:06.889-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-14T11:54:24.815-0700",
+              "body": "Team, please make sure to always attach the checklist as part of the standard workflow. It should be included every time. Thank you!"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6708",
+          "summary": "Scan to Services - GBR04 - 502353 - Wrexham Glyndwr University - Learning Gateway Building",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T04:30:09.867-0700",
+          "dueDate": "2027-01-11",
+          "created": "2026-12-21T02:42:17.956-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR04",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 5980.35,
+          "squareFootage": 33109,
+          "projectName": "Learning Gateway Building",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/502353/3D Point Clouds/Part 2",
+          "mapLink": "https://maps.app.goo.gl/1aHr26cqp6yUMk3E8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pc6XmYAI/view",
+          "quotedTurnaround": 13,
+          "projectId": "502353",
+          "originalDueDate": "2027-01-11",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-12-22",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "sirajudheen",
+              "created": "2026-12-25T02:36:36.305-0700",
+              "body": "Could you please confirm whether the scope is limited to the Students' Union Building basement only, or if any additional areas are included? We are planning to proceed with our previous model. Kindly confirm so that we can continue accordingly."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T13:07:53.589-0700",
+              "body": ""
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-23T05:00:35.169-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-22T14:00:07.042-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T14:00:01.181-0700",
+              "body": "Hi Rich,\nI am moving SCAN-6708 (Wrexham Glyndwr - Learning Gateway, Student Union and basement) to Waiting for Info. We need the following to start:\nSalesforce link: the one on the ticket is from the old org and does not open. Could you send the link to the opportunity/quote that covers this work? Is it priced separately, or part of the Students Union line in the original quote?\n\nRevit template: neither the Multivista default nor the client provided template is selected in the checklist. Please select one (and attach the file if it is client provided).\n\nAreas: Total building and Total site SQFT show 33,109, which looks like the whole building. Please confirm the area for the Student Union and basement only. Site add-on is not ticked.\n\nScope: the Architectural add-on is ticked, but the Students Union line in the quote is Arch Base only. Please confirm what is required.\n\nData orientation is Geolocated (Survey Control). Please confirm survey control and send Base Point instructions.\n\nThe ticket says an area of the basement was missed at the first scan and should be added to the current model, but the checklist notes say this is only the Student Union building and its basement. Which is correct?\n\nThanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-21T02:42:21.097-0700",
+              "body": "(247 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6689",
+          "summary": "Scan to Services - PA01 - 91302 - Atkin Olshin Schade - Weiss house",
+          "status": "S2S QC",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T02:58:39.099-0700",
+          "dueDate": "2026-12-28",
+          "created": "2026-12-15T12:29:20.322-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "PA01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 3241.74,
+          "squareFootage": 7000,
+          "projectName": "Weiss house",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/91302/91302/3D point clouds",
+          "mapLink": "https://maps.app.goo.gl/va4VC3xuziT6oYQLA",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012oGUZYA2/view",
+          "quotedTurnaround": 11,
+          "projectId": "91302",
+          "originalDueDate": "2026-12-28",
+          "additionalInfo": null,
+          "components": [
+            "Rush Request",
+            "Salesforce/Checklist discrepancies"
+          ],
+          "inProgressDate": "2026-12-16",
+          "dataValidatedDate": "2026-12-16",
+          "comments": [
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-21T11:51:52.819-0700",
+              "body": "Template available! Thanks."
+            },
+            {
+              "author": "Justin Davis",
+              "created": "2026-12-21T10:34:00.380-0700",
+              "body": "Template is uploaded to the project.   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-21T04:32:24.020-0700",
+              "body": "Hi  and  , could you please reshare the Revit Template of the client? Thanks"
+            },
+            {
+              "author": "sirajudheen",
+              "created": "2026-12-18T02:20:42.639-0700",
+              "body": "As per the checklist, we need the actual True North and exact map location to complete the file setup, as the provided map doesn't show the right location. Also, the client requested their own template I have one, but I'm not sure if it's the currect one. It's best to reshare."
+            },
+            {
+              "author": "Justin Davis",
+              "created": "2026-12-16T06:43:54.544-0700",
+              "body": "Hi Martin,   \nSee attached updated checklist. No furniture just arch add on. Also client has their own template to model off of. We have them from past projects but let us know if we need to resent it. Thanks   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \n (218 kB)"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-16T06:40:11.175-0700",
+              "body": "Hi team,\nI just checked the point cloud, and I can´t see any furniture, I suggest removing that requirement.\nThanks"
+            },
+            {
+              "author": "Michael Wileczek",
+              "created": "2026-12-16T06:36:46.649-0700",
+              "body": "Adding Justin to this email to clarify."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-16T06:35:42.209-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-16T06:27:04.513-0700",
+              "body": "Hi team, Could you please confirm if this option is required?\nIt is not included on the original quote.\nIf you need it, please submit an upsell for it.\nIn the meantime we will proceed with the quote scope.\nThanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-15T12:29:22.457-0700",
+              "body": "(212 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6690",
+          "summary": "Scan to Services - GA01 - 91225 - Leapley Construction - 3620 Cloudland ",
+          "status": "S2S QC",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T02:58:36.376-0700",
+          "dueDate": "2026-12-28",
+          "created": "2026-12-15T20:00:17.866-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 3000,
+          "squareFootage": 7925,
+          "projectName": "3620 Cloudland",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/91225/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/9WHoUHF86DL6urk8A",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009cpnV0AQ/view",
+          "quotedTurnaround": 8,
+          "projectId": "91225",
+          "originalDueDate": "2026-12-28",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-16",
+          "dataValidatedDate": "2026-12-16",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-16T06:48:50.549-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-15T20:00:20.237-0700",
+              "body": "(198 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6707",
+          "summary": "Scan to Services - GBR04 - 502404 - Willmott Dixon Construction Limited - Bury Metrolink Station",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-25T02:43:58.581-0700",
+          "dueDate": "2027-01-06",
+          "created": "2026-12-21T02:30:40.047-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR04",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 1669.68,
+          "squareFootage": 19082,
+          "projectName": "Bury Interchange Phase 2",
+          "projectType": "Infrastructure",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/502404/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/QPkfYFFr1nXXr2MB9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009P9Cb0AK/view",
+          "quotedTurnaround": 10,
+          "projectId": "502404",
+          "originalDueDate": "2027-01-06",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-22",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "sirajudheen",
+              "created": "2026-12-25T02:43:58.506-0700",
+              "body": "As per the checklist, only one floor plan has been requested. However, the building has three levels. Could you please confirm whether we need to submit only the Ground Floor plan?"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-12-24T05:20:16.827-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T13:40:40.560-0700",
+              "body": ""
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T13:15:13.485-0700",
+              "body": ""
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-23T05:00:35.169-0700",
+              "body": "Email sent to customer asking for clarification."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T13:59:05.935-0700",
+              "body": "Hi Rich,\nI am moving SCAN-6707 (Willmott Dixon - Bury Metrolink, Interchange PH2) to Waiting for Info. We need the following to start:\nSalesforce link: the one on the ticket is from the old org and does not open. Could you send the link to the opportunity/quote for the PH2 Scan to Plan work? I only find the original project opportunity, with Scan to BIM and survey quotes in draft.\n\nMark-up: the checklist notes refer to a mark-up showing the elevations required and the floor plan area, but it is not included in the PDF. Could you send it?\n\nProject address: it reads \"Bus, Interchange, Bury BL9 0AY\". Could you confirm the correct address?\n\nAreas: Total building SQFT and Total site SQFT are both 19,000 and Site layout is not ticked. Please confirm the building area (the original project was 58,000 sqft).\n\nData orientation is Geolocated (Survey Control). Is survey control included in the PH2 quote, and are Base Point instructions available?\n\nThanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-21T02:30:42.979-0700",
+              "body": "(229 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6711",
+          "summary": "Scan to Services - PA01 - 91354 - Community Ventures - 2905 Chatham",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "Abhilasha Kumari",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-24T23:36:55.658-0700",
+          "dueDate": "2027-01-05",
+          "created": "2026-12-21T11:27:06.992-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "PA01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 752.9,
+          "squareFootage": 2920,
+          "projectName": "2905 Chatham",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/91354/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/v8fXMmz5nrUcBvjD8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012AyMEYA0/view",
+          "quotedTurnaround": 7,
+          "projectId": "91354",
+          "originalDueDate": "2027-01-05",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-22",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T06:58:45.743-0700",
+              "body": ""
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-21T11:27:09.219-0700",
+              "body": "(212 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6719",
+          "summary": "Scan to Services - GA01 - 91332 - University of Georgia -  Joe Brown Hall",
+          "status": "S2S Backlog",
+          "statusCategory": "To Do",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-24T20:39:24.129-0700",
+          "dueDate": "2027-01-25",
+          "created": "2026-12-23T12:21:36.079-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GA01",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 14530.32,
+          "squareFootage": 31765,
+          "projectName": "Joe Brown Hall",
+          "projectType": "Education",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/91332/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/1RsvowusLACvgTji9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009V3aj0AC/view",
+          "quotedTurnaround": 22,
+          "projectId": "91332",
+          "originalDueDate": "2027-01-25",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-24",
+          "dataValidatedDate": "2026-12-24",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-24T07:59:02.953-0700",
+              "body": ""
+            },
+            {
+              "author": "Amber Arnsdorff",
+              "created": "2026-12-23T13:48:01.061-0700",
+              "body": "3 please, thank you! \nAmber Arnsdorff 912-429-4843"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T13:45:45.368-0700",
+              "body": "Hi,\nWe have the checklist for SCAN-6719, but some data is missing.  Could you please confirm:\nAbove-ceiling MEP plans: the box is ticked but the quantity is empty. The quote includes 3. Could you confirm the number required?\n\nThanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-23T12:21:38.020-0700",
+              "body": "(302 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6712",
+          "summary": "Scan to Services - FL04 - 91353 - The Lane Group Inc  - 1855 Montgomery Place",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-24T20:38:10.292-0700",
+          "dueDate": "2027-01-05",
+          "created": "2026-12-22T09:54:53.412-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "FL04",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": 750,
+          "squareFootage": 3655,
+          "projectName": "1855 Montgomery Place",
+          "projectType": "Single-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/fl04/91353/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/jHsGDFtA2PZA1sDMA",
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.my.salesforce.com%2Flightning%2Fr%2FOpportunity%2F006JQ000012yiJ3YAI%2Fview&data=05%7C02%7Ca.hapner%40multivista.com%7Ce8f3bda5c82246d77f1208df5b761749%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639330234935846001%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=WLIRSyr5NmtvfFKfCHScEN6rlb3Cs4LnwJNtXPwAO3c%3D&reserved=0",
+          "quotedTurnaround": 7,
+          "projectId": "91353",
+          "originalDueDate": "2027-01-05",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing"
+          ],
+          "inProgressDate": "2026-12-22",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "Aaron Hapner",
+              "created": "2026-12-23T09:21:25.400-0700",
+              "body": "Hey Martin, \nI spoke to our client. We can go ahead and not worry about the building sections for this one. Apologies for the back and forth on this. New client for us so getting them to provide us with exactly what we need has been a challenge. Nevertheless we press on. \nAaron Hapner Regional Partner  Mobile (260) 901-9446 \nmultivista.com \n9889 Gate Parkway  Suite 303  Jacksonville FL 32246 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Wednesday, December 23, 2026 10:08 AM To: Aaron Hapner - Multivista <a.hapner@multivista.com> Subject:  Scan to Services - FL04 - 91353 - The Lane Group Inc - 1855 Montgomery Place   \n—-—-—-—  \nReply above this line.   \nMartin Isola commented: \nHi Aaron, \nFor exterior elevations, in cases like this you can simply put \"All\" in the quantity field of the checklist. \nFor the building sections, could you please indicate where they go (a marked-up plan or sketch is fine) and how many are needed? \nThanks,\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com  \nView request· Turn off this request's notifications \nThis is shared with Aaron Hapner. \nPowered by Jira Service Management  \nSent on December 23, 2026 8:07:37 AM PDT"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T08:06:32.481-0700",
+              "body": "Hi Aaron,\nFor exterior elevations, in cases like this you can simply put \"All\" in the quantity field of the checklist.\nFor the building sections, could you please indicate where they go (a marked-up plan or sketch is fine) and how many are needed?\nThanks,"
+            },
+            {
+              "author": "Aaron Hapner",
+              "created": "2026-12-23T08:00:56.172-0700",
+              "body": "Hey Martin, \nThe client is requesting all elevations for this one. Should the page number match building side numbers? \nAaron Hapner Regional Partner  Mobile (260) 901-9446 \nmultivista.com \n9889 Gate Parkway  Suite 303  Jacksonville FL 32246 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Wednesday, December 23, 2026 9:56 AM To: Aaron Hapner - Multivista <a.hapner@multivista.com> Subject:  Scan to Services - FL04 - 91353 - The Lane Group Inc - 1855 Montgomery Place   \n—-—-—-—  \nReply above this line.   \nMartin Isola commented: \nHi Aaron, \nThank you for the updated checklist and the annotated image. \nThe checklist asks for 1 exterior elevation and 1 building section. Could you please indicate where each one goes (a marked-up plan or sketch is fine)? Please let us know whether they are for the main house or the detached garage. \n \n \nThanks,\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com  \nView request· Turn off this request's notifications \nThis is shared with Aaron Hapner. \nPowered by Jira Service Management  \nSent on December 23, 2026 7:56:16 AM PDT"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T07:55:14.270-0700",
+              "body": "Hi Aaron,\nThank you for the updated checklist and the annotated image.\nThe checklist asks for 1 exterior elevation and 1 building section. Could you please indicate where each one goes (a marked-up plan or sketch is fine)? Please let us know whether they are for the main house or the detached garage.\nThanks,"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T07:49:39.163-0700",
+              "body": "Please download the drone data to complete the drawings."
+            },
+            {
+              "author": "Aaron Hapner",
+              "created": "2026-12-23T07:05:33.510-0700",
+              "body": "Hey Martin, \nPlease see the attached documents. We’ve updated the checklist to match the quote and annotated a satellite image of the property we scanned. The main house was scanned on all sides and the detached garage was scanned on the sides with the red lines. Please review and let me know if anything else is needed.\n (198 kB)"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-23T05:00:34.985-0700",
+              "body": "Follow-up email sent to customer requesting checklist."
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-22T14:07:42.444-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T14:07:32.111-0700",
+              "body": "Hi Aaron,\nI am moving SCAN-6712 (1855 Montgomery Place) to Waiting Checklist. The scanned checklist is incomplete and page 3 is hard to read. Could you please send it again as a digital PDF with the following completed?\nData orientation / coordinate system: no option is selected.\n\nExterior elevations: ticked, but the quantity is empty. The quote includes 1.\n\nBuilding sections: not ticked and no quantity, but several optional annotations under it are ticked. The quote includes 1 building section. Please confirm it is needed.\n\nLocation of the exterior elevation and the building section: please mark them on a plan or sketch so we know exactly where to draw them.\n\nTotal site SQFT is 14,019 but Site layout is not ticked and the quote has no site layout. Please confirm.\n\nThanks,"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-22T09:54:56.145-0700",
+              "body": "(4.04 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6710",
+          "summary": "Scan to Services - GBR11 - 503950 - Oliver House Cardiff - Criterion Capital",
+          "status": "S2S Production",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-24T20:37:40.174-0700",
+          "dueDate": "2027-01-08",
+          "created": "2026-12-21T06:55:40.517-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR11",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 1,
+          "squareFootage": 10189,
+          "projectName": "Oliver House Cardiff",
+          "projectType": "Multi-family",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr11/503950/3D Point clouds",
+          "mapLink": "https://maps.app.goo.gl/z95rJQaWKMMPE4Vz7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012iCrpYAE/view",
+          "quotedTurnaround": 13,
+          "projectId": "503950",
+          "originalDueDate": "2027-01-08",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-12-22",
+          "dataValidatedDate": "2026-12-22",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-22T06:31:48.330-0700",
+              "body": "Model delivery:\n8th January, Scan2 confirmed 10 working days from QC’d point cloud received.\n\n\nClarifications from Architect:\nRevit Template: Multivista\n\nRevit Version: 2026\n\nModel Orientation: True North (0°). Architect can then orientate and put their own project north if they wish.\n\nWorksets: Two separate worksets for internal and external elements. All external walls would be assigned to the external workset.\n\n\nExtract from our proposal:\nScan2Service: 3D Revit Modelling\n☒ Architectural Base ModelExternally the Ground Floor will be shown in the model, however the interior is limited to Level 01 and above.☒ Architectural PlusMinor architectural façade features, mansard roof and visible castellation beams ☒ MEP (Mechanical, Electrical & Plumbing) Add-on\n☒ External Envelope MEP (RWPs, gutters, overflows, roof-mounted plant)\n\n☒ Interior MEP C1 – Visible services only: primary risers, ductwork, pipework, cable trays, light fittings, sprinklers\n\n☒ 2D Drawing extraction from Model\n☒ 3 Nr of Floor Plans | ☐ Opt. Annotation\n\n☒ 1 Nr of Sections | ☐ Opt. Annotation\n\n☒ 2 Nr of Ext. Elev. | ☐ Opt. Annotation | ☒ Draw ext. envelope MEP elements\n\nADD/ALT ☒ Phase 2 Return visit & Model update\nAssumed return visit in January after the Level 1 and 2 have been stripped out."
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-21T06:55:44.722-0700",
+              "body": "(305 kB)\n (540 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6647",
           "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
@@ -331,293 +1373,6 @@
           ]
         },
         {
-          "key": "SCAN-6719",
-          "summary": "Scan to Services - GA01 - 91332 - University of Georgia -  Joe Brown Hall",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": null,
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T07:59:12.565-0700",
-          "dueDate": "2027-01-25",
-          "created": "2026-12-23T12:21:36.079-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA01",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 14530.32,
-          "squareFootage": 31765,
-          "projectName": "Joe Brown Hall",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/91332/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/1RsvowusLACvgTji9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009V3aj0AC/view",
-          "quotedTurnaround": 22,
-          "projectId": "91332",
-          "originalDueDate": "2027-01-25",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-24",
-          "dataValidatedDate": "2026-12-24",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-24T07:59:02.953-0700",
-              "body": ""
-            },
-            {
-              "author": "Amber Arnsdorff",
-              "created": "2026-12-23T13:48:01.061-0700",
-              "body": "3 please, thank you! \nAmber Arnsdorff 912-429-4843"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T13:45:45.368-0700",
-              "body": "Hi,\nWe have the checklist for SCAN-6719, but some data is missing.  Could you please confirm:\nAbove-ceiling MEP plans: the box is ticked but the quantity is empty. The quote includes 3. Could you confirm the number required?\n\nThanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-23T12:21:38.020-0700",
-              "body": "(302 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6689",
-          "summary": "Scan to Services - PA01 - 91302 - Atkin Olshin Schade - Weiss house",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T05:30:12.748-0700",
-          "dueDate": "2026-12-28",
-          "created": "2026-12-15T12:29:20.322-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "PA01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 3241.74,
-          "squareFootage": 7000,
-          "projectName": "Weiss house",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/91302/91302/3D point clouds",
-          "mapLink": "https://maps.app.goo.gl/va4VC3xuziT6oYQLA",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012oGUZYA2/view",
-          "quotedTurnaround": 11,
-          "projectId": "91302",
-          "originalDueDate": "2026-12-28",
-          "additionalInfo": null,
-          "components": [
-            "Rush Request",
-            "Salesforce/Checklist discrepancies"
-          ],
-          "inProgressDate": "2026-12-16",
-          "dataValidatedDate": "2026-12-16",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-21T11:51:52.819-0700",
-              "body": "Template available! Thanks."
-            },
-            {
-              "author": "Justin Davis",
-              "created": "2026-12-21T10:34:00.380-0700",
-              "body": "Template is uploaded to the project.   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-21T04:32:24.020-0700",
-              "body": "Hi  and  , could you please reshare the Revit Template of the client? Thanks"
-            },
-            {
-              "author": "sirajudheen",
-              "created": "2026-12-18T02:20:42.639-0700",
-              "body": "As per the checklist, we need the actual True North and exact map location to complete the file setup, as the provided map doesn't show the right location. Also, the client requested their own template I have one, but I'm not sure if it's the currect one. It's best to reshare."
-            },
-            {
-              "author": "Justin Davis",
-              "created": "2026-12-16T06:43:54.544-0700",
-              "body": "Hi Martin,   \nSee attached updated checklist. No furniture just arch add on. Also client has their own template to model off of. We have them from past projects but let us know if we need to resent it. Thanks   \nJustin Davis Senior Regional Partner  Office (267) 900-5513 <tel:(267)%20900-5513>  Mobile (267) 965-9783 <tel:(267)%20965-9783> \nwww.multivista.com: LinkedIn: Facebook: X: Instagram \n920 Germantown Pike Plymouth Meeting PA 19462 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \n (218 kB)"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-16T06:40:11.175-0700",
-              "body": "Hi team,\nI just checked the point cloud, and I can´t see any furniture, I suggest removing that requirement.\nThanks"
-            },
-            {
-              "author": "Michael Wileczek",
-              "created": "2026-12-16T06:36:46.649-0700",
-              "body": "Adding Justin to this email to clarify."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-16T06:35:42.209-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-16T06:27:04.513-0700",
-              "body": "Hi team, Could you please confirm if this option is required?\nIt is not included on the original quote.\nIf you need it, please submit an upsell for it.\nIn the meantime we will proceed with the quote scope.\nThanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-15T12:29:22.457-0700",
-              "body": "(212 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6690",
-          "summary": "Scan to Services - GA01 - 91225 - Leapley Construction - 3620 Cloudland ",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T05:30:12.575-0700",
-          "dueDate": "2026-12-28",
-          "created": "2026-12-15T20:00:17.866-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA01",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 3000,
-          "squareFootage": 7925,
-          "projectName": "3620 Cloudland",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga01/91225/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/9WHoUHF86DL6urk8A",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009cpnV0AQ/view",
-          "quotedTurnaround": 8,
-          "projectId": "91225",
-          "originalDueDate": "2026-12-28",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-16",
-          "dataValidatedDate": "2026-12-16",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-16T06:48:50.549-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-15T20:00:20.237-0700",
-              "body": "(198 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6720",
-          "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A3",
-          "status": "Waiting for Scan Data",
-          "statusCategory": "To Do",
-          "assignee": null,
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T05:30:12.360-0700",
-          "dueDate": null,
-          "created": "2026-12-23T12:27:32.131-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 9118.62,
-          "squareFootage": 319592,
-          "projectName": "Diageo Shieldhall",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr01/503968",
-          "mapLink": "https://maps.app.goo.gl/3rMwQ9jVZw4MqNU66",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QnoEYAS/view",
-          "quotedTurnaround": 19,
-          "projectId": "503968",
-          "originalDueDate": null,
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-12-23",
-          "dataValidatedDate": null,
-          "comments": [
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-24T05:00:46.949-0700",
-              "body": "Email sent to customer notifying that the given scan data delivery date has passed."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T12:30:17.433-0700",
-              "body": "There are three factory buildings involved, with the following requirements:\nStructural steelwork, roof structure and columns to be modelled.\n\nPipework to be included for approximately 3m below roof level, excluding the existing sprinkler system. The amount of pipework is relatively limited\n\n\nSimple \"poly box\" representations of the bottling line machinery for spatial awareness and coordination purposes.\n\nThe client's primary objective is to use the model to support the design and installation of a new sprinkler system.\nA1 Packing Hall + Packing Hall Canopy90m x 182m (176,313 sq ft)\nA2 Dispatch110m x 70m (82,882 sq ft)\nA5 Empty Bottle Store + Canopy115m x 84m (103,979 sq ft"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6707",
-          "summary": "Scan to Services - GBR04 - 502404 - Willmott Dixon Construction Limited - Bury Metrolink Station",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": null,
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T05:24:55.033-0700",
-          "dueDate": "2027-01-06",
-          "created": "2026-12-21T02:30:40.047-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR04",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 1669.68,
-          "squareFootage": 19082,
-          "projectName": "Bury Interchange Phase 2",
-          "projectType": "Infrastructure",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/502404/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/QPkfYFFr1nXXr2MB9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009P9Cb0AK/view",
-          "quotedTurnaround": 10,
-          "projectId": "502404",
-          "originalDueDate": "2027-01-06",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-22",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-24T05:20:16.827-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T13:40:40.560-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T13:15:13.485-0700",
-              "body": ""
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-23T05:00:35.169-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T13:59:05.935-0700",
-              "body": "Hi Rich,\nI am moving SCAN-6707 (Willmott Dixon - Bury Metrolink, Interchange PH2) to Waiting for Info. We need the following to start:\nSalesforce link: the one on the ticket is from the old org and does not open. Could you send the link to the opportunity/quote for the PH2 Scan to Plan work? I only find the original project opportunity, with Scan to BIM and survey quotes in draft.\n\nMark-up: the checklist notes refer to a mark-up showing the elevations required and the floor plan area, but it is not included in the PDF. Could you send it?\n\nProject address: it reads \"Bus, Interchange, Bury BL9 0AY\". Could you confirm the correct address?\n\nAreas: Total building SQFT and Total site SQFT are both 19,000 and Site layout is not ticked. Please confirm the building area (the original project was 58,000 sqft).\n\nData orientation is Geolocated (Survey Control). Is survey control included in the PH2 quote, and are Base Point instructions available?\n\nThanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-21T02:30:42.979-0700",
-              "body": "(229 kB)"
-            }
-          ]
-        },
-        {
           "key": "SCAN-6709",
           "summary": "Scan to Services - NC02 - 91344 - Court Atkins Group - Hildbold Residence",
           "status": "S2S Backlog",
@@ -673,92 +1428,6 @@
               "author": "Multivista",
               "created": "2026-12-21T06:16:14.178-0700",
               "body": "(1.43 MB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6282",
-          "summary": "Revisions - Scan to Services - FL03 - 89644 - Church of Scientology-Religious Trust - Clearwater, FL - Sandcastle Scan to Bim - 2026",
-          "status": "Waiting for Scan Data",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "Critical",
-          "type": "ScanTo",
-          "updated": "2026-12-24T05:00:47.064-0700",
-          "dueDate": "2026-12-18",
-          "created": "2026-09-01T13:11:51.846-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "FL03",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 49768.16,
-          "squareFootage": 88000,
-          "projectName": "Sandcastle",
-          "projectType": "Recreation",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/fl03/89644",
-          "mapLink": "https://maps.app.goo.gl/MB56vdoSeye5zXWe7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000wE8igYAC/view",
-          "quotedTurnaround": 30,
-          "projectId": "89644",
-          "originalDueDate": "2026-10-14",
-          "additionalInfo": null,
-          "components": [
-            "Revisions - Free Fix",
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-09-02",
-          "dataValidatedDate": "2026-09-02",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-08T10:39:46.612-0700",
-              "body": "Hi  \nThanks for the update. I am including   to help Josh on the registrations issues. \nPlease let us know when the point cloud is ready on the FTP.\nBest Regards,"
-            },
-            {
-              "author": "rob.tanagho",
-              "created": "2026-09-08T10:12:49.632-0700",
-              "body": "Hi Martin, \nJosh did not fully understand the issue because of the very small screenshots shared so he was hoping to speak with someone there to discuss. However, he went in and made some tweaks in trying to submit the complete registered point cloud last night, but the system crashed during the transfer. He is going to try again tonight and hopefully his tweaks will show improvement in these areas. He has never had this issue previously, so we are assuming everything is correct on our end hopefully. \nI am hoping not to delay projected timelines for the levels of the hotel to the client any further as they already asked me for this update this morning. \nThanks, \nRob \nRob Tanagho \nManaging Partner - Tampa \nSales and Operations\n>Multivista, part of Hexagon \nM:310-741-7015 \nmultivista.com"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-04T09:40:00.459-0700",
-              "body": "Hi  and team,\nAs shown in the screenshots, our modeling team identified a slight inclination on the left side of the point cloud, while the areas highlighted in green appear to align correctly. Based on what we are seeing, we believe this may be related to the registration of the point cloud.\nWe understand that this is a large and complex building, and it is possible that some of the observed conditions reflect the actual building geometry. However, before proceeding further, we would like to confirm whether this deviation is expected or if it indicates an issue with the point cloud registration.\nIf you can confirm that the point cloud is correct and accurately represents the building, we can continue modeling using the current dataset. We would just like to have certainty on this point to avoid potential rework later in the project and to minimize any quality concerns that could be raised by the client during the review process.\nWe appreciate your help and look forward to your confirmation.\nThanks,\nMartin Isola"
-            },
-            {
-              "author": "mariano.franchini@hexagon.com",
-              "created": "2026-09-04T09:07:51.075-0700",
-              "body": "Including @scantoservicesfor support \n  Mariano FranchiniDIRECTOR OF REALITY CAPTURE & SCAN TO SERVICESHexagon MultivistaT: +1 949 209-8779  M: +54 351 471-8727E:  mariano.franchini@hexagon.commultivistaservices.hexagon.com"
-            },
-            {
-              "author": "Joshua Slocum",
-              "created": "2026-09-04T08:48:53.015-0700",
-              "body": "Hello Scan dept, \nCould someone please call me about this as I’m not 100% sure what/where the problem is/ what it is stemming from. I know it’s an old bldg. built on a slope and it changes angle and has weird splits on its levels and has been added to in different sections over time so I’m not sure if that’s the problem of if the data is canting vs dropping in elevation (the images sent are small so its had to tell. Or if its how the bldg. actually is. \nThanks, \nJosh Slocum VP of Operations Central FL/ FAA Cert.UAV Pilot  Mobile (386) 562-6408<tel:(386)%20562-6408> \nmultivista.com \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "rob.tanagho",
-              "created": "2026-09-04T06:43:47.367-0700",
-              "body": "Bringing Josh in to assist since Nathan only helped while Josh was out. \nRob Tanagho Multivista 310-741-7015 \nPlease excuse any typos. Sent from my iPhone  \nOn Sep 4, 2026, at 9:33 AM, Martin Isola <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-04T06:32:14.393-0700",
-              "body": "Hi   and  \nWe have been working on this project and identified some issues with the point cloud registration.\nPlease take a look at the attached screenshots. The point cloud in the red-marked areas appears to be tilted by approximately 3–4 inches, while the green-marked areas align correctly. Could you please review and confirm?\nThis is the type of issue that typically only becomes apparent once modeling begins. It is not easily noticeable during an initial visual review of the point cloud, but it has a significant impact on the modeling process and the accuracy of the resulting deliverables.\nAs this level of misalignment will significantly impact the modeling process and accuracy of the deliverables, we do not recommend proceeding with modeling until the issue is resolved.\nCould you please let us know if a corrected version can be provided and when we can expect it?\nThanks,"
-            },
-            {
-              "author": "sirajudheen",
-              "created": "2026-09-03T22:01:05.117-0700",
-              "body": "The point cloud at the red-marked locations is tilted by approximately 3–4 inches, while the green-marked locations are fine. Could you please review and confirm?"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-02T11:50:58.652-0700",
-              "body": "Hi Team,\nPlease review the point cloud and this comment“The 1st level with the hotel, restaurant, and technical areas on the same floor would be the first priority. \nThen 2nd and 3rd floor and so on.” and provide a delivery schedule for each level.\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-09-01T13:11:56.311-0700",
-              "body": "(2.82 MB)\n (1.09 MB)\n (264 kB)"
             }
           ]
         },
@@ -827,91 +1496,6 @@
           ]
         },
         {
-          "key": "SCAN-6705",
-          "summary": "Scan to Services - CA07 - 91257 - O'Gara Coach Co. - Bugatti Beverly Hills",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "Rocio Ferreyra",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T04:56:31.280-0700",
-          "dueDate": "2027-01-04",
-          "created": "2026-12-20T18:06:17.914-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "CA07",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 750,
-          "squareFootage": 1700,
-          "projectName": "Bugatti Beverly Hills",
-          "projectType": "Retail",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ca07/91257/3D Pointclouds",
-          "mapLink": "https://maps.app.goo.gl/UuY9Y7sfpacovkUY8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012lLQjYAM/view",
-          "quotedTurnaround": 6,
-          "projectId": "91257",
-          "originalDueDate": "2026-12-31",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Corporate Delay"
-          ],
-          "inProgressDate": "2026-12-22",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T06:20:08.503-0700",
-              "body": "Hi Michael,\nThank you for checklist R1. I am sending SCAN-6705 to production.\nThe data orientation was not selected, so we used Squared Up and Zero'd.\nFor future projects, please make sure this category is always indicated in the checklist, as it must be defined before scanning starts.\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T06:19:53.613-0700",
-              "body": ""
-            },
-            {
-              "author": "Michael Walmsley",
-              "created": "2026-12-22T14:36:23.494-0700",
-              "body": "Martin, \nHere it is revised to R1 and I added most answers to the notes. Thanks. \n<http://www.multivista.com/> \n \n \nMichael Walmsley  Senior Regional Partner  Mobile (503) 228-9338 www.multivista.com 20094 SW 56th Ave., Tualatin, OR 97062 \n <https://facebook.com/multivista> \n <https://www.linkedin.com/company/multivista/> \n <https://twitter.com/multivista> \n <https://itunes.apple.com/us/app/multivista/id763141884> \n <https://play.google.com/store/apps/details?id=com.multivista.mvphoto> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Tuesday, December 22, 2026 1:34 PM To: Michael Walmsley - Multivista <m.walmsley@multivista.com> Subject:  Scan to Services - CA07 - 91257 - O'Gara Coach Co. -   \n—-—-—-—   \nReply above this line.  \nMartin Isola commented: \nHi Michael, \nThank you for the checklist for Bugatti Beverly Hills. We have it, but some data is missing or needs confirmation before we can start, so I am moving \n  <https://multivista.atlassian.net/servicedesk/customer/portal/5/SCAN-6705>Validation to Waiting Checklist. Could you please send the checklist again with the following completed? \nTotal building SQFT is empty. \n\nData orientation / coordinate system: no option is selected. \n\nExterior elevations: the checklist says 2 but the quote includes 4. Please confirm the quantity and the location of each elevation (a sketch or marked-up plan is fine). \n\nThe quote includes the MEP elements on the elevations (External MEP, visible envelope elements), but it is not ticked. Please confirm. \n\nThe ticket asks for an accurate representation of the existing signage. Please add this to the notes. \n\nProject address: please include city and zip code (8845 West Olympic Boulevard, Beverly Hills, CA 90211?). \n\n \nThanks,\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com  \nView request· Turn off this request's notifications \nThis is shared with Michael Walmsley and Louis Galvan. \nPowered by Jira Service Management  \nSent on December 22, 2026 2:34:19 PM PDT  \n (214 kB)"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-22T14:33:25.853-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T14:33:18.049-0700",
-              "body": "Hi Michael,\nThank you for the checklist for Bugatti Beverly Hills. We have it, but some data is missing or needs confirmation before we can start, so I am moving SCAN-6705 to Waiting Checklist. Could you please send the checklist again with the following completed?\nTotal building SQFT is empty.\n\nData orientation / coordinate system: no option is selected.\n\nExterior elevations: the checklist says 2 but the quote includes 4. Please confirm the quantity and the location of each elevation (a sketch or marked-up plan is fine).\n\nThe quote includes the MEP elements on the elevations (External MEP, visible envelope elements), but it is not ticked. Please confirm.\n\nThe ticket asks for an accurate representation of the existing signage. Please add this to the notes.\n\nProject address: please include city and zip code (8845 West Olympic Boulevard, Beverly Hills, CA 90211?).\n\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T14:31:49.290-0700",
-              "body": ""
-            },
-            {
-              "author": "Michael Walmsley",
-              "created": "2026-12-22T14:28:16.491-0700",
-              "body": "Not sure what happened. I was pretty sure I did but here it is regardless. \n<http://www.multivista.com/> \n \n \nMichael Walmsley  Senior Regional Partner  Mobile (503) 228-9338<tel:(503)%20228-9338> www.multivista.com 20094 SW 56th Ave., Tualatin, OR 97062 \n <https://facebook.com/multivista> \n <https://www.linkedin.com/company/multivista/> \n <https://twitter.com/multivista> \n <https://itunes.apple.com/us/app/multivista/id763141884> \n <https://play.google.com/store/apps/details?id=com.multivista.mvphoto> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \n (213 kB)"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-22T14:26:06.006-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T14:25:57.673-0700",
-              "body": "Hi Michael,\nI am moving SCAN-6705 (Bugatti Beverly Hills) to Waiting Checklist. Could you please send the checklist again with the following corrected?\nTotal building SQFT is empty.\n\nData orientation / coordinate system: no option is selected.\n\nExterior elevations: the checklist says 2 but the quote includes 4. Please confirm the quantity and the location of each elevation (a sketch or marked-up plan is fine).\n\nThe quote includes the MEP elements on the elevations (External MEP, visible envelope elements), but it is not ticked. Please confirm.\n\nThe ticket asks for an accurate representation of the existing signage. Please add this to the notes.\n\nProject address: please include city and zip code (8845 West Olympic Boulevard, Beverly Hills, CA 90211?).\n\nThanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-20T18:06:20.299-0700",
-              "body": "(213 kB)"
-            }
-          ]
-        },
-        {
           "key": "SCAN-6667",
           "summary": "Scan to Services - PA01 - 91154 - ASWHobart - 600 great springs_House ",
           "status": "Done",
@@ -941,259 +1525,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6644",
-          "summary": "Scan to Services - PA01 - 91154 - ASWHobart - 600 great springs",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T04:36:40.407-0700",
-          "dueDate": "2027-01-04",
-          "created": "2026-11-25T15:49:11.379-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "PA01",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 17818.9,
-          "squareFootage": 27000,
-          "projectName": "600 great springs",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/91154/91154/3D point clouds",
-          "mapLink": "https://maps.app.goo.gl/EV1JsQcasfMdm7Jy6",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000011jT9dYAE/view",
-          "quotedTurnaround": 25,
-          "projectId": "91154",
-          "originalDueDate": "2027-01-01",
-          "additionalInfo": "The delivery date has been rescheduled because the original delivery date falls on a public holiday.",
-          "components": [
-            "Checklist Missing",
-            "Corporate Delay"
-          ],
-          "inProgressDate": "2026-11-26",
-          "dataValidatedDate": "2026-11-27",
-          "comments": [
-            {
-              "author": "martin.isola@multivista.com",
-              "created": "2026-12-23T13:01:47.947-0700",
-              "body": "Hi Michael,  \nThe agreed delivery date for the main house is tomorrow, December 24, and we're on track to meet it.  \nThanks! \nMartin Isola REALITY CAPTURE Hexagon Multivista T: +1 949 209-8779  M: +54 351 471-8727 Ext. 1008 E: martin.isola@multivista.com multivistaservices.hexagon.com"
-            },
-            {
-              "author": "Michael Wileczek",
-              "created": "2026-12-23T12:44:53.805-0700",
-              "body": "Hey Martin, just following up to see if we're on track for delivery of the main house today?"
-            },
-            {
-              "author": "Michael Wileczek",
-              "created": "2026-12-23T12:37:02.382-0700",
-              "body": "any update on if the main house will be uploaded by today/this week?"
-            },
-            {
-              "author": "Michael Wileczek",
-              "created": "2026-11-27T08:05:56.223-0700",
-              "body": "Multivista template. Ill also be putting a drone map on the mds to help with the exterior."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T07:59:09.410-0700",
-              "body": ""
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-27T06:57:15.998-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T06:56:57.156-0700",
-              "body": "Hi team,\nCould you please confirm this option?\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T06:50:03.842-0700",
-              "body": "Please disregard the previous email, the Point clouds are available now.\nThanks"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-11-27T06:48:08.852-0700",
-              "body": "Hi  I have been checking the FTP and I cannot find any point cloud, could you please check it?Thanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-25T15:49:13.517-0700",
-              "body": "(212 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6710",
-          "summary": "Scan to Services - GBR11 - 503950 - Oliver House Cardiff - Criterion Capital",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-24T04:30:17.703-0700",
-          "dueDate": "2027-01-08",
-          "created": "2026-12-21T06:55:40.517-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR11",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 1,
-          "squareFootage": 10189,
-          "projectName": "Oliver House Cardiff",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr11/503950/3D Point clouds",
-          "mapLink": "https://maps.app.goo.gl/z95rJQaWKMMPE4Vz7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012iCrpYAE/view",
-          "quotedTurnaround": 13,
-          "projectId": "503950",
-          "originalDueDate": "2027-01-08",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-22",
-          "dataValidatedDate": "2026-12-22",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T06:31:48.330-0700",
-              "body": "Model delivery:\n8th January, Scan2 confirmed 10 working days from QC’d point cloud received.\n\n\nClarifications from Architect:\nRevit Template: Multivista\n\nRevit Version: 2026\n\nModel Orientation: True North (0°). Architect can then orientate and put their own project north if they wish.\n\nWorksets: Two separate worksets for internal and external elements. All external walls would be assigned to the external workset.\n\n\nExtract from our proposal:\nScan2Service: 3D Revit Modelling\n☒ Architectural Base ModelExternally the Ground Floor will be shown in the model, however the interior is limited to Level 01 and above.☒ Architectural PlusMinor architectural façade features, mansard roof and visible castellation beams ☒ MEP (Mechanical, Electrical & Plumbing) Add-on\n☒ External Envelope MEP (RWPs, gutters, overflows, roof-mounted plant)\n\n☒ Interior MEP C1 – Visible services only: primary risers, ductwork, pipework, cable trays, light fittings, sprinklers\n\n☒ 2D Drawing extraction from Model\n☒ 3 Nr of Floor Plans | ☐ Opt. Annotation\n\n☒ 1 Nr of Sections | ☐ Opt. Annotation\n\n☒ 2 Nr of Ext. Elev. | ☐ Opt. Annotation | ☒ Draw ext. envelope MEP elements\n\nADD/ALT ☒ Phase 2 Return visit & Model update\nAssumed return visit in January after the Level 1 and 2 have been stripped out."
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-21T06:55:44.722-0700",
-              "body": "(305 kB)\n (540 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6712",
-          "summary": "Scan to Services - FL04 - 91353 - The Lane Group Inc  - 1855 Montgomery Place",
-          "status": "S2S Queue",
-          "statusCategory": "In Progress",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T04:30:17.647-0700",
-          "dueDate": "2027-01-05",
-          "created": "2026-12-22T09:54:53.412-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "FL04",
-          "serviceType": "Scan to Plan (plans only)",
-          "price": 750,
-          "squareFootage": 3655,
-          "projectName": "1855 Montgomery Place",
-          "projectType": "Single-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/fl04/91353/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/jHsGDFtA2PZA1sDMA",
-          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.my.salesforce.com%2Flightning%2Fr%2FOpportunity%2F006JQ000012yiJ3YAI%2Fview&data=05%7C02%7Ca.hapner%40multivista.com%7Ce8f3bda5c82246d77f1208df5b761749%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639330234935846001%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=WLIRSyr5NmtvfFKfCHScEN6rlb3Cs4LnwJNtXPwAO3c%3D&reserved=0",
-          "quotedTurnaround": 7,
-          "projectId": "91353",
-          "originalDueDate": "2027-01-05",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-12-22",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "Aaron Hapner",
-              "created": "2026-12-23T09:21:25.400-0700",
-              "body": "Hey Martin, \nI spoke to our client. We can go ahead and not worry about the building sections for this one. Apologies for the back and forth on this. New client for us so getting them to provide us with exactly what we need has been a challenge. Nevertheless we press on. \nAaron Hapner Regional Partner  Mobile (260) 901-9446 \nmultivista.com \n9889 Gate Parkway  Suite 303  Jacksonville FL 32246 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Wednesday, December 23, 2026 10:08 AM To: Aaron Hapner - Multivista <a.hapner@multivista.com> Subject:  Scan to Services - FL04 - 91353 - The Lane Group Inc - 1855 Montgomery Place   \n—-—-—-—  \nReply above this line.   \nMartin Isola commented: \nHi Aaron, \nFor exterior elevations, in cases like this you can simply put \"All\" in the quantity field of the checklist. \nFor the building sections, could you please indicate where they go (a marked-up plan or sketch is fine) and how many are needed? \nThanks,\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com  \nView request· Turn off this request's notifications \nThis is shared with Aaron Hapner. \nPowered by Jira Service Management  \nSent on December 23, 2026 8:07:37 AM PDT"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T08:06:32.481-0700",
-              "body": "Hi Aaron,\nFor exterior elevations, in cases like this you can simply put \"All\" in the quantity field of the checklist.\nFor the building sections, could you please indicate where they go (a marked-up plan or sketch is fine) and how many are needed?\nThanks,"
-            },
-            {
-              "author": "Aaron Hapner",
-              "created": "2026-12-23T08:00:56.172-0700",
-              "body": "Hey Martin, \nThe client is requesting all elevations for this one. Should the page number match building side numbers? \nAaron Hapner Regional Partner  Mobile (260) 901-9446 \nmultivista.com \n9889 Gate Parkway  Suite 303  Jacksonville FL 32246 \n<http://www.multivista.com/> \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors -- \nFrom: Martin Isola <jira@multivista.atlassian.net> Sent: Wednesday, December 23, 2026 9:56 AM To: Aaron Hapner - Multivista <a.hapner@multivista.com> Subject:  Scan to Services - FL04 - 91353 - The Lane Group Inc - 1855 Montgomery Place   \n—-—-—-—  \nReply above this line.   \nMartin Isola commented: \nHi Aaron, \nThank you for the updated checklist and the annotated image. \nThe checklist asks for 1 exterior elevation and 1 building section. Could you please indicate where each one goes (a marked-up plan or sketch is fine)? Please let us know whether they are for the main house or the detached garage. \n \n \nThanks,\n>Respectfully yours, \nHexagon Scan to Services scantoservices@multivista.com  \nView request· Turn off this request's notifications \nThis is shared with Aaron Hapner. \nPowered by Jira Service Management  \nSent on December 23, 2026 7:56:16 AM PDT"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T07:55:14.270-0700",
-              "body": "Hi Aaron,\nThank you for the updated checklist and the annotated image.\nThe checklist asks for 1 exterior elevation and 1 building section. Could you please indicate where each one goes (a marked-up plan or sketch is fine)? Please let us know whether they are for the main house or the detached garage.\nThanks,"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T07:49:39.163-0700",
-              "body": "Please download the drone data to complete the drawings."
-            },
-            {
-              "author": "Aaron Hapner",
-              "created": "2026-12-23T07:05:33.510-0700",
-              "body": "Hey Martin, \nPlease see the attached documents. We’ve updated the checklist to match the quote and annotated a satellite image of the property we scanned. The main house was scanned on all sides and the detached garage was scanned on the sides with the red lines. Please review and let me know if anything else is needed.\n (198 kB)"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-23T05:00:34.985-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-22T14:07:42.444-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T14:07:32.111-0700",
-              "body": "Hi Aaron,\nI am moving SCAN-6712 (1855 Montgomery Place) to Waiting Checklist. The scanned checklist is incomplete and page 3 is hard to read. Could you please send it again as a digital PDF with the following completed?\nData orientation / coordinate system: no option is selected.\n\nExterior elevations: ticked, but the quantity is empty. The quote includes 1.\n\nBuilding sections: not ticked and no quantity, but several optional annotations under it are ticked. The quote includes 1 building section. Please confirm it is needed.\n\nLocation of the exterior elevation and the building section: please mark them on a plan or sketch so we know exactly where to draw them.\n\nTotal site SQFT is 14,019 but Site layout is not ticked and the quote has no site layout. Please confirm.\n\nThanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-22T09:54:56.145-0700",
-              "body": "(4.04 MB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6711",
-          "summary": "Scan to Services - PA01 - 91354 - Community Ventures - 2905 Chatham",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "Abhilasha Kumari",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-24T04:30:17.615-0700",
-          "dueDate": "2027-01-05",
-          "created": "2026-12-21T11:27:06.992-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "PA01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 752.9,
-          "squareFootage": 2920,
-          "projectName": "2905 Chatham",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/pa01/91354/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/v8fXMmz5nrUcBvjD8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012AyMEYA0/view",
-          "quotedTurnaround": 7,
-          "projectId": "91354",
-          "originalDueDate": "2027-01-05",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-22",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T06:58:45.743-0700",
-              "body": ""
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-21T11:27:09.219-0700",
-              "body": "(212 kB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6697",
@@ -1277,65 +1608,6 @@
               "author": "Multivista",
               "created": "2026-12-18T01:41:44.496-0700",
               "body": "(213 kB)\n (225 kB)\n (213 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6708",
-          "summary": "Scan to Services - GBR04 - 502353 - Wrexham Glyndwr University - Learning Gateway Building",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-23T20:07:45.189-0700",
-          "dueDate": "2027-01-11",
-          "created": "2026-12-21T02:42:17.956-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR04",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 5980.35,
-          "squareFootage": 33109,
-          "projectName": "Learning Gateway Building",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr04/502353/3D Point Clouds/Part 2",
-          "mapLink": "https://maps.app.goo.gl/1aHr26cqp6yUMk3E8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pc6XmYAI/view",
-          "quotedTurnaround": 13,
-          "projectId": "502353",
-          "originalDueDate": "2027-01-11",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-12-22",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T13:07:53.589-0700",
-              "body": ""
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-23T05:00:35.169-0700",
-              "body": "Follow-up email sent to customer requesting checklist."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-22T14:00:07.042-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-22T14:00:01.181-0700",
-              "body": "Hi Rich,\nI am moving SCAN-6708 (Wrexham Glyndwr - Learning Gateway, Student Union and basement) to Waiting for Info. We need the following to start:\nSalesforce link: the one on the ticket is from the old org and does not open. Could you send the link to the opportunity/quote that covers this work? Is it priced separately, or part of the Students Union line in the original quote?\n\nRevit template: neither the Multivista default nor the client provided template is selected in the checklist. Please select one (and attach the file if it is client provided).\n\nAreas: Total building and Total site SQFT show 33,109, which looks like the whole building. Please confirm the area for the Student Union and basement only. Site add-on is not ticked.\n\nScope: the Architectural add-on is ticked, but the Students Union line in the quote is Arch Base only. Please confirm what is required.\n\nData orientation is Geolocated (Survey Control). Please confirm survey control and send Base Point instructions.\n\nThe ticket says an area of the basement was missed at the first scan and should be added to the current model, but the checklist notes say this is only the Student Union building and its basement. Which is correct?\n\nThanks,"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-21T02:42:21.097-0700",
-              "body": "(247 kB)"
             }
           ]
         },
@@ -3165,172 +3437,6 @@
           ]
         },
         {
-          "key": "SCAN-6661",
-          "summary": "Scan to Services - AZ02 - 84352 - HonorHealth - Shea Medical Center Virginia G Piper Cancer Center",
-          "status": "Waiting for Info",
-          "statusCategory": "To Do",
-          "assignee": "Scan to Services",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-23T05:00:35.297-0700",
-          "dueDate": null,
-          "created": "2026-12-07T12:59:42.769-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "AZ02",
-          "serviceType": "Scan to BIM (model only)",
-          "price": null,
-          "squareFootage": null,
-          "projectName": "Shea Medical Center Virginia G Piper Cancer Center",
-          "projectType": null,
-          "ftpFolderPath": null,
-          "mapLink": null,
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbzSAYAY/view",
-          "quotedTurnaround": null,
-          "projectId": "84352",
-          "originalDueDate": null,
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-07",
-          "dataValidatedDate": null,
-          "comments": [
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-14T05:00:17.745-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-11T11:57:10.669-0700",
-              "body": "Hi Jaden,\nAs you can see in the images above, I'm currently unable to review the quote because it hasn't been uploaded and approved in Salesforce.\nI understand that it was already approved in the previous platform. However, could you please submit it to Salesforce so we can complete the approval process and access the quote details?\nThis is a necessary step on our end before we can move forward with the project, so your help in getting this done would be greatly appreciated.\nBest regards,"
-            },
-            {
-              "author": "Jaden Gwaltney",
-              "created": "2026-12-11T11:18:34.636-0700",
-              "body": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbzSAYAY/view  \nThis project quote has been approved and closed won for a long time. There is nothing to approve. \nJaden Gwaltney  Account Executive Multivista, part of Hexagon  M: 480-489-0606  multivista.com"
-            },
-            {
-              "author": "Trevor Muhler",
-              "created": "2026-12-11T11:01:15.977-0700",
-              "body": "Hi Jaden, Did you see this quote request from the modeling team?  \ntrevor \n \n<http://www.multivista.com/> \n \n \nTrevor Muhler  Regional Director of Field Operations  Mobile (385) 602-4235 <tel:(385)%20602-4235> www.multivista.com \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-11T05:00:20.204-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-09T11:34:36.845-0700",
-              "body": "Hi Jaden, could you please submit the quote for approval? I can’t see it. Thanks."
-            },
-            {
-              "author": "Jaden Gwaltney",
-              "created": "2026-12-08T13:22:08.814-0700",
-              "body": "Linked updated on the MDS  \nAlso here https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pbzSAYAY/view \nJaden Gwaltney  Account Executive Multivista, part of Hexagon  M: 480-489-0606  multivista.com"
-            },
-            {
-              "author": "Trevor Muhler",
-              "created": "2026-12-08T10:46:48.695-0700",
-              "body": "Jaden, Can you update the salesforce link in the MDS?  \nThanks, Trevor \n \n<http://www.multivista.com/> \n \n \nTrevor Muhler  Regional Director of Field Operations  Mobile (385) 602-4235 <tel:(385)%20602-4235> www.multivista.com \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-12-08T08:11:19.412-0700",
-              "body": "Hi Trevor, could you please share the Salesforce link updated? Thanks."
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-07T12:59:44.832-0700",
-              "body": "(219 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6457",
-          "summary": "Scan to Services - GBR02 - 503795 - Storey - 47 Charles Street - S2B",
-          "status": "Waiting for Info",
-          "statusCategory": "To Do",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-23T05:00:35.203-0700",
-          "dueDate": "2002-01-31",
-          "created": "2026-10-15T06:56:35.794-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR02",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 4175.02,
-          "squareFootage": 13000,
-          "projectName": "47 Charles Street",
-          "projectType": "Multi-family",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503795/3D Point clouds",
-          "mapLink": "https://maps.app.goo.gl/A1tq7WWCooWzTHs49",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000ztxsMYAQ/view",
-          "quotedTurnaround": 13,
-          "projectId": "503795",
-          "originalDueDate": "2026-11-03",
-          "additionalInfo": "Project ON HOLD",
-          "components": [
-            "Franchise Delay"
-          ],
-          "inProgressDate": "2026-10-15",
-          "dataValidatedDate": "2026-10-15",
-          "comments": [
-            {
-              "author": "Rocio Ferreyra",
-              "created": "2026-11-16T05:30:59.508-0700",
-              "body": "Hi Alvin,\nThanks for the update! I’ll put the ticket on hold until we have further information regarding the Scan to BIM phase of this project.\nBest regards,"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-11-12T01:42:18.712-0700",
-              "body": "Hi Team,  \nThe scan2bim will be on hold until phase 2 capturing.  \nI believe it will be early 2027.  \nShould we put this ticket on hold for the time being?  \nAlvin"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-11T05:00:43.481-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-09T05:00:49.719-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-06T05:00:38.339-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-11-04T05:02:10.525-0700",
-              "body": "Email sent to customer asking for clarification."
-            },
-            {
-              "author": "Klaus Rieke",
-              "created": "2026-10-26T10:44:03.406-0700",
-              "body": "Hi Martin and Constanza,  \nThe project has two phases. Just to elaborate on Alvin's email and to add clarification:  \nPhase 1 (now): Currently undergoing for the 2d drawing package as per ticket. Please advise when Create Architecture (Dolores team) can expect the floor plans ahead of the final drawing package delivery?  \nPhase 2 (about 3-6 months): after strip out completed. We go back on-site and the phase 2 delivery will be a 3d revit model.  \nAny further questions on the scope or phases, please let us know.  \nCheers, Klaus"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-10-26T09:45:38.863-0700",
-              "body": "Hi Team, We have identified a misunderstanding regarding the project scope. The Scan-to-BIM requirement applies to Phase 2 rather than Phase 1, therefore the original ticket, , is the correct scope. And of course as mentioned in the previous ticket and communications, the Create team will need to handle the area measurement once the plans are available. Could you please place the modelling work on hold for the time being while we review and confirm the requirements internally? Apologies for any inconvenience, and thank you for your assistance. \nBest Regards,  \n \nAlvin Chan Reality Capture Operations Manager  Office +44 (0)2086 109 869Mobile +44 (0)7946 632 567\nmultivista.com \n 3 Scrutton Street, London EC2A 4HF   \n<http://www.multivista.com/> \n \n \n--   The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-10-15T07:07:32.792-0700",
-              "body": "Team,Once we have the plans ready, we need to send them to the Architectural team.\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-10-15T06:56:40.091-0700",
-              "body": "(216 kB)\n (225 kB)"
-            }
-          ]
-        },
-        {
           "key": "SCAN-5916",
           "summary": "Revisions - Scan to Services - AZ02 - 88253 - Arizona State University - Desert Financial Arena Renovations",
           "status": "Done",
@@ -3408,55 +3514,6 @@
             {
               "author": "Martin Isola",
               "created": "2026-12-14T11:54:41.828-0700",
-              "body": "Team, please make sure to always attach the checklist as part of the standard workflow. It should be included every time. Thank you!"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6681",
-          "summary": "Scan to Services - ON01 - 87803 - Matheson Constructors - Baggage Handling Upgrades - Priority 2 - Terminal 3_NT17",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "Rojes Malachi",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-22T11:24:21.146-0700",
-          "dueDate": "2027-01-11",
-          "created": "2026-12-11T11:44:11.779-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "ON01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 13044.55,
-          "squareFootage": 22033,
-          "projectName": "  Pearson Airport -  Terminal 3_NT17",
-          "projectType": "Infrastructure",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/on01/87803/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/KFZdkgVWEJDU24a56",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000107n3WYAQ/view",
-          "quotedTurnaround": 20,
-          "projectId": "87803",
-          "originalDueDate": "2027-01-11",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing"
-          ],
-          "inProgressDate": "2026-12-14",
-          "dataValidatedDate": "2026-12-14",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-14T13:40:34.829-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-14T11:59:06.889-0700",
-              "body": ""
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-14T11:54:24.815-0700",
               "body": "Team, please make sure to always attach the checklist as part of the standard workflow. It should be included every time. Thank you!"
             }
           ]
@@ -4116,48 +4173,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6691",
-          "summary": "Scan to Services - GA02 - 91280 - SCAD - 439 East Broad Street",
-          "status": "S2S Production",
-          "statusCategory": "In Progress",
-          "assignee": "Yasmin Soria",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-18T04:30:11.672-0700",
-          "dueDate": "2027-01-04",
-          "created": "2026-12-15T20:52:25.225-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GA02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 5740.37,
-          "squareFootage": 10500,
-          "projectName": "439 East Broad Street",
-          "projectType": "Education",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/ga02/91280/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/NocySCN7dUpumFGR9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ0000135naYYAQ/view",
-          "quotedTurnaround": 13,
-          "projectId": "91280",
-          "originalDueDate": "2027-01-04",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-16",
-          "dataValidatedDate": "2026-12-16",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-16T07:45:17.025-0700",
-              "body": "Also, drone is available."
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-15T20:52:27.358-0700",
-              "body": "(199 kB)"
-            }
-          ]
         },
         {
           "key": "SCAN-6340",
