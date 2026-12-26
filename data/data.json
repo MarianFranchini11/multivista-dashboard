@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:01:43.236Z",
+  "generatedAt": "2026-12-26T17:37:48.151Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -7,11 +7,141 @@
       "name": "SCAN",
       "totalIssues": 3434,
       "statusSummary": {
-        "To Do": 21,
-        "In Progress": 23,
+        "To Do": 19,
+        "In Progress": 25,
         "Done": 3390
       },
       "issues": [
+        {
+          "key": "SCAN-6697",
+          "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A1",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-26T00:00:33.295-0700",
+          "dueDate": "2027-01-22",
+          "created": "2026-12-18T01:41:39.366-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 15462.14,
+          "squareFootage": 319592,
+          "projectName": "Diageo Shieldhall",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr01/503968",
+          "mapLink": "https://maps.app.goo.gl/3rMwQ9jVZw4MqNU66",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pboIWYAY/view",
+          "quotedTurnaround": 19,
+          "projectId": "503968",
+          "originalDueDate": "2027-01-22",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-12-18",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "James Kelly",
+              "created": "2026-12-21T23:27:38.342-0700",
+              "body": "Martin, \nI have just realised I have put this under the wrong ID number. \nOn the FTP its under 503969 but it should be 503968. \nAll the data is there. \nJames. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
+            },
+            {
+              "author": "James Kelly",
+              "created": "2026-12-21T23:20:25.022-0700",
+              "body": "Morning Scan 2 / Martin, \nI have uploaded the data for A1 & A2. \nftp://gbr01transfer@ftps.uk.multivista.com/gbr01/503969/raw%20data \nMultivista did not scan these buildings or register the data. I have only uploaded what the client has provided for us so it might be worth checking this. \nThe files are big. \nIn a zipped format: \nA1 Packing Hall = 167GB \nA2 Dispatch = 62.8GB. \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
+            },
+            {
+              "author": "Paul McLaughlin",
+              "created": "2026-12-21T07:08:15.594-0700",
+              "body": "Hi All,  \nPlease see answers in red below.  Modelling methodology: not selected in any of the three. True as-built or as-design? - As-built new scan to checklists attached  Template: the checklists show the Multivista Revit template, but the scope says to use the client's template. Which one applies? If it's the client's, please attach the file. - I'm unsure where you have read or seen client template? Can you advise please. I have reached out to the client and I'm awaiting confirmation.   Revit version: 2025 is selected, but the scope says the client still needs to confirm. Has it been confirmed? Awaiting confirmation.   Coordinate system: the checklists show \"Rotated to North and Zero'd\", while the scope mentions Local Grid & Datum. Is that correct, or should it be Geolocated (Survey Control)? - There is no survey control with the point clouds  A3 quote: it includes an Arch Plus add-on, but the checklist and scope ask for the plumbing add-on. Could you check which one is right? - should be plumbing Add-on \nAlso, when will the point clouds be delivered on FTP for A1, A2 and A3? The estimate in the ticket is 21 Dec, and with the office closure from 23 Dec to 4 Jan we'd like to plan the work ahead. \nKind regards,  \n \nPaul McLaughlin Regional Director Scotland : North England : Ireland Multivista, part of Hexagon multivista.com: LinkedIn 07856 998 151 CHRISTMAS HOLIDAYS: OUR OFFICES WILL BE CLOSED FROM 21ST DEC - 5TH JAN \n      \n \n (213 kB)\n (213 kB)\n (213 kB)"
+            },
+            {
+              "author": "Automation for Jira",
+              "created": "2026-12-21T05:07:50.437-0700",
+              "body": "Email sent to customer requesting checklist."
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-21T05:07:19.669-0700",
+              "body": "Hi Markk,\nI was referring to your office. Thanks\nBest Regards"
+            },
+            {
+              "author": "Markk Donnelly",
+              "created": "2026-12-19T04:25:00.834-0700",
+              "body": "Apologies Martin - a lot on conflicting information - let us sort that out on our end.  \nYou mention office closure Wed 23rd to Jan 5th - are you referring to us or are Scan-to closing for that time? NB I will be picking up all urgent items in the downtime so all emails will be monitored across that time period.  \nAppreciate you trying to solve everything in time! \n-- *Festive Period Office Closure: Tuesday 22nd Dec - Tuesday 5th Jan*  --  Markk Donnelly  Regional Director UK North  \nMultivista, part of Hexagon  T: 01355 575580  M: 07711994345  E: m.donnelly@multivista.com  multivista.com| LinkedIn"
+            },
+            {
+              "author": "James Kelly",
+              "created": "2026-12-19T03:02:25.794-0700",
+              "body": "Morning Paul, \nCan you help with these questions please? \nMartin,  \nThe client has scanned these buildings and registered the data themselves. I will collect the first building (A1) on Monday afternoon and upload straight to the FTP. \nYou will have the data for A1 only by 8pm Monday (BST). \nClient is dropping a USB off at our office. I need to zip and upload. \nThey have scanned in high-res full colour so the files will be chunky. \nThe other two buildings will be in the new year. \nJames. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-18T14:33:46.151-0700",
+              "body": "Hi James,\nThanks for the Shieldhall checklists. Before we start planning, could you please confirm a few points for A1, A2 and A3?\nModelling methodology: not selected in any of the three. True as-built or as-design?\n\nTemplate: the checklists show the Multivista Revit template, but the scope says to use the client's template. Which one applies? If it's the client's, please attach the file.\n\nRevit version: 2025 is selected, but the scope says the client still needs to confirm. Has it been confirmed?\n\nCoordinate system: the checklists show \"Rotated to North and Zero'd\", while the scope mentions Local Grid & Datum. Is that correct, or should it be Geolocated (Survey Control)?\n\nA3 quote: it includes an Arch Plus add-on, but the checklist and scope ask for the plumbing add-on. Could you check which one is right?\n\nAlso, when will the point clouds be delivered on FTP for A1, A2 and A3? The estimate in the ticket is 21 Dec, and with the office closure from 23 Dec to 4 Jan we'd like to plan the work ahead.\nThanks,"
+            },
+            {
+              "author": "James Kelly",
+              "created": "2026-12-18T01:43:18.720-0700",
+              "body": "Morning, \nThree separate salesforce links. \nA1 -https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pboIWYAY/view \nA2 - https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QnoEYAS/view \nA3 - https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QpObYAK/view \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-18T01:41:44.496-0700",
+              "body": "(213 kB)\n (225 kB)\n (213 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6718",
+          "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A2",
+          "status": "S2S Queue",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-26T00:00:30.445-0700",
+          "dueDate": "2027-01-22",
+          "created": "2026-12-23T12:19:56.028-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": 7268.52,
+          "squareFootage": 319592,
+          "projectName": "Diageo Shieldhall",
+          "projectType": "Manufacturing & Warehouse",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr01/503968",
+          "mapLink": "https://maps.app.goo.gl/3rMwQ9jVZw4MqNU66",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QnoEYAS/view",
+          "quotedTurnaround": 19,
+          "projectId": "503968",
+          "originalDueDate": "2027-01-22",
+          "additionalInfo": null,
+          "components": [
+            "Checklist Missing",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-12-23",
+          "dataValidatedDate": "2026-12-23",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T12:26:38.470-0700",
+              "body": "A2 Dispatch PC"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-23T12:25:39.314-0700",
+              "body": "There are three factory buildings involved, with the following requirements:\nStructural steelwork, roof structure and columns to be modelled.\n\nPipework to be included for approximately 3m below roof level, excluding the existing sprinkler system. The amount of pipework is relatively limited\n\n\nSimple \"poly box\" representations of the bottling line machinery for spatial awareness and coordination purposes.\n\nThe client's primary objective is to use the model to support the design and installation of a new sprinkler system.\nA1 Packing Hall + Packing Hall Canopy90m x 182m (176,313 sq ft)\nA2 Dispatch110m x 70m (82,882 sq ft)\nA5 Empty Bottle Store + Canopy115m x 84m (103,979 sq ft)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6691",
           "summary": "Scan to Services - GA02 - 91280 - SCAD - 439 East Broad Street",
@@ -1525,136 +1655,6 @@
           "inProgressDate": null,
           "dataValidatedDate": null,
           "comments": []
-        },
-        {
-          "key": "SCAN-6697",
-          "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A1",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-23T20:07:57.740-0700",
-          "dueDate": "2027-01-22",
-          "created": "2026-12-18T01:41:39.366-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 15462.14,
-          "squareFootage": 319592,
-          "projectName": "Diageo Shieldhall",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr01/503968",
-          "mapLink": "https://maps.app.goo.gl/3rMwQ9jVZw4MqNU66",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pboIWYAY/view",
-          "quotedTurnaround": 19,
-          "projectId": "503968",
-          "originalDueDate": "2027-01-22",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-12-18",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "James Kelly",
-              "created": "2026-12-21T23:27:38.342-0700",
-              "body": "Martin, \nI have just realised I have put this under the wrong ID number. \nOn the FTP its under 503969 but it should be 503968. \nAll the data is there. \nJames. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
-            },
-            {
-              "author": "James Kelly",
-              "created": "2026-12-21T23:20:25.022-0700",
-              "body": "Morning Scan 2 / Martin, \nI have uploaded the data for A1 & A2. \nftp://gbr01transfer@ftps.uk.multivista.com/gbr01/503969/raw%20data \nMultivista did not scan these buildings or register the data. I have only uploaded what the client has provided for us so it might be worth checking this. \nThe files are big. \nIn a zipped format: \nA1 Packing Hall = 167GB \nA2 Dispatch = 62.8GB. \nRegards, \nJames Kelly. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
-            },
-            {
-              "author": "Paul McLaughlin",
-              "created": "2026-12-21T07:08:15.594-0700",
-              "body": "Hi All,  \nPlease see answers in red below.  Modelling methodology: not selected in any of the three. True as-built or as-design? - As-built new scan to checklists attached  Template: the checklists show the Multivista Revit template, but the scope says to use the client's template. Which one applies? If it's the client's, please attach the file. - I'm unsure where you have read or seen client template? Can you advise please. I have reached out to the client and I'm awaiting confirmation.   Revit version: 2025 is selected, but the scope says the client still needs to confirm. Has it been confirmed? Awaiting confirmation.   Coordinate system: the checklists show \"Rotated to North and Zero'd\", while the scope mentions Local Grid & Datum. Is that correct, or should it be Geolocated (Survey Control)? - There is no survey control with the point clouds  A3 quote: it includes an Arch Plus add-on, but the checklist and scope ask for the plumbing add-on. Could you check which one is right? - should be plumbing Add-on \nAlso, when will the point clouds be delivered on FTP for A1, A2 and A3? The estimate in the ticket is 21 Dec, and with the office closure from 23 Dec to 4 Jan we'd like to plan the work ahead. \nKind regards,  \n \nPaul McLaughlin Regional Director Scotland : North England : Ireland Multivista, part of Hexagon multivista.com: LinkedIn 07856 998 151 CHRISTMAS HOLIDAYS: OUR OFFICES WILL BE CLOSED FROM 21ST DEC - 5TH JAN \n      \n \n (213 kB)\n (213 kB)\n (213 kB)"
-            },
-            {
-              "author": "Automation for Jira",
-              "created": "2026-12-21T05:07:50.437-0700",
-              "body": "Email sent to customer requesting checklist."
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-21T05:07:19.669-0700",
-              "body": "Hi Markk,\nI was referring to your office. Thanks\nBest Regards"
-            },
-            {
-              "author": "Markk Donnelly",
-              "created": "2026-12-19T04:25:00.834-0700",
-              "body": "Apologies Martin - a lot on conflicting information - let us sort that out on our end.  \nYou mention office closure Wed 23rd to Jan 5th - are you referring to us or are Scan-to closing for that time? NB I will be picking up all urgent items in the downtime so all emails will be monitored across that time period.  \nAppreciate you trying to solve everything in time! \n-- *Festive Period Office Closure: Tuesday 22nd Dec - Tuesday 5th Jan*  --  Markk Donnelly  Regional Director UK North  \nMultivista, part of Hexagon  T: 01355 575580  M: 07711994345  E: m.donnelly@multivista.com  multivista.com| LinkedIn"
-            },
-            {
-              "author": "James Kelly",
-              "created": "2026-12-19T03:02:25.794-0700",
-              "body": "Morning Paul, \nCan you help with these questions please? \nMartin,  \nThe client has scanned these buildings and registered the data themselves. I will collect the first building (A1) on Monday afternoon and upload straight to the FTP. \nYou will have the data for A1 only by 8pm Monday (BST). \nClient is dropping a USB off at our office. I need to zip and upload. \nThey have scanned in high-res full colour so the files will be chunky. \nThe other two buildings will be in the new year. \nJames. \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-18T14:33:46.151-0700",
-              "body": "Hi James,\nThanks for the Shieldhall checklists. Before we start planning, could you please confirm a few points for A1, A2 and A3?\nModelling methodology: not selected in any of the three. True as-built or as-design?\n\nTemplate: the checklists show the Multivista Revit template, but the scope says to use the client's template. Which one applies? If it's the client's, please attach the file.\n\nRevit version: 2025 is selected, but the scope says the client still needs to confirm. Has it been confirmed?\n\nCoordinate system: the checklists show \"Rotated to North and Zero'd\", while the scope mentions Local Grid & Datum. Is that correct, or should it be Geolocated (Survey Control)?\n\nA3 quote: it includes an Arch Plus add-on, but the checklist and scope ask for the plumbing add-on. Could you check which one is right?\n\nAlso, when will the point clouds be delivered on FTP for A1, A2 and A3? The estimate in the ticket is 21 Dec, and with the office closure from 23 Dec to 4 Jan we'd like to plan the work ahead.\nThanks,"
-            },
-            {
-              "author": "James Kelly",
-              "created": "2026-12-18T01:43:18.720-0700",
-              "body": "Morning, \nThree separate salesforce links. \nA1 -https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000pboIWYAY/view \nA2 - https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QnoEYAS/view \nA3 - https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QpObYAK/view \nJames Kelly \nOperations Manager \n>Multivista, part of Hexagon \nT:0161 826 9133  M: 07531543160  \nE: j.kelly@multivista.com \nmultivista.com| LinkedIn \n*Festive Period Office Closure: Wed 23rd Dec – Monday 4th Jan 2027*"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-12-18T01:41:44.496-0700",
-              "body": "(213 kB)\n (225 kB)\n (213 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6718",
-          "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A2",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-23T20:06:12.557-0700",
-          "dueDate": "2027-01-22",
-          "created": "2026-12-23T12:19:56.028-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR01",
-          "serviceType": "Scan to BIM (model only)",
-          "price": 7268.52,
-          "squareFootage": 319592,
-          "projectName": "Diageo Shieldhall",
-          "projectType": "Manufacturing & Warehouse",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr01/503968",
-          "mapLink": "https://maps.app.goo.gl/3rMwQ9jVZw4MqNU66",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ000012QnoEYAS/view",
-          "quotedTurnaround": 19,
-          "projectId": "503968",
-          "originalDueDate": "2027-01-22",
-          "additionalInfo": null,
-          "components": [
-            "Checklist Missing",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-12-23",
-          "dataValidatedDate": "2026-12-23",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T12:26:38.470-0700",
-              "body": "A2 Dispatch PC"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-12-23T12:25:39.314-0700",
-              "body": "There are three factory buildings involved, with the following requirements:\nStructural steelwork, roof structure and columns to be modelled.\n\nPipework to be included for approximately 3m below roof level, excluding the existing sprinkler system. The amount of pipework is relatively limited\n\n\nSimple \"poly box\" representations of the bottling line machinery for spatial awareness and coordination purposes.\n\nThe client's primary objective is to use the model to support the design and installation of a new sprinkler system.\nA1 Packing Hall + Packing Hall Canopy90m x 182m (176,313 sq ft)\nA2 Dispatch110m x 70m (82,882 sq ft)\nA5 Empty Bottle Store + Canopy115m x 84m (103,979 sq ft)"
-            }
-          ]
         },
         {
           "key": "SCAN-6672",
