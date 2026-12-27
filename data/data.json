@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:31:49.341Z",
+  "generatedAt": "2026-12-27T17:59:34.015Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -7,11 +7,97 @@
       "name": "SCAN",
       "totalIssues": 3434,
       "statusSummary": {
-        "To Do": 19,
-        "In Progress": 25,
+        "To Do": 18,
+        "In Progress": 26,
         "Done": 3390
       },
       "issues": [
+        {
+          "key": "SCAN-6282",
+          "summary": "Revisions - Scan to Services - FL03 - 89644 - Church of Scientology-Religious Trust - Clearwater, FL - Sandcastle Scan to Bim - 2026",
+          "status": "Validation",
+          "statusCategory": "In Progress",
+          "assignee": "sirajudheen",
+          "priority": "Critical",
+          "type": "ScanTo",
+          "updated": "2026-12-27T06:54:56.516-0700",
+          "dueDate": "2026-12-18",
+          "created": "2026-09-01T13:11:51.846-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "FL03",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 49768.16,
+          "squareFootage": 88000,
+          "projectName": "Sandcastle",
+          "projectType": "Recreation",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/fl03/89644",
+          "mapLink": "https://maps.app.goo.gl/MB56vdoSeye5zXWe7",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000wE8igYAC/view",
+          "quotedTurnaround": 30,
+          "projectId": "89644",
+          "originalDueDate": "2026-10-14",
+          "additionalInfo": null,
+          "components": [
+            "Revisions - Free Fix",
+            "Scan Data Delivery Prompt",
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-09-02",
+          "dataValidatedDate": "2026-09-02",
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-08T10:39:46.612-0700",
+              "body": "Hi  \nThanks for the update. I am including   to help Josh on the registrations issues. \nPlease let us know when the point cloud is ready on the FTP.\nBest Regards,"
+            },
+            {
+              "author": "rob.tanagho",
+              "created": "2026-09-08T10:12:49.632-0700",
+              "body": "Hi Martin, \nJosh did not fully understand the issue because of the very small screenshots shared so he was hoping to speak with someone there to discuss. However, he went in and made some tweaks in trying to submit the complete registered point cloud last night, but the system crashed during the transfer. He is going to try again tonight and hopefully his tweaks will show improvement in these areas. He has never had this issue previously, so we are assuming everything is correct on our end hopefully. \nI am hoping not to delay projected timelines for the levels of the hotel to the client any further as they already asked me for this update this morning. \nThanks, \nRob \nRob Tanagho \nManaging Partner - Tampa \nSales and Operations\n>Multivista, part of Hexagon \nM:310-741-7015 \nmultivista.com"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-04T09:40:00.459-0700",
+              "body": "Hi  and team,\nAs shown in the screenshots, our modeling team identified a slight inclination on the left side of the point cloud, while the areas highlighted in green appear to align correctly. Based on what we are seeing, we believe this may be related to the registration of the point cloud.\nWe understand that this is a large and complex building, and it is possible that some of the observed conditions reflect the actual building geometry. However, before proceeding further, we would like to confirm whether this deviation is expected or if it indicates an issue with the point cloud registration.\nIf you can confirm that the point cloud is correct and accurately represents the building, we can continue modeling using the current dataset. We would just like to have certainty on this point to avoid potential rework later in the project and to minimize any quality concerns that could be raised by the client during the review process.\nWe appreciate your help and look forward to your confirmation.\nThanks,\nMartin Isola"
+            },
+            {
+              "author": "mariano.franchini@hexagon.com",
+              "created": "2026-09-04T09:07:51.075-0700",
+              "body": "Including @scantoservicesfor support \n  Mariano FranchiniDIRECTOR OF REALITY CAPTURE & SCAN TO SERVICESHexagon MultivistaT: +1 949 209-8779  M: +54 351 471-8727E:  mariano.franchini@hexagon.commultivistaservices.hexagon.com"
+            },
+            {
+              "author": "Joshua Slocum",
+              "created": "2026-09-04T08:48:53.015-0700",
+              "body": "Hello Scan dept, \nCould someone please call me about this as I’m not 100% sure what/where the problem is/ what it is stemming from. I know it’s an old bldg. built on a slope and it changes angle and has weird splits on its levels and has been added to in different sections over time so I’m not sure if that’s the problem of if the data is canting vs dropping in elevation (the images sent are small so its had to tell. Or if its how the bldg. actually is. \nThanks, \nJosh Slocum VP of Operations Central FL/ FAA Cert.UAV Pilot  Mobile (386) 562-6408<tel:(386)%20562-6408> \nmultivista.com \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
+            },
+            {
+              "author": "rob.tanagho",
+              "created": "2026-09-04T06:43:47.367-0700",
+              "body": "Bringing Josh in to assist since Nathan only helped while Josh was out. \nRob Tanagho Multivista 310-741-7015 \nPlease excuse any typos. Sent from my iPhone  \nOn Sep 4, 2026, at 9:33 AM, Martin Isola <jira@multivista.atlassian.net> wrote:"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-04T06:32:14.393-0700",
+              "body": "Hi   and  \nWe have been working on this project and identified some issues with the point cloud registration.\nPlease take a look at the attached screenshots. The point cloud in the red-marked areas appears to be tilted by approximately 3–4 inches, while the green-marked areas align correctly. Could you please review and confirm?\nThis is the type of issue that typically only becomes apparent once modeling begins. It is not easily noticeable during an initial visual review of the point cloud, but it has a significant impact on the modeling process and the accuracy of the resulting deliverables.\nAs this level of misalignment will significantly impact the modeling process and accuracy of the deliverables, we do not recommend proceeding with modeling until the issue is resolved.\nCould you please let us know if a corrected version can be provided and when we can expect it?\nThanks,"
+            },
+            {
+              "author": "sirajudheen",
+              "created": "2026-09-03T22:01:05.117-0700",
+              "body": "The point cloud at the red-marked locations is tilted by approximately 3–4 inches, while the green-marked locations are fine. Could you please review and confirm?"
+            },
+            {
+              "author": "Martin Isola",
+              "created": "2026-09-02T11:50:58.652-0700",
+              "body": "Hi Team,\nPlease review the point cloud and this comment“The 1st level with the hotel, restaurant, and technical areas on the same floor would be the first priority. \nThen 2nd and 3rd floor and so on.” and provide a delivery schedule for each level.\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-09-01T13:11:56.311-0700",
+              "body": "(2.82 MB)\n (1.09 MB)\n (264 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6697",
           "summary": "Scan to Services - GBR01 - 503968 - Alpine Fire Group - Diageo Shieldhall - A1",
@@ -517,92 +603,6 @@
               "author": "Multivista",
               "created": "2026-12-07T12:59:44.832-0700",
               "body": "(219 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6282",
-          "summary": "Revisions - Scan to Services - FL03 - 89644 - Church of Scientology-Religious Trust - Clearwater, FL - Sandcastle Scan to Bim - 2026",
-          "status": "Waiting for Scan Data",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "Critical",
-          "type": "ScanTo",
-          "updated": "2026-12-25T05:00:41.917-0700",
-          "dueDate": "2026-12-18",
-          "created": "2026-09-01T13:11:51.846-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "FL03",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 49768.16,
-          "squareFootage": 88000,
-          "projectName": "Sandcastle",
-          "projectType": "Recreation",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/fl03/89644",
-          "mapLink": "https://maps.app.goo.gl/MB56vdoSeye5zXWe7",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000wE8igYAC/view",
-          "quotedTurnaround": 30,
-          "projectId": "89644",
-          "originalDueDate": "2026-10-14",
-          "additionalInfo": null,
-          "components": [
-            "Revisions - Free Fix",
-            "Scan Data Delivery Prompt",
-            "Scan Data Missing"
-          ],
-          "inProgressDate": "2026-09-02",
-          "dataValidatedDate": "2026-09-02",
-          "comments": [
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-08T10:39:46.612-0700",
-              "body": "Hi  \nThanks for the update. I am including   to help Josh on the registrations issues. \nPlease let us know when the point cloud is ready on the FTP.\nBest Regards,"
-            },
-            {
-              "author": "rob.tanagho",
-              "created": "2026-09-08T10:12:49.632-0700",
-              "body": "Hi Martin, \nJosh did not fully understand the issue because of the very small screenshots shared so he was hoping to speak with someone there to discuss. However, he went in and made some tweaks in trying to submit the complete registered point cloud last night, but the system crashed during the transfer. He is going to try again tonight and hopefully his tweaks will show improvement in these areas. He has never had this issue previously, so we are assuming everything is correct on our end hopefully. \nI am hoping not to delay projected timelines for the levels of the hotel to the client any further as they already asked me for this update this morning. \nThanks, \nRob \nRob Tanagho \nManaging Partner - Tampa \nSales and Operations\n>Multivista, part of Hexagon \nM:310-741-7015 \nmultivista.com"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-04T09:40:00.459-0700",
-              "body": "Hi  and team,\nAs shown in the screenshots, our modeling team identified a slight inclination on the left side of the point cloud, while the areas highlighted in green appear to align correctly. Based on what we are seeing, we believe this may be related to the registration of the point cloud.\nWe understand that this is a large and complex building, and it is possible that some of the observed conditions reflect the actual building geometry. However, before proceeding further, we would like to confirm whether this deviation is expected or if it indicates an issue with the point cloud registration.\nIf you can confirm that the point cloud is correct and accurately represents the building, we can continue modeling using the current dataset. We would just like to have certainty on this point to avoid potential rework later in the project and to minimize any quality concerns that could be raised by the client during the review process.\nWe appreciate your help and look forward to your confirmation.\nThanks,\nMartin Isola"
-            },
-            {
-              "author": "mariano.franchini@hexagon.com",
-              "created": "2026-09-04T09:07:51.075-0700",
-              "body": "Including @scantoservicesfor support \n  Mariano FranchiniDIRECTOR OF REALITY CAPTURE & SCAN TO SERVICESHexagon MultivistaT: +1 949 209-8779  M: +54 351 471-8727E:  mariano.franchini@hexagon.commultivistaservices.hexagon.com"
-            },
-            {
-              "author": "Joshua Slocum",
-              "created": "2026-09-04T08:48:53.015-0700",
-              "body": "Hello Scan dept, \nCould someone please call me about this as I’m not 100% sure what/where the problem is/ what it is stemming from. I know it’s an old bldg. built on a slope and it changes angle and has weird splits on its levels and has been added to in different sections over time so I’m not sure if that’s the problem of if the data is canting vs dropping in elevation (the images sent are small so its had to tell. Or if its how the bldg. actually is. \nThanks, \nJosh Slocum VP of Operations Central FL/ FAA Cert.UAV Pilot  Mobile (386) 562-6408<tel:(386)%20562-6408> \nmultivista.com \n<http://www.multivista.com/> \n--  The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors --"
-            },
-            {
-              "author": "rob.tanagho",
-              "created": "2026-09-04T06:43:47.367-0700",
-              "body": "Bringing Josh in to assist since Nathan only helped while Josh was out. \nRob Tanagho Multivista 310-741-7015 \nPlease excuse any typos. Sent from my iPhone  \nOn Sep 4, 2026, at 9:33 AM, Martin Isola <jira@multivista.atlassian.net> wrote:"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-04T06:32:14.393-0700",
-              "body": "Hi   and  \nWe have been working on this project and identified some issues with the point cloud registration.\nPlease take a look at the attached screenshots. The point cloud in the red-marked areas appears to be tilted by approximately 3–4 inches, while the green-marked areas align correctly. Could you please review and confirm?\nThis is the type of issue that typically only becomes apparent once modeling begins. It is not easily noticeable during an initial visual review of the point cloud, but it has a significant impact on the modeling process and the accuracy of the resulting deliverables.\nAs this level of misalignment will significantly impact the modeling process and accuracy of the deliverables, we do not recommend proceeding with modeling until the issue is resolved.\nCould you please let us know if a corrected version can be provided and when we can expect it?\nThanks,"
-            },
-            {
-              "author": "sirajudheen",
-              "created": "2026-09-03T22:01:05.117-0700",
-              "body": "The point cloud at the red-marked locations is tilted by approximately 3–4 inches, while the green-marked locations are fine. Could you please review and confirm?"
-            },
-            {
-              "author": "Martin Isola",
-              "created": "2026-09-02T11:50:58.652-0700",
-              "body": "Hi Team,\nPlease review the point cloud and this comment“The 1st level with the hotel, restaurant, and technical areas on the same floor would be the first priority. \nThen 2nd and 3rd floor and so on.” and provide a delivery schedule for each level.\nThanks"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-09-01T13:11:56.311-0700",
-              "body": "(2.82 MB)\n (1.09 MB)\n (264 kB)"
             }
           ]
         },
