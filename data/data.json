@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:53:15.764Z",
+  "generatedAt": "2026-12-30T01:49:42.962Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
@@ -7,11 +7,55 @@
       "name": "SCAN",
       "totalIssues": 3439,
       "statusSummary": {
-        "To Do": 16,
-        "In Progress": 29,
+        "To Do": 17,
+        "In Progress": 28,
         "Done": 3394
       },
       "issues": [
+        {
+          "key": "SCAN-6725",
+          "summary": "Scan to Services - TN01 - 90603 - WeGo Public Transit - 430 Myatt Dr",
+          "status": "Waiting for Scan Data",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-29T14:21:00.890-0700",
+          "dueDate": null,
+          "created": "2026-12-28T14:04:51.220-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "TN01",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 91975.97,
+          "squareFootage": 230000,
+          "projectName": "430 Myatt Dr",
+          "projectType": "Infrastructure",
+          "ftpFolderPath": "/mv-s3-ftps-transfer/tn01/90603/3D Point Cloud",
+          "mapLink": "https://maps.app.goo.gl/261H8uTjEbhAgXXm8",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009pfrx0AA/view",
+          "quotedTurnaround": 25,
+          "projectId": "90603",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [
+            "Scan Data Missing"
+          ],
+          "inProgressDate": "2026-12-29",
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Martin Isola",
+              "created": "2026-12-29T14:20:54.763-0700",
+              "body": "Hi Team,Could you please review the point cloud on the FTP? I am getting this error with the LGSX\nThanks"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-12-28T14:04:54.758-0700",
+              "body": "(235 kB)\n (0.7 kB)\n (264 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6647",
           "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
@@ -91,43 +135,6 @@
               "author": "Multivista",
               "created": "2026-11-30T04:03:41.572-0700",
               "body": "(587 kB)\n (597 kB)"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6725",
-          "summary": "Scan to Services - TN01 - 90603 - WeGo Public Transit - 430 Myatt Dr",
-          "status": "Validation",
-          "statusCategory": "In Progress",
-          "assignee": "Scan to Services",
-          "priority": "Unprioritized",
-          "type": "ScanTo",
-          "updated": "2026-12-29T08:57:57.410-0700",
-          "dueDate": null,
-          "created": "2026-12-28T14:04:51.220-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "TN01",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 91975.97,
-          "squareFootage": 230000,
-          "projectName": "430 Myatt Dr",
-          "projectType": "Infrastructure",
-          "ftpFolderPath": "/mv-s3-ftps-transfer/tn01/90603/3D Point Cloud",
-          "mapLink": "https://maps.app.goo.gl/261H8uTjEbhAgXXm8",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Quote/0Q0JQ000009pfrx0AA/view",
-          "quotedTurnaround": 25,
-          "projectId": "90603",
-          "originalDueDate": null,
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-12-29",
-          "dataValidatedDate": null,
-          "comments": [
-            {
-              "author": "Multivista",
-              "created": "2026-12-28T14:04:54.758-0700",
-              "body": "(235 kB)\n (0.7 kB)\n (264 kB)"
             }
           ]
         },
