@@ -1,17 +1,321 @@
 {
-  "generatedAt": "2026-12-30T19:26:00.800Z",
+  "generatedAt": "2026-12-31T01:36:16.935Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
       "key": "SCAN",
       "name": "SCAN",
-      "totalIssues": 3439,
+      "totalIssues": 3445,
       "statusSummary": {
-        "To Do": 15,
+        "To Do": 21,
         "In Progress": 30,
         "Done": 3394
       },
       "issues": [
+        {
+          "key": "SCAN-6732",
+          "summary": "Scan to Services - IL01 - 88472 - KOO Architecture - 1301-11 W 13th St",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-30T14:00:06.399-0700",
+          "dueDate": null,
+          "created": "2026-12-30T14:00:02.103-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmds.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000jCjfNYAS%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7C870adbd262d249eaffe508de59dfbe95%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639047014819384508%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pWDAZrfv1dEE9JLyIYlfXFQIFZ69p%2Bj6i1KW82i%2BtkE%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "88472",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-30T14:00:06.269-0700",
+              "body": "(259 kB)\n (1.09 MB)\n (3.19 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6731",
+          "summary": "Scan to Services - IL01 - 88486 - KOO Architecture - 1334-52 W 14th St",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-30T13:54:30.664-0700",
+          "dueDate": null,
+          "created": "2026-12-30T13:54:26.758-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmds.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000jCjfNYAS%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7C870adbd262d249eaffe508de59dfbe95%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639047014819384508%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pWDAZrfv1dEE9JLyIYlfXFQIFZ69p%2Bj6i1KW82i%2BtkE%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "88486",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-30T13:54:30.566-0700",
+              "body": "(3.19 MB)\n (1.09 MB)\n (259 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6730",
+          "summary": "Scan to Services - IL01 - 88464 - KOO Architecture - 1310-24 W 13th St",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-30T13:50:35.207-0700",
+          "dueDate": null,
+          "created": "2026-12-30T13:50:31.714-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmds.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000jCjfNYAS%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7C870adbd262d249eaffe508de59dfbe95%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639047014819384508%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pWDAZrfv1dEE9JLyIYlfXFQIFZ69p%2Bj6i1KW82i%2BtkE%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "88464",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-30T13:50:35.122-0700",
+              "body": "(3.19 MB)\n (1.09 MB)\n (259 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6729",
+          "summary": "Scan to Services - IL01 - 88464 - KOO Architecture - 1310-24 W 13th St",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-30T13:48:58.511-0700",
+          "dueDate": null,
+          "created": "2026-12-30T13:48:54.392-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmds.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000jCjfNYAS%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7C870adbd262d249eaffe508de59dfbe95%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639047014819384508%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pWDAZrfv1dEE9JLyIYlfXFQIFZ69p%2Bj6i1KW82i%2BtkE%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "88464",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-30T13:48:58.401-0700",
+              "body": "(259 kB)\n (1.09 MB)\n (3.19 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6728",
+          "summary": "Scan to Services - IL01 - 88462 - KOO Architecture - 1232-44 S Racine Ave",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-30T13:43:51.363-0700",
+          "dueDate": null,
+          "created": "2026-12-30T13:43:47.759-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmds.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000jCjfNYAS%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7C870adbd262d249eaffe508de59dfbe95%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639047014819384508%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pWDAZrfv1dEE9JLyIYlfXFQIFZ69p%2Bj6i1KW82i%2BtkE%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "88462",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-30T13:43:51.271-0700",
+              "body": "(3.19 MB)\n (1.09 MB)\n (259 kB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6727",
+          "summary": "Scan to Services - IL01 - 88489 - KOO Architecture - 1344-58 S Throop St",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-30T13:41:55.557-0700",
+          "dueDate": null,
+          "created": "2026-12-30T13:41:51.549-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "IL01",
+          "serviceType": "Scan to BIM (model only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmds.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ00000jCjfNYAS%2Fview&data=05%7C02%7Cd.tufano%40multivista.com%7C870adbd262d249eaffe508de59dfbe95%7C9c275058e9254de6be6d5b14bb704683%7C0%7C0%7C639047014819384508%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pWDAZrfv1dEE9JLyIYlfXFQIFZ69p%2Bj6i1KW82i%2BtkE%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "88489",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": [
+            {
+              "author": "Multivista",
+              "created": "2026-12-30T13:41:55.463-0700",
+              "body": "(259 kB)\n (1.09 MB)\n (3.19 MB)"
+            }
+          ]
+        },
+        {
+          "key": "SCAN-6647",
+          "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
+          "status": "S2S Backlog",
+          "statusCategory": "To Do",
+          "assignee": "sirajudheen",
+          "priority": "High",
+          "type": "ScanTo",
+          "updated": "2026-12-30T13:18:38.477-0700",
+          "dueDate": "2027-01-15",
+          "created": "2026-11-30T04:03:37.351-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "GBR02",
+          "serviceType": "Scan to BIM (model and extracted plans)",
+          "price": 24057.3,
+          "squareFootage": 120455,
+          "projectName": "Zedwell City",
+          "projectType": "Office",
+          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503865/3D Point Clouds",
+          "mapLink": "https://maps.app.goo.gl/8QExJyUr9W9GUevG9",
+          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000xeAbQYAU/view",
+          "quotedTurnaround": 34,
+          "projectId": "503865",
+          "originalDueDate": "2027-01-15",
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": "2026-11-30",
+          "dataValidatedDate": "2026-11-30",
+          "comments": [
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-02T04:03:07.111-0700",
+              "body": "Hi Constanza, Hope you are doing well. I wanted to follow up and check whether there have been any updates on this project since our last correspondence. We are currently under huge pressure from the client regarding the delivery programme, so any update you can provide would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T07:17:30.840-0700",
+              "body": "Hi Constanza, To add to my previous email, Phase 1 should include the exterior areas together with the internal areas from Level 1 to Roof level. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T07:16:10.792-0700",
+              "body": "Hi Constanza,  \nMany thanks for your update. If at all possible, we would be very grateful if you could provide the revised delivery date as early as possible. We are currently under significant pressure from the client and would like to provide them with an update as soon as possible. Any information you can share ahead of Friday would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Scan to Services",
+              "created": "2026-12-01T07:11:17.332-0700",
+              "body": "Hi Alvin,  \nPerfect, thank you very much for the additional comments and clarification.  \nWe will review everything and confirm the delivery date by Thursday or Friday this week, so you can share the update with the client accordingly.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T04:28:29.888-0700",
+              "body": "Hi Constanza,  \nMany thanks for the reply.  \nTo add more context, some of the floor originally in phase 1 was moved to phase 2 due to site condition. Some in theory, the phase 1 work should be less than the one quoted in spreadsheet.   \nIt will be much appreciated if you can reply to us as the client is pushing us for the delivery date.  \nAny questions or clarifications needed, please do not hesitate to let us know. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Scan to Services",
+              "created": "2026-12-01T04:22:02.492-0700",
+              "body": "Hi Alvin,  \nThank you for your email.  \nThe project is currently in the setup stage. Once we have a clearer view of the proposed timelines for each phase, we will share the corresponding dates with you.  \nAt this point, the estimated final delivery date of January 15 reflects the combined turnaround times of both phases.  \nWe will keep you informed as soon as we have further details and a more accurate timeline to share.   \nThank you for your understanding.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
+            },
+            {
+              "author": "Alvin Chan",
+              "created": "2026-12-01T03:19:02.470-0700",
+              "body": "Hi Team, Hope you are doing well, and thank you for validating the project data. Could you please review the estimated delivery date for this project? According to the spreadsheet, the current Phase 1 scope is expected to take approximately 18-20 working days through the Scan to Services process. Based on this, the estimated delivery date of 15 January appears to be a lot later than we anticipated. We would appreciate it if you could review the timeline and confirm the expected delivery date. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-30T13:48:04.796-0700",
+              "body": "please take a look at this project. Thanks"
+            },
+            {
+              "author": "Maria Constanza Aguero Gomez",
+              "created": "2026-11-30T12:00:17.445-0700",
+              "body": "Please find the attached Scope for details2-phased project\nRevit Version: Revit 2024Revit Template: Template from Ryder /gbr02/503865/Project Information/Project TemplatesProject Base Point and True North:Easting: 532650.0Northing:181120.0Elevation: 0.0Angle to True North: 0.00Model Coordination: Due to the above, we cannot guarantee alignment between those files and the survey model we will produce. Multivista will not align the existing models to the new produced model.Originator code: We suggest to use MVS as the originator code if no objection.Modelling methodology:Naming of levels: Multivista will follow the naming convention from the BEP section 3.3.Object naming: Multivista will lean onto the object naming from BEP section 3.4.Workset: Please review if there are any requirements regarding to workset in BEP\nBEP and existing model: /gbr02/503865/Project Information/Other Project Information"
+            },
+            {
+              "author": "Multivista",
+              "created": "2026-11-30T04:03:41.572-0700",
+              "body": "(587 kB)\n (597 kB)"
+            }
+          ]
+        },
         {
           "key": "SCAN-6725",
           "summary": "Scan to Services - TN01 - 90603 - WeGo Public Transit - 430 Myatt Dr",
@@ -151,88 +455,6 @@
               "author": "Maria Constanza Aguero Gomez",
               "created": "2026-12-03T08:36:31.699-0700",
               "body": "Team, please make sure to always attach the checklist as part of the standard workflow. It should be included every time. Thank you!"
-            }
-          ]
-        },
-        {
-          "key": "SCAN-6647",
-          "summary": "Scan to Services - GBR02 - 503865 - Criterion Capital Ltd - Zedwell City",
-          "status": "S2S Backlog",
-          "statusCategory": "To Do",
-          "assignee": "sirajudheen",
-          "priority": "High",
-          "type": "ScanTo",
-          "updated": "2026-12-30T07:27:20.652-0700",
-          "dueDate": "2027-01-15",
-          "created": "2026-11-30T04:03:37.351-0700",
-          "resolutionDate": null,
-          "deliveryStatus": null,
-          "territory": "GBR02",
-          "serviceType": "Scan to BIM (model and extracted plans)",
-          "price": 24057.3,
-          "squareFootage": 120455,
-          "projectName": "Zedwell City",
-          "projectType": "Office",
-          "ftpFolderPath": "/mv-s3-ftps-transfer-london/gbr02/503865/3D Point Clouds",
-          "mapLink": "https://maps.app.goo.gl/8QExJyUr9W9GUevG9",
-          "salesforceLink": "https://hmv.lightning.force.com/lightning/r/Opportunity/006JQ00000xeAbQYAU/view",
-          "quotedTurnaround": 34,
-          "projectId": "503865",
-          "originalDueDate": "2027-01-15",
-          "additionalInfo": null,
-          "components": [],
-          "inProgressDate": "2026-11-30",
-          "dataValidatedDate": "2026-11-30",
-          "comments": [
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-02T04:03:07.111-0700",
-              "body": "Hi Constanza, Hope you are doing well. I wanted to follow up and check whether there have been any updates on this project since our last correspondence. We are currently under huge pressure from the client regarding the delivery programme, so any update you can provide would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T07:17:30.840-0700",
-              "body": "Hi Constanza, To add to my previous email, Phase 1 should include the exterior areas together with the internal areas from Level 1 to Roof level. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T07:16:10.792-0700",
-              "body": "Hi Constanza,  \nMany thanks for your update. If at all possible, we would be very grateful if you could provide the revised delivery date as early as possible. We are currently under significant pressure from the client and would like to provide them with an update as soon as possible. Any information you can share ahead of Friday would be greatly appreciated. Many thanks for your help. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Scan to Services",
-              "created": "2026-12-01T07:11:17.332-0700",
-              "body": "Hi Alvin,  \nPerfect, thank you very much for the additional comments and clarification.  \nWe will review everything and confirm the delivery date by Thursday or Friday this week, so you can share the update with the client accordingly.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T04:28:29.888-0700",
-              "body": "Hi Constanza,  \nMany thanks for the reply.  \nTo add more context, some of the floor originally in phase 1 was moved to phase 2 due to site condition. Some in theory, the phase 1 work should be less than the one quoted in spreadsheet.   \nIt will be much appreciated if you can reply to us as the client is pushing us for the delivery date.  \nAny questions or clarifications needed, please do not hesitate to let us know. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Scan to Services",
-              "created": "2026-12-01T04:22:02.492-0700",
-              "body": "Hi Alvin,  \nThank you for your email.  \nThe project is currently in the setup stage. Once we have a clearer view of the proposed timelines for each phase, we will share the corresponding dates with you.  \nAt this point, the estimated final delivery date of January 15 reflects the combined turnaround times of both phases.  \nWe will keep you informed as soon as we have further details and a more accurate timeline to share.   \nThank you for your understanding.  \nBest regards, \nConstanza Agüero   Reality Capture Project Manager  Multivista, part of Hexagon  T: +1 949 209-8779 Ext. 1008 M: +54 351 471-8727  E: scantoservices@multivista.com  multivista.com"
-            },
-            {
-              "author": "Alvin Chan",
-              "created": "2026-12-01T03:19:02.470-0700",
-              "body": "Hi Team, Hope you are doing well, and thank you for validating the project data. Could you please review the estimated delivery date for this project? According to the spreadsheet, the current Phase 1 scope is expected to take approximately 18-20 working days through the Scan to Services process. Based on this, the estimated delivery date of 15 January appears to be a lot later than we anticipated. We would appreciate it if you could review the timeline and confirm the expected delivery date. \nBest Regards,  \nAlvin Chan  Reality Capture Operations Manager Multivista, part of Hexagon  T: +44 (0) 2086 109 869  M: +44 (0) 7946 632 567  E: a.chan@multivista.com  \n3 Scrutton Street, London EC2A 4HF United Kingdom  multivista.com| LinkedIn  -- The contents of this communication, including any attachment(s), are confidential and may be privileged. If you are not the intended recipient (or are not receiving this communication on behalf of the intended recipient), please notify the sender immediately and delete or destroy this communication without reading it, and without making, forwarding or retaining any copy or record of it or its contents. Thank you. Note: We have taken precautions against viruses, but take no responsibility for loss or damage caused by any virus present. The above-named person proudly represents an independent contractor and licensed vendor of the MULTIVISTA® brand services and products in the location or region indicated. Titles such as principal, managing principal, regional partner or senior regional partner do not indicate affiliation with Multivista Systems, LLC, but rather the licensees status as a licensed vendor. For more information on the licensee structure, visit www.multivista.com/licensedvendors--"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-30T13:48:04.796-0700",
-              "body": "please take a look at this project. Thanks"
-            },
-            {
-              "author": "Maria Constanza Aguero Gomez",
-              "created": "2026-11-30T12:00:17.445-0700",
-              "body": "Please find the attached Scope for details2-phased project\nRevit Version: Revit 2024Revit Template: Template from Ryder /gbr02/503865/Project Information/Project TemplatesProject Base Point and True North:Easting: 532650.0Northing:181120.0Elevation: 0.0Angle to True North: 0.00Model Coordination: Due to the above, we cannot guarantee alignment between those files and the survey model we will produce. Multivista will not align the existing models to the new produced model.Originator code: We suggest to use MVS as the originator code if no objection.Modelling methodology:Naming of levels: Multivista will follow the naming convention from the BEP section 3.3.Object naming: Multivista will lean onto the object naming from BEP section 3.4.Workset: Please review if there are any requirements regarding to workset in BEP\nBEP and existing model: /gbr02/503865/Project Information/Other Project Information"
-            },
-            {
-              "author": "Multivista",
-              "created": "2026-11-30T04:03:41.572-0700",
-              "body": "(587 kB)\n (597 kB)"
             }
           ]
         },
