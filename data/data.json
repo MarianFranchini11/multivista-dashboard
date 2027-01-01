@@ -1,17 +1,48 @@
 {
-  "generatedAt": "2026-12-31T19:46:54.281Z",
+  "generatedAt": "2027-01-01T01:50:45.841Z",
   "domain": "multivista.atlassian.net",
   "projects": [
     {
       "key": "SCAN",
       "name": "SCAN",
-      "totalIssues": 3451,
+      "totalIssues": 3452,
       "statusSummary": {
-        "To Do": 27,
+        "To Do": 28,
         "In Progress": 30,
         "Done": 3394
       },
       "issues": [
+        {
+          "key": "SCAN-6739",
+          "summary": "Scan to Services - BC01 - 90952 - Lark Group - CC5",
+          "status": "Backlog",
+          "statusCategory": "To Do",
+          "assignee": "Scan to Services",
+          "priority": "Unprioritized",
+          "type": "ScanTo",
+          "updated": "2026-12-31T16:19:22.228-0700",
+          "dueDate": null,
+          "created": "2026-12-31T16:19:22.076-0700",
+          "resolutionDate": null,
+          "deliveryStatus": null,
+          "territory": "BC01",
+          "serviceType": "Scan to Plan (plans only)",
+          "price": null,
+          "squareFootage": null,
+          "projectName": null,
+          "projectType": null,
+          "ftpFolderPath": null,
+          "mapLink": null,
+          "salesforceLink": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmv.lightning.force.com%2Flightning%2Fr%2FOpportunity%2F006JQ000011TOp3YAG%2Fview&data=05%7C02%7Cnicolas.loubser%40multivistasystems.com%7C36281deb20fe458a2fe208df4b4baff5%7C1b16ab3eb8f64fe39f3e2db7fe549f6a%7C0%7C0%7C639312460574418483%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=7TWQvRCbm9yI8P9SSzOkmJ42sDUGGm57LG45TJfjNsg%3D&reserved=0",
+          "quotedTurnaround": null,
+          "projectId": "90952",
+          "originalDueDate": null,
+          "additionalInfo": null,
+          "components": [],
+          "inProgressDate": null,
+          "dataValidatedDate": null,
+          "comments": []
+        },
         {
           "key": "SCAN-6738",
           "summary": "Scan to Services - IL01 - 88466 - KOO Architecture - 1247-63 S Throop St",
